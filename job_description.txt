@@ -8,52 +8,87 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Company logo for, NEURA Robotics.
-NEURA Robotics
 
-Locomotion & Whole-Body Control Engineer (human)
-Greater Bielefeld Area · Reposted 2 weeks ago · 28 people clicked apply
-Promoted by hirer · Responses managed off LinkedIn
+Language
+Profile
+Login DLR-Employee
 
-About the job
-Your mission & challenges
+Jobs
 
-We are growing our legged-robotics capability on NEURA's humanoid quadruped platforms. This role spans both core layers of the legged control stack: trajectory optimization and MPC for kino-dynamic motion generation, and QP-based instantaneous whole-body control for executing those motions on real hardware at 1 kHz.
+Careers
 
-The work is focused on contact-rich dynamics, real-time optimization, and reliable execution on physical robots. You will collaborate closely with state estimation, simulation, low-level control, and hardware stakeholders, and with the application teams whose tasks ultimately depend on robust, predictable locomotion and whole-body behaviour.
+DLR as an employer
 
-Whole-body motion generation and control for floating-base legged platforms — locomotion, balance, contact transitions, and loco-manipulation (walking while manipulating).
-Trajectory optimization and model-predictive control pipelines over robot state, contact schedules, ground reaction forces, centroidal momentum, and joint trajectories — using reduced-order locomotion models such as LIPM, SRBD, and centroidal dynamics.
-QP-based task-space inverse dynamics for executing instantaneous whole-body control from MPC and trajectory-optimization references at 1 kHz on the real robot.
-Whole-body modelling for the platform: floating-base rigid-body dynamics from URDF / MJCF, joint configuration, FK / IK, Jacobians, and mass / Coriolis / gravity computation.
-Constraint formulation across the MPC and QP layers — contact, friction, torque, joint, kinematic, and stability constraints — with task-hierarchy design appropriate to the platform.
-Solver performance work across both layers: warm-starting, numerical conditioning, constraint handling, and real-time reliability at 500 Hz – 1 kHz.
-Deployment, tuning, and debugging of MPC, trajectory optimization, IK, and inverse dynamics pipelines on physical robots — including platform-specific contact-model calibration and validation against real robot data.
-High-performance C++ for real-time execution; Python tooling for analysis, prototyping, and debugging.
+Please find our joint appointments and professorships on our website: Joint appointments / Professorships
 
-What We Can Look Forward To
+Apply now
+Engineer (f/m/x) - Dynamic and reactive robotic manipulation
 
-MSc or PhD in robotics, controls, mechanical or electrical engineering, computer science, or a related field.
-4+ years of hands-on experience developing trajectory optimization, MPC for locomotion, and / or whole-body control on physical robots.
-Strong foundation in floating-base articulated rigid-body dynamics and contact modelling.
-Strong working knowledge of reduced-order locomotion models (LIPM, SRBD, centroidal dynamics, or equivalents) and their use inside MPC.
-Strong foundation in optimal control, constrained numerical optimization, and model-predictive control for legged robots.
-Hands-on experience with whole-body QP / TSID frameworks on real robot data — including QP / DDP solver internals.
-Hands-on experience deploying real-time control / MPC / WBC pipelines at 500 Hz – 1 kHz on hardware.
-Strong C++ for real-time robotics software; Python for analysis, tooling, prototyping, and debugging.
-Practical understanding of how contact dynamics, actuator limits, latency, state-estimation error, solver failure modes, and model mismatch behave on real hardware.
-A collaborative working style: shared design, constructive code review, proactive communication, and reliable coordination across control, estimation, simulation, low-level control, and hardware disciplines. Strong teamwork is essential for this role.
 
-Nice to Have
+Job Description
+Req ID:  6725
+Place of work:  Oberpfaffenhofen
+Starting date:  baldmöglichst
+Career level:  Graduates
+Type of employment:  Part time, Full-time
+Duration of contract:  3 Jahre
+Remuneration: Remuneration is in accordance with the Collective Agreement for the Public Sector - Federal Government (TVöD-Bund).
 
-Hands-on experience on humanoids, quadrupeds, or other high-DOF legged robots.
-Familiarity with Pinocchio, MuJoCo, Crocoddyl, IPOPT, TSID, OCS2, or similar open-source tools.
-Hierarchical QP, weighted QP, task prioritization, contact force optimization, or operational-space control.
-Contact planning, gait optimization, balance recovery; CPG-based or hybrid CPG / MPC controllers.
-Multi-contact WBC: foot contact, bimanual grasping, or base-arm coordination.
-Contact-consistent dynamics and impact-aware control transitions.
-Experience with torque-controlled robots and high-bandwidth electric actuation.
-Publications at RSS, ICRA, IROS, or CoRL in legged locomotion or whole-body control.
+Enter the fascinating world of the German Aerospace Center (Deutsches Zentrum für Luft- und Raumfahrt e. V.; DLR) and help shape the future through research and innovation! We offer an exciting and inspiring working environment driven by the expertise and curiosity of our 12,000 employees from 100 nations and our unique infrastructure. Together, we develop sustainable technologies and thus contribute to finding solutions to global challenges. Would you like to join us in addressing this major future challenge? Then this is your place!
+
+The Institute of Robotics and Mechatronics develops robots that enable people to interact with their environment more effectively, efficiently and safely. The robots are designed to operate in environments that are inaccessible or dangerous for humans, whilst also supporting and assisting people in their work and everyday lives.
+
+
+
+What to expect
+
+The Department of Analysis and Control of Complex Robot Systems focuses on the task of instilling a desired system behaviour in a complex robot system, primarily using control engineering methods. The ‘Elastic Robot Control’ group’s scientific objective is to advance the fundamentals of robot control, planning and development, with a view to enabling compliant robots to achieve human-like movement performance and efficiency. The focus is on enabling these robots to operate in a wide variety of environments – including those involving human interaction – in a dynamic, precise, safe and robust manner.
+
+
+
+Your tasks
+
+Familiarisation with the current state of international research through literature reviews on control methods for robotic hands, and contact and friction models
+Conceptualisation of the assigned research project, including the formulation of testable research questions and working hypotheses
+Supporting development work on in-house robotic hands within an interdisciplinary team comprising mechanics, electronics and perception
+Design and theoretical analysis of new control laws, including passivity proofs
+Implementation in real-time-capable control software
+Experimental evaluation using a highly sensorised, multi-fingered robotic hand developed in-house
+Systematic test series to verify or falsify the hypotheses
+
+
+Your profil
+
+A completed university degree (Master’s / University Diploma) in engineering (e.g. in the fields of robotics, mechanical engineering or computer science) or other degree programmes relevant to the role
+Specialist knowledge in the fields of robotics, mechanical engineering and control engineering
+Research experience in the field of robotics
+Experience in the modelling, control and development of robotic hands or grippers
+Experience in the implementation of real-time controllers on hardware
+
+
+Remuneration is based on qualifications and pay band, up to pay band 13 of the TVöD.
+
+We offer
+
+DLR stands for diversity, appreciation and equality for all people. We promote independent work and the individual development of our employees both personally and professionally. To this end, we offer numerous training and development opportunities. Equal opportunities are of particular importance to us, which is why we want to increase the proportion of women in science and management in particular. Applicants with severe disabilities will be given preference if they are qualified.
+
+
+
+We look forward to getting to know you!
+
+
+
+If you have any questions about this position (Vacancy-ID 6725) please contact:
+
+
+
+Prof. Dr. Alin Olimpiu Albu-Schäffer
+Tel.: +49 8153 28 3689
+
+Apply now
+
+
+ImprintPrivacy PolicyTerms and conditions Accessibility StatementCookie-Manager Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]

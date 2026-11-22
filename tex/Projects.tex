@@ -1,25 +1,26 @@
-% Tailored: NEURA Robotics -- Locomotion & Whole-Body Control Engineer
+% Tailored: DLR RMC -- Engineer, Dynamic and reactive robotic manipulation
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Whole-Body Control on a Mobile Manipulator}{\repo{ItsShriks/steve_wbc}}
-      {Python $\cdot$ Hierarchical QP $\cdot$ MPC $\cdot$ MuJoCo $\cdot$ EKF $\cdot$ ROS 2 $\cdot$ UR5e}{Humanoid Robots Lab, Uni Bonn}
+      {Steve -- Multi-Tool Grasping with Dexterous Hands}{\repo{ItsShriks/steve_grasping}}
+      {Python $\cdot$ MuJoCo / MJCF $\cdot$ URDF $\cdot$ ROS 2 $\cdot$ PSYONIC Ability Hand $\cdot$ Unitree Dex5-1 $\cdot$ Robotiq 2F-85}{Humanoid Robots Lab, Uni Bonn}
       \resumeItemListStart
-        \resumeItemPlain{Designed a 9-DOF \textbf{strict task hierarchy} (end effector $>$ base $>$ posture) with the exact \textbf{whole-body Jacobian} from MuJoCo, joint / velocity / acceleration / collision constraints and \textbf{warm-started} levels: \textbf{0.01\,cm RMS} error vs 0.55\,cm for a \textbf{weighted QP}, 10--13\,ms per solve.}
+        \resumeItemPlain{Built a swap-in end-effector framework that composes a \textbf{multi-fingered hand} (PSYONIC Ability Hand, Unitree Dex5-1), a Robotiq 2F-85 or a camera-only tool onto the robot at runtime, with \textbf{MuJoCo models generated from vendor URDFs}.}
+        \resumeItemPlain{Made the Ability Hand grasp \textbf{static, cluttered and rolling} balls in simulation, then brought the \textbf{Ability Hand and Robotiq 2F-85 up on the real robot} via the UR tool connector / URCap.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve -- Whole-Body Control on a Mobile Manipulator}{\repo{ItsShriks/steve_wbc}}
+      {Python $\cdot$ Hierarchical QP $\cdot$ MPC $\cdot$ MuJoCo $\cdot$ ROS 2 $\cdot$ UR5e}{Humanoid Robots Lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Designed a 9-DOF \textbf{strict task hierarchy} (end effector $>$ base $>$ posture) with the exact whole-body Jacobian and joint / velocity / collision constraints: \textbf{0.01\,cm RMS} error vs 0.55\,cm for a weighted QP, 10--13\,ms per solve.}
         \resumeItemPlain{Deployed it on the \textbf{real robot}: moved the UR5e to velocity commands (figure-8 at \textbf{0.12\,cm RMS} vs 0.17\,cm), calibrated the wrist camera to 0.17\,cm RMS, and reached full grasps on hardware.}
       \resumeItemListEnd
     \resumeProject
       {Continuous Mobile Manipulation -- MPC + TSID}{\repo{ItsShriks/steve_ros2_ws}}
-      {C++17 $\cdot$ ROS 2 $\cdot$ MPC $\cdot$ TSID $\cdot$ MuJoCo / MJCF $\cdot$ VGN}{Master Thesis}
+      {C++17 $\cdot$ ROS 2 $\cdot$ MPC $\cdot$ TSID $\cdot$ MuJoCo $\cdot$ VGN}{Master Thesis}
       \resumeItemListStart
-        \resumeItemPlain{Designing a visibility-aware \textbf{MPC} planner coupled to a high-frequency \textbf{TSID} controller so the robot grasps while its base keeps moving (\textbf{base--arm coordination}): \textbf{about 12\,s to grasp}.}
-        \resumeItemPlain{Wrote a C++17 ROS 2 bridge with real-time rigid-body dynamics checks and modelled the drives in MuJoCo with \textbf{gravity / Coriolis feed-forward} so simulated joints track commands like the real robot.}
-      \resumeItemListEnd
-    \resumeProject
-      {UR5 Robot Motion Library}{\repo{ItsShriks/ur5_simulation}}
-      {ROS $\cdot$ KDL $\cdot$ MoveIt $\cdot$ Gazebo $\cdot$ Python}{}
-      \resumeItemListStart
-        \resumeItemPlain{Built joint-space and linear Cartesian motion primitives with \textbf{velocity and acceleration limits} and \textbf{KDL inverse kinematics}, exposed through a Python API for collision-free UR5 motion in Gazebo.}
+        \resumeItemPlain{Designing a visibility-aware \textbf{MPC} planner coupled to a high-frequency \textbf{TSID} controller so the robot grasps while its base keeps moving, instead of stopping first: \textbf{about 12\,s to grasp}.}
+        \resumeItemPlain{Wrote the asynchronous C++17 ROS 2 bridge with \textbf{real-time rigid-body dynamics checks} between planner and controller.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

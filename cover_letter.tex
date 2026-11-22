@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Locomotion & Whole-Body Control Engineer -- NEURA Robotics (Greater Bielefeld Area).
+% Position: Engineer (f/m/x) -- Dynamic and reactive robotic manipulation (Req ID 6725) -- DLR Institute of Robotics and Mechatronics, Oberpfaffenhofen.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{NEURA Robotics GmbH}
-\newcommand{\clrole}{Locomotion \& Whole-Body Control Engineer}
+\newcommand{\clcompany}{Deutsches Zentrum f\"ur Luft- und Raumfahrt e.\,V. (DLR)}
+\newcommand{\clrole}{Engineer (f/m/x) -- Dynamic and reactive robotic manipulation}
 
 \begin{document}
 
@@ -23,31 +23,33 @@
 
 \textbf{To:} \\
 \clcompany \\
-Hiring Team
+Institute of Robotics and Mechatronics \\
+Prof.\ Dr.\ Alin Olimpiu Albu-Sch\"affer \\
+Oberpfaffenhofen
 
 \vspace{5pt}
-\textbf{Re: Application for the \clrole{} position}
+\textbf{Re: Application for the \clrole{} position (Req ID 6725)}
 
 \vspace{5pt}
-Dear NEURA Robotics Hiring Team,
+Dear Prof.\ Albu-Sch\"affer,
 
 \vspace{5pt}
-Most of my recent work sits where an optimisation problem has to become precise motion on a real robot: hierarchical-QP whole-body control and MPC for mobile manipulation. NEURA's humanoid and quadruped platforms take that problem further, with contacts, balance and loco-manipulation, and I would like to apply for the \clrole{} position. I am finishing my M.Sc. in Autonomous Systems at Hochschule Bonn-Rhein-Sieg and have 4+ years of hands-on robotics.
+The Institute of Robotics and Mechatronics has shown how compliant, torque-controlled robots can move with human-like performance, and robotic hands are where that matters most: many contacts, fast reactions and little margin for error. I would like to bring my experience in manipulation control on real hardware to the Elastic Robot Control group as \clrole. I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg and have 4+ years of hands-on robotics.
 
 \vspace{4pt}
-\textbf{Hierarchical QP whole-body control, from MuJoCo to the real robot.} At the Humanoid Robots Lab of the University of Bonn, our mobile manipulator Steve (omnidirectional base + UR5e) has to grasp from a table while the base keeps moving. With a weighted single QP the arm and base tasks fought each other and the gripper drifted by 0.55\,cm RMS (1.90\,cm max) while the base orbits the table. I replaced it with a 9-DOF strict task hierarchy (end effector $>$ base $>$ posture), one constrained least-squares problem per level, using the exact whole-body Jacobian from the MuJoCo model and joint, velocity, acceleration and collision constraints. Each level is warm-started from the one above, and a level that cannot be solved is dropped while the higher levels keep their result. The error dropped to \textbf{0.01\,cm RMS} (0.03\,cm max) at 10--13\,ms per solve. On the real robot I switched the UR5e to velocity commands, which cut figure-8 tracking error from 0.17 to \textbf{0.12\,cm RMS}, calibrated the wrist camera without markers to 0.17\,cm RMS, and Steve now completes full grasps on hardware (\href{https://github.com/ItsShriks/steve_wbc}{github.com/ItsShriks/steve\_wbc}).
+\textbf{Robotic hands and grippers.} At the Humanoid Robots Lab of the University of Bonn I built a swap-in end-effector framework for our mobile manipulator Steve: a PSYONIC Ability Hand, a Unitree Dex5-1, a Robotiq 2F-85 or a camera-only tool is composed onto the robot at runtime, with MuJoCo models generated from the vendor URDFs. The Ability Hand grasps static, cluttered and rolling balls in simulation, and I brought the Ability Hand and the Robotiq gripper up on the real UR5e through the UR tool connector (\href{https://github.com/ItsShriks/steve_grasping}{github.com/ItsShriks/steve\_grasping}).
 
 \vspace{4pt}
-\textbf{MPC coupled with TSID.} My master thesis builds the next layer: a visibility-aware MPC planner that feeds a high-frequency TSID controller, so the robot grasps continuously instead of driving, stopping and then reaching; it now grasps in \textbf{about 12\,s}. I wrote the asynchronous ROS~2 bridge in C++17 for trajectory interpolation and real-time rigid-body dynamics checks, and modelled the drives in MuJoCo with gravity / Coriolis feed-forward and an inertia-scaled velocity loop, so the simulated joints track commands like the real robot's.
+\textbf{Designing a controller, testing it, and taking it to hardware.} Steve has to grasp from a table while its omnidirectional base keeps moving. With a weighted single QP, arm and base tasks fought each other and the gripper drifted by 0.55\,cm RMS. My hypothesis was that a strict priority order would remove this conflict, so I built a 9-DOF task hierarchy (end effector $>$ base $>$ posture), one constrained least-squares problem per level with the exact whole-body Jacobian, and compared both in the same figure-8 test: the error fell to \textbf{0.01\,cm RMS} at 10--13\,ms per solve. On the real robot I switched the UR5e to velocity commands (figure-8 error 0.17 $\rightarrow$ \textbf{0.12\,cm RMS}), calibrated the wrist camera to 0.17\,cm RMS, and Steve now completes full grasps on hardware. My master thesis extends this by coupling a visibility-aware MPC planner with a high-frequency TSID controller, connected by a C++17 ROS~2 bridge with real-time rigid-body dynamics checks.
 
 \vspace{4pt}
-\textbf{Working across disciplines.} At Sakar Robotics I was robotics engineer and Scrum Master of a 10-member engineering team, contributing to seven autonomous platforms and delivering two end-to-end. I owned hardware commissioning and turned CAD assemblies into URDF models for simulation, working between the hardware and software sides of the team.
+\textbf{Research and interdisciplinary work.} I have published on the design and analysis of a picking robot arm (IEEE) and on a robotic arm for waste sorting, and as a research assistant I root-caused sensor timing jitter and kept experiments reproducible. At Sakar Robotics I was Scrum Master of a 10-member engineering team, owned hardware commissioning and turned CAD assemblies into URDF models, contributing to seven robotic platforms and delivering two end-to-end.
 
 \vspace{4pt}
-To be transparent: my hardware experience so far is on wheeled mobile manipulators, not legged robots, and I have not yet worked with LIPM, SRBD or centroidal models. The parts I do bring, hierarchical QP design, constraint formulation, MPC + TSID coupling and deploying controllers on a real robot, map directly onto the QP and MPC layers of this role, and the legged side is what I want to learn next.
+To be transparent: my controllers so far work at the velocity level, and I have not yet written passivity proofs or worked with detailed contact and friction models. These are exactly the parts of this role I want to grow into, and I would start with the literature review the position foresees.
 
 \vspace{4pt}
-I am available full time from January 2027 and happy to relocate to the Bielefeld area. My English is fluent (C2) and my German is at B2. I would be glad to walk you through the controller and its results.
+I complete my M.Sc.\ in February 2027 and am available full time from January 2027; I am happy to relocate to the Munich area. My English is fluent (C2) and my German is at B2. I would be glad to show you the controller and grasping results in an interview.
 
 \vspace{10pt}
 

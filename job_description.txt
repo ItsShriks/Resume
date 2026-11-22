@@ -8,55 +8,73 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [STELLENANZEIGE — UNTERHALB DIESER ZEILE EINFÜGEN]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Prefiro
+Logo
+STELLEN­AUSSCHREI­BUNG 221/2026
+Die Otto-von-Guericke- Universität Magdeburg (OVGU) ist eine forschungsstarke, regional vernetzte und international orientierte Profiluniversität.
 
-Robotics Software Engineer - Integration & Control (m/f/d)
+Banner
+An der Fakultät für Elektrotechnik und Informationstechnik ist am Fachbereich Neuro-Informationstechnik - vorbehaltlich der Mittelzuweisung - eine Stelle als
 
-About the job
-Über PrefiroSpargel hat diese Saison bis zu 25 Euro pro Kilo gekostet! Das liegt daran, dass er wie ein Großteil des Gemüseregals ausschließlich in Handarbeit geerntet wird. Wir von Prefiro sind die Ersten, die diese Prozesse automatisieren! Seit unserer Gründung 2024 nutzen wir Künstliche Intelligenz sowie Computer Vision und Robotik, um die Anbaugeräte der nächsten Generation aufs Feld zu bringen.Dich begeistert es, neue Technologien unter realen Bedingungen einzusetzen, interessante und abwechslungsreiche Probleme zu lösen und direkt zu sehen, welchen Einfluss deine Ideen haben?Dann werde Teil unseres achtköpfigen Teams und lass uns gemeinsam echte Probleme lösen.AufgabenIn der Rolle wirst du ...
-unsere Denso-Roboterarme programmieren und in Betrieb nehmen: Bewegungsabläufe, Ansteuerung und Fehlerbehandlung.
-Roboter und Peripherie (IO, Sensorik, Greifer) in unseren ROS-2-Robotik-Stack integrieren, vom Hochfahren bis zum Servicebetrieb.
-MPC-basierte Trajektorienplanung und Optimalsteuerung mitentwickeln, vom Konzept bis zur Umsetzung in Echtzeit auf dem Roboter.
-Taktzeiten im realen Einsatz analysieren und reduzieren.
-den Stack von einem Robotermodul auf mehrere pro Maschine skalieren. Dazu gehören Vernetzung, Robotersetup und Kalibrierung.
-die Roboterrechner für die Echtzeitsteuerung optimieren: Docker, CPU-Pinning, ROS-2-Scheduling und Multithreading.
-Fernzugriff, Datenerfassung und Robotik-CI/CD (z.B. Tests mit rosbag-Playback) aufbauen, damit wir die Roboter mit echten Felddaten laufend verbessern können.
-Code reviewen, Architekturentscheidungen mitgestalten und den Stack gemeinsam im Team debuggen.
-die Roboter bei Feldtests vor der Saison und während der Spargelernte direkt auf dem Feld betreuen.
+Wissenschaftliche*r Mitarbeiter*in (w/m) Wissenschaftlicher Mitarbeiterin (m/w/d) – Kognitive Robotik in der Notfallmedizin
+zu besetzen.
 
-QualifikationDu passt perfekt, wenn du ...
-ein abgeschlossenes Masterstudium in Robotik, Mechatronik, Maschinenbau, Informatik oder einem vergleichbaren technischen Fach hast.
-mindestens zwei Jahre Berufserfahrung in der Robotik mitbringst, und zwar an echten Robotern, nicht nur in der Simulation.
-schon selbst echte Roboterarme programmiert, in Betrieb genommen und im realen Einsatz zum Laufen gebracht hast.
-sicher in modernem C++ (C++17) und Python 3 programmierst.
-praktische Erfahrung mit ROS 2 hast, idealerweise mit Jazzy: Nodes, Lifecycle Nodes, Executors, QoS und Launch-Files.
-dich fundiert mit Roboterkinematik und -dynamik auskennst (z. B. URDF, Pinocchio oder Vergleichbares).
-idealerweise schon Erfahrung mit Trajektorienplanung in Echtzeit hast, etwa mit Optimalsteuerung oder modellprädiktiver Regelung (MPC). Reinforcement Learning ist ein Plus.
-Erfahrung mit Echtzeit-Robotersteuerung hast und weißt, worauf es bei Soft-Real-Time unter Linux ankommt (Scheduling, Latenzen, Threading).
-sicher mit CMake/colcon und Git unter Linux umgehst.
-fließend Englisch sprichst, denn Englisch ist unsere Arbeitssprache.
 
-Nice to HaveExtra-Pluspunkte gibt es, wenn du ...
-mit Industrierobotern gearbeitet hast, vor allem mit Denso SCARA (b-CAP, RC8) oder Universal Robots.
+Entgelt­gruppe:
+13 TV-L
+Ein­stellungs­datum:
+zum nächstmögl. Zeitpunkt
+Befristung:
+31.12.2028
+Arbeitszeit:
+75-100 %
+Wir sind eine Universität mit Schwerpunkten in den Ingenieur- und Naturwissenschaften sowie Wirtschaftswissenschaft, Humanwissenschaften und Medizin. 13.000 Studierenden aus dem In- und Ausland sowie ca. 3.000 Beschäftigten bieten wir hervorragende Studien- und Arbeitsbedingungen.
+Zur Verstärkung unseres NIT-Forschungsteams im Bereich Mensch-Roboter-Kollaboration in der Medizin ist, zum nächstmöglichen Zeitpunkt, eine Stelle im Umfang von 75–100%, unter dem Vorbehalt der Bewilligung, zu besetzen. Die Stelle ist zunächst bis zum 31.12.2028 befristet; eine Verlängerung wird bei sehr guten Leistungen und entsprechender Mittelverfügbarkeit angestrebt. Die Möglichkeit zur Promotion bzw. Postdoc-Qualifikation ist gegeben.
 
-Optimal-Control-Frameworks wie acados oder CasADi kennst oder schon mit Control Barrier Functions gearbeitet hast.
-Erfahrung mit MoveIt 2 oder Ruckig für die Bewegungsplanung hast.
-dich mit Docker, GitLab CI und automatisierten Tests (GoogleTest, launch_testing) auskennst.
-schon DDS oder Zenoh getunt oder Multi-Roboter-Setups aufgebaut hast.
-mit Debugging-Tools wie RViz, Foxglove, PlotJuggler oder Nsight Systems vertraut bist.
-unter Linux sicher mit systemd, tmux und Shell-Skripten umgehst.
-Grundkenntnisse in Deutsch hast.
+Ziel des Forschungsvorhabens ist die Entwicklung eines robusten und intelligenten Robotersystems für den Anwendungsfall „Assistenz in der interventionell-radiologischen Notfall- und Regelversorgung“. Das System soll interventionell tätige Ärztinnen und Ärzte entlasten und ein effizientes Management von Instrumenten, Medizinprodukten und Verbrauchsmaterialien ermöglichen. Aufgrund der komplexen und hochfrequentierten Abläufe in der interventionellen Regel- und Notfallversorgung ist ein hohes Maß an Resilienz, Autonomie, Situationsverständnis, sicherer Interaktion und motorischer Intelligenz erforderlich.
 
-Das bieten wir
-Echte Felder ab deiner ersten Saison. Dein Code läuft auf unseren Maschinen, und zwar auf landwirtschaftlichen Betrieben in Deutschland.
-Kurze Wege vom Code zum Roboter. Neue Ideen laufen meist schon nach wenigen Tagen auf der echten Maschine.
-Ein Problem, das sich zu lösen lohnt. Grünspargel wird bis heute komplett von Hand geerntet.
-Ein kleines, motiviertes Team, das gemeinsam viel bewegt. Wenn du dazukommst, sind wir 8 Leute in Vollzeit, dazu 2 Praktikant:innen und ein:e Werkstudent:in.
-Offene Kultur, flache Hierarchien. Wir stehen noch am Anfang, deshalb zählt deine Meinung bei technischen Entscheidungen.
-Gemeinsame Mittagspausen und Kaffee in der Küche unserer Halle.
-Mitarbeiterbeteiligung über Stock Options.
+Ihre Aufgaben:
+Entwicklung und Implementierung innovativer Methoden aus den Bereichen Robotik und maschinelles Lernen zur Verbesserung der Autonomie, Wahrnehmung und Mensch-Roboter-Interaktion in der interventionell-radiologischen Notfall-/Regelversorgung
+Planung, Durchführung und Auswertung von Experimenten mit Sensordaten sowie iterative Optimierung von Algorithmen und Systemkomponenten
+Integration, Wartung und Weiterentwicklung von Softwaremodulen innerhalb von ROS2-basierten Systemarchitekturen
+Erforschung und Anwendung moderner Ansätze aus Deep Learning, Computer Vision, Sensorfusion und Reinforcement Learning
+Modellierung und Interpretation von Nutzeraktionen in multipersonellen OP-Umgebungen
+Entwicklung autonomer Strategien zur Aufgabenidentifikation und -ausführung mittels robotischer Aktorik
+Sicherstellung hoher Qualitätsstandards durch strukturierte Testverfahren, Simulationen und Code-Reviews.
+Ihr Profil:
+abgeschlossenes wissenschaftliches Hochschulstudium (Master/Diplom) in Informatik, Mechatronik, Informationstechnik, Physik oder einem verwandten Fachgebiet
+fundierte Kenntnisse im Bereich der Sensordatenverarbeitung und Robotik
+praktische Erfahrung mit Machine Learning / Deep Learning, z. B. in Objekterkennung, Klassifikation, Reinforcement Learning
+sicherer Umgang mit gängigen ML-Frameworks wie PyTorch und/oder TensorFlow.
+Erfahrung im Einsatz von ROS / ROS2, insbesondere in den Bereichen Navigation, SLAM, Pfadplanung und Hardwareintegration
+sehr gute Kenntnisse in C++ und/oder Python für performante Entwicklungs- und Prototyping-Workflows
+Vertrautheit mit modernen Software-Engineering-Praktiken (CI/CD, Code Reviews, Versionskontrolle mit Git, Dokumentation)
+wünschenswert: Erfahrung in der Verarbeitung großer Sensordatenmengen sowie in der Entwicklung von Algorithmen für autonome Systeme (Lokalisierung, Mapping, Entscheidungsfindung)
+sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift (mind. Niveau C1)
+hohes Maß an Selbstständigkeit sowie Bereitschaft und Fähigkeit zur interdisziplinären Zusammenarbeit
+Teamfähigkeit, Kreativität und Innovationsfreude zur Entwicklung neuer Ansätze in Robotik und KI
+Unser Angebot:
+Im Fachgebiet Neuro-Informationstechnik der OVGU erwartet Sie die Mitarbeit innerhalb eines motivierten, interdisziplinären Teams bei der Bearbeitung spannender und abwechslungsreicher Schwerpunkte der Robotik, Computer Vision für medizinische und industrielle Anwendungen, intelligente Systeme, Mensch-Roboter-Kollaboration sowie auch künstlicher Intelligenz. In Ihrem Aufgabenfeld bietet sich für Sie die Möglichkeit Verantwortung zu übernehmen und eigene Ideen einzubringen. Sie erhalten Einblicke in hochexklusive Forschungsfelder der Arbeitsgruppe und knüpfen wegweisende Kontakte in die Industrie und nationale wie auch internationale Forschungseinrichtungen. Es besteht die Möglichkeit zur Promotion, die auch von dem Fachgebietsleiter unterstützt wird.
 
-So bewirbst du dichSchick uns über den Button „Jetzt bewerben“ deinen Lebenslauf und ein paar Zeilen zu einem Robotikprojekt, das du auf echter Hardware umgesetzt hast. Links zum Code sind herzlich willkommen. Verrat uns außerdem deinen frühestmöglichen Starttermin, deine Gehaltsvorstellung und welches Gemüse du als Nächstes automatisieren würdest.
+Bei inhaltlichen Fragen zur ausgeschriebenen Stelle wenden Sie sich bitte an Herrn Prof. Ayoub Al-Hamadi: ayoub.al-hamadi@ovgu.de.
+
+Sie profitieren von unseren Strukturen und Angeboten für Nachhaltigkeit, Diversität, Familienfreundlichkeit und Personalentwicklung. Unser Standort im Zentrum einer florierenden, belebten und familienfreundlichen Landeshauptstadt garantiert eine hohe Lebensqualität und vielfältige Freizeitmöglichkeiten. Weitere Informationen erhalten Sie unter www.ovgu.de/karriere.
+
+Die Otto-von-Guericke-Universität Magdeburg ist Unterzeichnerin der Charta der Vielfalt. Ihre Bewerbung ist bei uns willkommen, unabhängig von Geschlecht, kultureller und sozialer Herkunft, Alter oder sexueller Orientierung. Bewerbungen von schwerbehinderten Menschen und ihnen Gleichgestellten werden bei gleicher Eignung, Befähigung und fachlicher Qualifikation bevorzugt berücksichtigt. Die Otto-von-Guericke-Universität Magdeburg setzt sich für die berufliche Gleichstellung von Frauen und Männern ein.
+
+Bitte beachten Sie die Informationen zur Erhebung personenbezogener Daten unter: https://www.uni-magdeburg.de/Datenschutz_Bewerber.html
+
+Ihre vollständige Bewerbung (Motivationsschreiben, Lebenslauf, Zeugnisse) senden Sie bitte bis zum
+25. November 2026 über das Online-Bewerbungsportal.
+
+
+www.ovgu.de
+
+Otto-von-Guericke-Universität Magdeburg
+Dezernat Personalwesen
+
+Familie
+FidH Logo
+Zurück zur Übersicht Online-Bewerbung
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [ENDE DER STELLENANZEIGE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

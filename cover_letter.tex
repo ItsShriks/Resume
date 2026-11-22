@@ -1,8 +1,8 @@
 %! jobname = Anschreiben_Shrikar_Nakhye
 %------------------------
 % Anschreiben (Deutsch) -- wird für jede Bewerbung neu geschrieben.
-% Stelle      : Robotics Software Engineer - Integration & Control (m/f/d)
-% Unternehmen : Prefiro
+% Stelle      : Wissenschaftliche*r Mitarbeiter*in (m/w/d) -- Kognitive Robotik in der Notfallmedizin (Ausschreibung 221/2026)
+% Unternehmen : Otto-von-Guericke-Universität Magdeburg, Fachgebiet Neuro-Informationstechnik
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -22,32 +22,34 @@
 \vspace{4pt}
 
 \textbf{An:} \\
-Prefiro \\
-Recruiting-Team
+Otto-von-Guericke-Universität Magdeburg \\
+Fakultät für Elektrotechnik und Informationstechnik \\
+Fachgebiet Neuro-Informationstechnik \\
+Herrn Prof. Ayoub Al-Hamadi
 
 \vspace{5pt}
-\textbf{Betreff: Bewerbung als Robotics Software Engineer -- Integration \& Control (m/w/d)}
+\textbf{Betreff: Bewerbung als Wissenschaftlicher Mitarbeiter (m/w/d) -- Kognitive Robotik in der Notfallmedizin (Ausschreibung 221/2026)}
 
 \vspace{5pt}
-Hallo Prefiro-Team,
+Sehr geehrter Herr Prof. Al-Hamadi,
 
 \vspace{3pt}
-meine erste Veröffentlichung war ein Industrie-Roboterarm für die Erdbeerernte (IEEE, 2022) -- die Frage, wie ein Roboter empfindliche Ernte vom Feld holt, hat mich also schon in die Robotik gebracht. Dass ihr Grünspargel, der bis heute komplett von Hand geerntet wird, mit echten Maschinen auf echten Feldern automatisiert, reizt mich sehr. Heute arbeite ich genau an dem, was eure Stelle verlangt: Roboterarme in ROS 2 integrieren und mit MPC und Ganzkörperregelung auf der realen Hardware ansteuern.
+ein Roboter, der in der interventionellen Radiologie Instrumente und Verbrauchsmaterial bereitstellt, muss zwei Dinge zugleich können: verstehen, was die Menschen um ihn herum gerade tun, und Objekte zuverlässig autonom greifen. Genau an diesen beiden Fragen arbeite ich seit zwei Jahren an realen Robotern -- in der Mensch-Roboter-Interaktion im RoboCup@Home-Team und in der mobilen Manipulation in meiner Masterarbeit. Ihr Vorhaben, interventionell tätige Ärztinnen und Ärzte so zu entlasten, möchte ich als wissenschaftlicher Mitarbeiter mit Promotionsperspektive voranbringen.
 
 \vspace{3pt}
-\textbf{Mein Projekt auf echter Hardware: Steve.} Im Humanoid Robots Lab der Universität Bonn soll unser Mobilmanipulator \textit{Steve} (Neobotix-Basis, UR5e, Robotiq 2F-85) greifen, während seine omnidirektionale Basis weiterfährt. Mit einem gewichteten QP arbeiteten Arm und Basis gegeneinander, der Greifer wich um 0,55\,cm RMS ab. Ich habe einen 9-DOF-Ganzkörperregler als strikte Aufgabenhierarchie mit exakter Jacobi-Matrix sowie Gelenk-, Geschwindigkeits- und Kollisionsgrenzen geschrieben: \textbf{0,01\,cm RMS} bei \textbf{10--13\,ms} pro Lösung. Am realen UR5e habe ich auf die Geschwindigkeitsschnittstelle umgestellt; eine Acht-Bahn folgt nun mit \textbf{0,12} statt 0,17\,cm RMS, und das Greifen läuft auf dem realen Roboter. Code: \repo{ItsShriks/steve_wbc}.
+\textbf{Nutzeraktionen erkennen und interpretieren.} Bei RoboCup@Home muss der Toyota HSR in der Aufgabe \textit{Help Me Carry} einer Person folgen und verstehen, auf welche Tasche sie zeigt. Als Kernmitglied für Wahrnehmung und Navigation habe ich die Personenverfolgung und Intentionserkennung mit ROS 2, MediaPipe und OpenCV entwickelt und die Zeigegesten-Erkennung gebaut, indem ich den Zeigestrahl mit der Szene schneide (TF zwischen Kamera-, Basis- und Arm-Frames). Ergebnis: \textbf{95\,\%} Tracking-Erfolg, und unser Team hat Help Me Carry bei den RoboCup German Open 2025 gelöst.
 
 \vspace{3pt}
-\textbf{Integration vom Hochfahren bis zum Betrieb.} Als Hauptentwickler des ROS-2-Stacks habe ich Basis, Arm, Greifer, LiDARs und Kameras so integriert, dass alles beim Einschalten automatisch startet, mit Heartbeat-Watchdog, Not-Halt und LiDAR-Schutzfeld. Die Handkamera habe ich markerfrei auf 0,17\,cm RMS kalibriert; derselbe Code läuft in MuJoCo, Gazebo und am realen Roboter (\repo{ItsShriks/steve_hardware_bringup}).
+\textbf{Autonome Aufgabenausführung mit robotischer Aktorik.} Unser Mobilmanipulator \textit{Steve} (Uni Bonn, UR5e auf omnidirektionaler Basis) soll greifen, während die Basis weiterfährt. Mit einem gewichteten QP arbeiteten Arm und Basis gegeneinander, der Greifer wich um 0,55\,cm RMS ab. Ich habe einen 9-DOF-Ganzkörperregler als strikte Aufgabenhierarchie geschrieben: \textbf{0,01\,cm RMS} bei 10--13\,ms pro Lösung. Eine Sichtbarkeitsaufgabe hält die Kamera 100\,\% statt 29\,\% der Zeit auf dem Objekt (Simulation); das Greifen läuft auf dem realen Roboter (\repo{ItsShriks/steve_wbc}).
 
 \vspace{3pt}
-\textbf{Trajektorienplanung mit MPC.} In meiner Masterarbeit koppele ich einen sichtbarkeitsbewussten MPC-Planer mit einem hochfrequenten TSID-Regler. Ein MPC fängt bereits rollende Objekte ab, und eine Sichtbarkeitsaufgabe hält die Kamera 100\,\% statt 29\,\% der Zeit auf dem Objekt (Simulation).
+\textbf{ROS 2, SLAM und Sensorfusion.} Als Hauptentwickler des ROS-2-Stacks von Steve habe ich einen eigenen EKF-Knoten für LiDAR, IMU und Encoder, Nav2 mit SLAM Toolbox und 3D-SLAM mit RTAB-Map integriert; derselbe Code läuft in MuJoCo, Gazebo und am realen Roboter -- eine Voraussetzung für das sichere Testen in Simulation.
 
 \vspace{3pt}
-\textbf{Industrieroboter und Inbetriebnahme.} Bei SSIG habe ich ABB-Roboter in RAPID programmiert und Industrie-I/O eingebunden; bei Sakar Robotics habe ich zwei Jahre lang die Hardware-Inbetriebnahme verantwortet (7 Plattformen, 2 vollständig ausgeliefert). Fehler auf echten Robotern finde ich mit rosbag, RViz und Foxglove; ausgeliefert habe ich mit Docker und CI/CD.
+\textbf{Deep Learning auf großen Sensordaten.} Als Research Assistant an der H-BRS habe ich PointNet und PointNet++ in PyTorch für die Segmentierung von UAV-LiDAR-Punktwolken eingesetzt (0,80 mIoU, vorläufig gegenüber Pseudo-Labels) und Annotationen per RANSAC + ICP mit 98,8\,\% Inliern registriert. Bei Navilan habe ich Bildverarbeitung mit Docker, automatisierten Tests und CI/CD ausgeliefert.
 
 \vspace{3pt}
-Zu euren Anforderungen ganz offen: Meinen Master schließe ich im Februar 2027 mit der Abgabe der Masterarbeit ab; neben zwei Jahren Vollzeit als Robotik-Ingenieur bei Sakar arbeite ich seit 2024 im Studium durchgehend an realen Robotern. Ab \textbf{Januar 2027} stehe ich euch in Vollzeit zur Verfügung, gern auch für die Feldtests während der Spargelsaison. Meine Gehaltsvorstellung liegt bei 65.000\,€ brutto im Jahr. Ich spreche Englisch auf C2- und Deutsch auf B2-Niveau. Und als nächstes Gemüse? Erdbeeren -- botanisch zwar kein Gemüse, aber da habe ich noch eine Rechnung offen. Ich freue mich auf ein Gespräch.
+Meinen Master in Autonomous Systems schließe ich im Februar 2027 ab; danach stehe ich in Vollzeit (100\,\%) zur Verfügung. Ich spreche Englisch auf C2- und Deutsch auf B2-Niveau. Über die Gelegenheit, Ihnen meine Arbeit in einem Gespräch vorzustellen, freue ich mich sehr.
 
 \vspace{8pt}
 

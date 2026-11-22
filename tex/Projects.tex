@@ -1,27 +1,26 @@
-% Angepasst: Prefiro -- Robotics Software Engineer - Integration & Control (m/f/d)
+% Angepasst: OVGU Magdeburg -- Wiss. Mitarbeiter*in Kognitive Robotik in der Notfallmedizin (221/2026)
 %-----------PROJEKTE-----------------
 \section{Projekte}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Ganzkörperregelung \& MPC}{\repo{ItsShriks/steve_wbc}}
-      {Python $\cdot$ ROS 2 $\cdot$ MPC $\cdot$ hierarchisches QP $\cdot$ MuJoCo $\cdot$ UR5e}{Masterarbeit, Uni Bonn}
-      \resumeItemListStart
-        \resumeItemPlain{9-DOF-\textbf{Ganzkörperregler} (Basis + UR5e) als strikte Aufgabenhierarchie entwickelt: \textbf{0,01\,cm RMS} Greiferfehler (vorher 0,55\,cm), \textbf{10--13\,ms} pro Lösung.}
-        \resumeItemPlain{\textbf{MPC}-Abfangen rollender Objekte und Sichtbarkeitsaufgabe umgesetzt: Objekt \textbf{100\,\%} statt 29\,\% der Zeit im Blick (Sim.).}
-        \resumeItemPlain{Realen UR5e auf Geschwindigkeitsschnittstelle umgestellt: Acht-Bahn mit \textbf{0,12} statt 0,17\,cm RMS.}
-      \resumeItemListEnd
-    \resumeProject
-      {Steve -- Inbetriebnahme \& ROS-2-Integration}{\repo{ItsShriks/steve_hardware_bringup}}
-      {ROS 2 $\cdot$ MoveIt 2 $\cdot$ UR-Treiber / URCap $\cdot$ Robotiq 2F-85 $\cdot$ LiDAR / RGB-D $\cdot$ CANopen}{Hauptentwickler, Uni Bonn}
-      \resumeItemListStart
-        \resumeItemPlain{Basis, Arm, Greifer, LiDARs und Kameras integriert, die \textbf{beim Einschalten automatisch starten} (mit Watchdog); derselbe Code läuft in Simulation und am Roboter.}
-        \resumeItemPlain{Handkamera markerfrei auf \textbf{0,17\,cm RMS} kalibriert; Not-Halt und LiDAR-Schutzfeld als Sicherheitsstopp eingebunden.}
-      \resumeItemListEnd
-    \resumeProject
       {b-it bots @Home -- RoboCup@Home-Team}{Okt 2024 -- heute}
-      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ Docker $\cdot$ rosbag $\cdot$ Foxglove $\cdot$ Toyota HSR}{Offizielles Teammitglied, H-BRS}
+      {ROS 2 $\cdot$ MediaPipe $\cdot$ OpenCV $\cdot$ TF $\cdot$ C++17 $\cdot$ Python $\cdot$ Docker $\cdot$ Toyota HSR}{Offizielles Teammitglied, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Personenverfolgung auf dem Toyota HSR entwickelt (\textbf{95\,\%} Tracking-Erfolg); \textbf{Help Me Carry} bei RoboCup German Open 2025.}
-        \resumeItemPlain{Hardware-Adapter in C++17 / Python mit Docker-Deployments gebaut; Fehler mit rosbag, RViz und Foxglove behoben.}
+        \resumeItemPlain{\textbf{Personenverfolgung} und Intentionserkennung auf dem Toyota HSR mit MediaPipe und OpenCV entwickelt: \textbf{95\,\%} Tracking-Erfolg.}
+        \resumeItemPlain{Echtzeit-Erkennung von \textbf{Zeigegesten} (Strahlschnitt, TF zwischen Kamera-, Basis- und Arm-Frames) gebaut: Aufgabe \textbf{Help Me Carry} bei RoboCup German Open 2025 gelöst.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve -- Autonomes Greifen \& aktive Wahrnehmung}{\repo{ItsShriks/steve_wbc}}
+      {Python $\cdot$ ROS 2 $\cdot$ MuJoCo $\cdot$ RGB-D $\cdot$ VGN $\cdot$ MPC $\cdot$ hierarchisches QP $\cdot$ UR5e}{Masterarbeit, Humanoid Robots Lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Autonome Pipeline Fahren $\rightarrow$ Erkennen (Kopf- + Hand-RGB-D) $\rightarrow$ Verfolgen $\rightarrow$ \textbf{Greifen} entwickelt, inkl. MPC-Abfangen rollender Objekte; Greifen läuft am realen Roboter.}
+        \resumeItemPlain{9-DOF-\textbf{Ganzkörperregler} mit Sichtbarkeitsaufgabe umgesetzt: \textbf{0,01\,cm RMS} Greiferfehler (vorher 0,55\,cm), Objekt \textbf{100\,\%} statt 29\,\% der Zeit im Blick (Sim.).}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve -- Navigation, Sensorfusion \& Hardwareintegration}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ RTAB-Map $\cdot$ EKF $\cdot$ LiDAR / IMU $\cdot$ YOLO / VLM $\cdot$ Gazebo}{Hauptentwickler, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Eigenen \textbf{EKF}-Knoten zur Fusion von LiDAR, IMU und Encodern geschrieben und \textbf{Nav2} mit SLAM Toolbox / AMCL sowie 3D-\textbf{SLAM} (RTAB-Map) auf der realen Plattform integriert.}
+        \resumeItemPlain{YOLO, OpenYOLO3D, Mask3D und Vision-Language-Modelle für semantische Objektsuche eingebunden; derselbe Code läuft in MuJoCo, Gazebo und am realen Roboter.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

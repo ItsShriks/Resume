@@ -8,88 +8,96 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Language
-Profile
-Login DLR-Employee
-
-Jobs
-
-Careers
-
-DLR as an employer
-
-Please find our joint appointments and professorships on our website: Joint appointments / Professorships
-
-Apply now
-Engineer (f/m/x) - Dynamic and reactive robotic manipulation
-
-
-Job Description
-Req ID:  6725
-Place of work:  Oberpfaffenhofen
-Starting date:  baldmöglichst
-Career level:  Graduates
-Type of employment:  Part time, Full-time
-Duration of contract:  3 Jahre
-Remuneration: Remuneration is in accordance with the Collective Agreement for the Public Sector - Federal Government (TVöD-Bund).
-
-Enter the fascinating world of the German Aerospace Center (Deutsches Zentrum für Luft- und Raumfahrt e. V.; DLR) and help shape the future through research and innovation! We offer an exciting and inspiring working environment driven by the expertise and curiosity of our 12,000 employees from 100 nations and our unique infrastructure. Together, we develop sustainable technologies and thus contribute to finding solutions to global challenges. Would you like to join us in addressing this major future challenge? Then this is your place!
-
-The Institute of Robotics and Mechatronics develops robots that enable people to interact with their environment more effectively, efficiently and safely. The robots are designed to operate in environments that are inaccessible or dangerous for humans, whilst also supporting and assisting people in their work and everyday lives.
-
-
-
-What to expect
-
-The Department of Analysis and Control of Complex Robot Systems focuses on the task of instilling a desired system behaviour in a complex robot system, primarily using control engineering methods. The ‘Elastic Robot Control’ group’s scientific objective is to advance the fundamentals of robot control, planning and development, with a view to enabling compliant robots to achieve human-like movement performance and efficiency. The focus is on enabling these robots to operate in a wide variety of environments – including those involving human interaction – in a dynamic, precise, safe and robust manner.
-
-
-
-Your tasks
-
-Familiarisation with the current state of international research through literature reviews on control methods for robotic hands, and contact and friction models
-Conceptualisation of the assigned research project, including the formulation of testable research questions and working hypotheses
-Supporting development work on in-house robotic hands within an interdisciplinary team comprising mechanics, electronics and perception
-Design and theoretical analysis of new control laws, including passivity proofs
-Implementation in real-time-capable control software
-Experimental evaluation using a highly sensorised, multi-fingered robotic hand developed in-house
-Systematic test series to verify or falsify the hypotheses
-
-
-Your profil
-
-A completed university degree (Master’s / University Diploma) in engineering (e.g. in the fields of robotics, mechanical engineering or computer science) or other degree programmes relevant to the role
-Specialist knowledge in the fields of robotics, mechanical engineering and control engineering
-Research experience in the field of robotics
-Experience in the modelling, control and development of robotic hands or grippers
-Experience in the implementation of real-time controllers on hardware
-
-
-Remuneration is based on qualifications and pay band, up to pay band 13 of the TVöD.
-
-We offer
-
-DLR stands for diversity, appreciation and equality for all people. We promote independent work and the individual development of our employees both personally and professionally. To this end, we offer numerous training and development opportunities. Equal opportunities are of particular importance to us, which is why we want to increase the proportion of women in science and management in particular. Applicants with severe disabilities will be given preference if they are qualified.
-
-
-
-We look forward to getting to know you!
-
-
-
-If you have any questions about this position (Vacancy-ID 6725) please contact:
-
-
-
-Prof. Dr. Alin Olimpiu Albu-Schäffer
-Tel.: +49 8153 28 3689
-
-Apply now
-
-
-ImprintPrivacy PolicyTerms and conditions Accessibility StatementCookie-Manager Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab.
-
+Name of Role: Robotics Systems Engineer
+Location: Abu Dhabi, UAE
+About the Client
+Our client is a leading research and technology organization based in Abu Dhabi, UAE,
+focused on advancing innovative solutions across robotics, artificial intelligence, and
+autonomous systems.
+The organization conducts research and development in autonomous technologies,
+including unmanned aerial vehicles (UAVs), autonomous ground and marine vehicles,
+underwater robotics, swarm architectures, and advanced communication networks. Its
+work focuses on developing intelligent, reliable, and resilient autonomous systems for
+industrial and mission-critical applications.
+Role Overview
+Our client is seeking a Robotics Systems Engineer to perform system-level integration of
+various components on fixed-wing and VTOL aerial vehicles.
+The successful candidate will play a key role in designing, developing, and integrating the
+robotics software stack, including perception, control, planning, and decision-making
+systems. The role involves developing and integrating software solutions to achieve
+robust and resilient autonomy in dynamic and unstructured environments, including
+scenarios where GNSS availability is limited or unavailable.
+This is a hands-on engineering position requiring strong software development,
+embedded systems, and robotics integration experience, working closely with
+multidisciplinary engineering and research teams.
+Key Responsibilities
+• Design and develop customized software systems for fully autonomous aerial
+platforms.
+• Perform system-level integration of robotics components across fixed-wing
+and VTOL aircraft.
+• Integrate modular software components into a unified autonomy stack using
+simple, efficient, and maintainable engineering principles.
+• Develop and implement ROS and ROS2 components following good software
+engineering practices, including modularity, clarity, composition, and
+separation of concerns.
+• Develop and integrate embedded systems for autonomous robotic platforms.
+• Write efficient, readable, and maintainable code while conducting code
+reviews and improving existing software.
+• Collaborate with multidisciplinary teams across perception, control, decision-
+making, integration, and platform engineering.
+• Support the development of robust and resilient autonomous systems
+operating in dynamic and unstructured environments.
+• Integrate and troubleshoot communication interfaces between different
+hardware and software components.
+• Contribute to the realization, testing, and deployment of fully autonomous
+aerial platforms.
+Minimum Qualifications & Skills
+• Master's degree in Robotics, Computer Engineering, Aerospace Engineering,
+Aeronautical Engineering, Physics, Mechanical Engineering, or a related field.
+• Alternatively, a Bachelor's degree in one of the above disciplines combined
+with equivalent master's-level professional experience.
+• Strong interest and practical experience in robotics, programming, computer
+vision, mathematics, and embedded systems.
+• Strong experience with Gazebo or other robotics simulation platforms.
+• Experience with decision-making tools and concepts, particularly Behavior
+Trees and State Machines.
+• Strong understanding of multithreading, data structures, templates, and
+memory management.
+• Good programming skills in:
+• C/C++
+• ROS / ROS2
+• OpenCV
+• Python
+• Experience developing real-world autonomous vehicle applications,
+particularly projects completed before 2025.
+• Strong experience with serial communication protocols and device-to-device
+communication.
+• Familiarity with version control systems such as Git or SVN.
+• Experience using development and build tools such as Docker and CMake.
+• Excellent written and spoken English communication skills.
+• Self-motivated, independent, and capable of working effectively within
+multidisciplinary engineering teams.
+Preferred Qualifications & Skills
+• Familiarity with the PX4 autopilot software stack.
+• Experience with LiDAR-based or vision-based Simultaneous Localization and
+Mapping (SLAM).
+• Good understanding of GPS receivers and radio technologies.
+• Hands-on experience with STM32 microcontrollers.
+• Experience with PCB design using KiCad.
+• GPU optimization and performance tuning skills.
+• Familiarity with Agile methodologies and task management tools such as Jira
+or similar platforms.
+About us:
+ZEROGATE is a specialized provider of talent acquisition, talent outsourcing, and project delivery
+& management services, helping businesses achieve their goals through tailored, high-impact
+solutions. With expertise in sourcing globally recognized talent and managing complex projects,
+ZEROGATE supports clients with access to top-tier professionals, including technical
+consultants, PMOs, strategy consultants, and subject matter experts. By combining structured
+hiring processes, industry best practices, and client-focused project management, the company
+ensures efficient delivery, high-quality outcomes, and long-term partnerships built on trust,
+transparency, and measurable results.
+Want to know more?
+We invite you to follow us on LinkedIn
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

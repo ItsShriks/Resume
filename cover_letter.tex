@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Engineer (f/m/x) -- Dynamic and reactive robotic manipulation (Req ID 6725) -- DLR Institute of Robotics and Mechatronics, Oberpfaffenhofen.
+% Position: Robotics Systems Engineer -- via ZEROGATE for a research & technology organisation, Abu Dhabi, UAE.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Deutsches Zentrum f\"ur Luft- und Raumfahrt e.\,V. (DLR)}
-\newcommand{\clrole}{Engineer (f/m/x) -- Dynamic and reactive robotic manipulation}
+\newcommand{\clcompany}{ZEROGATE}
+\newcommand{\clrole}{Robotics Systems Engineer}
 
 \begin{document}
 
@@ -22,34 +22,33 @@
 \vspace{5pt}
 
 \textbf{To:} \\
-\clcompany \\
-Institute of Robotics and Mechatronics \\
-Prof.\ Dr.\ Alin Olimpiu Albu-Sch\"affer \\
-Oberpfaffenhofen
+\clcompany{} -- Talent Acquisition \\
+on behalf of your client \\
+Abu Dhabi, UAE
 
 \vspace{5pt}
-\textbf{Re: Application for the \clrole{} position (Req ID 6725)}
+\textbf{Re: Application for the \clrole{} position (Abu Dhabi)}
 
 \vspace{5pt}
-Dear Prof.\ Albu-Sch\"affer,
+Dear Hiring Team,
 
 \vspace{5pt}
-The Institute of Robotics and Mechatronics has shown how compliant, torque-controlled robots can move with human-like performance, and robotic hands are where that matters most: many contacts, fast reactions and little margin for error. I would like to bring my experience in manipulation control on real hardware to the Elastic Robot Control group as \clrole. I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg and have 4+ years of hands-on robotics.
+Making autonomy hold up outside the lab, when a sensor drops out or the environment is unstructured, is the part of robotics I enjoy most, and it is the core of this role. I would like to apply as \clrole{} for your client's autonomous systems programme. I have 4+ years in robotics, including two years full time at Sakar Robotics, and I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg.
 
 \vspace{4pt}
-\textbf{Robotic hands and grippers.} At the Humanoid Robots Lab of the University of Bonn I built a swap-in end-effector framework for our mobile manipulator Steve: a PSYONIC Ability Hand, a Unitree Dex5-1, a Robotiq 2F-85 or a camera-only tool is composed onto the robot at runtime, with MuJoCo models generated from the vendor URDFs. The Ability Hand grasps static, cluttered and rolling balls in simulation, and I brought the Ability Hand and the Robotiq gripper up on the real UR5e through the UR tool connector (\href{https://github.com/ItsShriks/steve_grasping}{github.com/ItsShriks/steve\_grasping}).
+\textbf{Real-world autonomous platforms, before 2025.} At Sakar Robotics (2021--2023) a 10-person team built several autonomous robots in parallel. As robotics engineer and Scrum Master I set up coordinate frames, LiDAR / IMU / encoder integration and ROS / ROS~2 navigation, turned CAD assemblies into URDF models for simulation, and owned hardware commissioning and configuration management. We contributed to \textbf{seven autonomous platforms}, \textbf{two delivered end-to-end}. Before that I built a low-cost LiDAR scanner and SLAM workflow for indoor mapping (published 2021).
 
 \vspace{4pt}
-\textbf{Designing a controller, testing it, and taking it to hardware.} Steve has to grasp from a table while its omnidirectional base keeps moving. With a weighted single QP, arm and base tasks fought each other and the gripper drifted by 0.55\,cm RMS. My hypothesis was that a strict priority order would remove this conflict, so I built a 9-DOF task hierarchy (end effector $>$ base $>$ posture), one constrained least-squares problem per level with the exact whole-body Jacobian, and compared both in the same figure-8 test: the error fell to \textbf{0.01\,cm RMS} at 10--13\,ms per solve. On the real robot I switched the UR5e to velocity commands (figure-8 error 0.17 $\rightarrow$ \textbf{0.12\,cm RMS}), calibrated the wrist camera to 0.17\,cm RMS, and Steve now completes full grasps on hardware. My master thesis extends this by coupling a visibility-aware MPC planner with a high-frequency TSID controller, connected by a C++17 ROS~2 bridge with real-time rigid-body dynamics checks.
+\textbf{System-level integration into one autonomy stack.} At the Humanoid Robots Lab of the University of Bonn I am the main developer of the ROS~2 stack for Steve, a mobile manipulator with an omnidirectional base, a UR5e arm, dual LiDARs, an IMU and several cameras. I integrated all of it over serial and CANopen interfaces in one ROS~2 / CMake workspace, so the robot comes up hands-off at power-on with a drive heartbeat watchdog, and the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}. On top of that I integrated Nav2 with SLAM Toolbox / AMCL and 3D RTAB-Map, and wrote a custom EKF node that fuses LiDAR, IMU and encoders for localisation without GNSS. For control, I replaced a weighted QP with a 9-DOF task hierarchy that cut end-effector error from 0.55 to \textbf{0.01\,cm RMS} while the base moves.
 
 \vspace{4pt}
-\textbf{Research and interdisciplinary work.} I have published on the design and analysis of a picking robot arm (IEEE) and on a robotic arm for waste sorting, and as a research assistant I root-caused sensor timing jitter and kept experiments reproducible. At Sakar Robotics I was Scrum Master of a 10-member engineering team, owned hardware commissioning and turned CAD assemblies into URDF models, contributing to seven robotic platforms and delivering two end-to-end.
+\textbf{Perception, decision-making and code quality.} With the b-it bots RoboCup@Home team I built person following and real-time pointing detection on the Toyota HSR with ROS~2, OpenCV and C++17: \textbf{95\% tracking success}, and the team completed ``Help Me Carry'' at RoboCup German Open 2025. I have built robot safety logic both as a SMACH state machine and as a py\_trees behaviour tree. At Navilan Solutions I shipped multithreaded C++/Qt applications (CMake) and Python services with Docker, automated tests and CI/CD quality gates, and as a research assistant I wrote CUDA-accelerated point cloud processing for UAV LiDAR data.
 
 \vspace{4pt}
-To be transparent: my controllers so far work at the velocity level, and I have not yet written passivity proofs or worked with detailed contact and friction models. These are exactly the parts of this role I want to grow into, and I would start with the literature review the position foresees.
+To be transparent: my hands-on work so far is on ground robots. My PX4 / ArduPilot experience comes from university workshops, plus HIL testing, and I have not yet integrated a fixed-wing or VTOL airframe. The serial-interface, localisation and ROS~2 integration skills above transfer directly, and aerial integration is exactly what I want to learn in depth.
 
 \vspace{4pt}
-I complete my M.Sc.\ in February 2027 and am available full time from January 2027; I am happy to relocate to the Munich area. My English is fluent (C2) and my German is at B2. I would be glad to show you the controller and grasping results in an interview.
+I complete my M.Sc.\ in February 2027 and am available full time from January 2027. I am happy to relocate to Abu Dhabi; I do not yet hold a UAE work permit and would need visa sponsorship. My English is fluent (C2). I would be glad to walk you through the Steve integration in an interview.
 
 \vspace{10pt}
 

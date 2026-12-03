@@ -1,25 +1,26 @@
-% Tailored: ZEROGATE (client: Abu Dhabi research org) -- Robotics Systems Engineer
+% Tailored: Larsen & Toubro -- ROS2 Software Engineer (Kurla, Mumbai)
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Autonomous Mobile Manipulator: System Integration \& Navigation}{\repo{ItsShriks/steve_ros2_ws}}
-      {C++ $\cdot$ Python $\cdot$ ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ RTAB-Map $\cdot$ EKF $\cdot$ Gazebo $\cdot$ MuJoCo}{Humanoid Robots Lab, Uni Bonn}
+      {Steve -- Autonomous Mobile Manipulator: ROS 2 Integration \& Navigation}{\repo{ItsShriks/steve_ros2_ws}}
+      {C++ $\cdot$ Python $\cdot$ ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ RTAB-Map $\cdot$ EKF $\cdot$ Gazebo $\cdot$ RViz $\cdot$ MuJoCo}{Humanoid Robots Lab, Uni Bonn}
       \resumeItemListStart
-        \resumeItemPlain{Integrated base, UR5e arm, gripper, dual LiDARs, cameras and IMU over \textbf{serial} and \textbf{CANopen} into \textbf{one ROS~2 / CMake stack} with hands-off start at power-on and a drive heartbeat watchdog; the same code runs in \textbf{Gazebo}, MuJoCo and on the \textbf{real robot}.}
+        \resumeItemPlain{Integrated base, UR5e arm, gripper, dual \textbf{LiDARs}, RGB-D \textbf{cameras} and \textbf{IMU} drivers over \textbf{serial} and \textbf{CANopen} into \textbf{one ROS~2 / CMake stack} with hands-off start at power-on and a drive heartbeat watchdog; the same code runs in \textbf{Gazebo}, MuJoCo and on the \textbf{real robot}.}
         \resumeItemPlain{Integrated \textbf{Nav2} with SLAM Toolbox / AMCL and 3D \textbf{RTAB-Map SLAM}, plus a custom \textbf{EKF} node fusing LiDAR, IMU and encoders, validated through real-robot commissioning and trajectory checks.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve -- Real-Time Whole-Body Control}{\repo{ItsShriks/steve_wbc}}
+      {Python $\cdot$ ROS 2 $\cdot$ MuJoCo $\cdot$ QP $\cdot$ MPC $\cdot$ UR5e}{Humanoid Robots Lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Replaced a weighted QP with a 9-DOF strict task hierarchy for base + arm at \textbf{10--13\,ms per solve}, cutting end-effector error from 0.55 to \textbf{0.01\,cm RMS} while the base moves.}
+        \resumeItemPlain{Switched the real UR5e to a \textbf{velocity interface} (figure-8 tracked at \textbf{0.12\,cm RMS} vs 0.17\,cm) with EM-stop and LiDAR protective-field safety stop.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home -- Autonomous Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
       {C++17 $\cdot$ Python $\cdot$ ROS 2 $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker $\cdot$ Toyota HSR}{Official team member, H-BRS}
       \resumeItemListStart
         \resumeItemPlain{Built person following and real-time pointing detection (TF transforms across camera, base and arm frames) with ROS~2 and \textbf{OpenCV}: \textbf{95\% tracking success}; team completed ``Help Me Carry'' at RoboCup German Open 2025.}
-        \resumeItemPlain{Calibrated RGB-D, LiDAR and odometry and wrote \textbf{C++17} / Python hardware adapters, debugging hardware-software issues with rosbag, RViz and Foxglove for reproducible \textbf{Docker} deployments.}
-      \resumeItemListEnd
-    \resumeProject
-      {Behaviour Trees \& State Machines for Robot Safety}{\repo{ItsShriks/AST-Assignments}}
-      {ROS 2 $\cdot$ Python $\cdot$ py\_trees\_ros $\cdot$ SMACH}{M.Sc. course project}
-      \resumeItemListStart
-        \resumeItemPlain{Built safety monitoring for a mobile robot (low battery, collision avoidance) both as a \textbf{SMACH state machine} and as a \textbf{py\_trees behaviour tree}, packaged as a reusable ROS~2 package.}
+        \resumeItemPlain{Calibrated RGB-D, LiDAR and odometry and wrote \textbf{C++17} / Python hardware adapters, debugging with rosbag, \textbf{RViz} and Foxglove for reproducible \textbf{Docker} deployments.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

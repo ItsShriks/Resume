@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Robotics Systems Engineer -- via ZEROGATE for a research & technology organisation, Abu Dhabi, UAE.
+% Position: ROS2 Software Engineer -- Larsen & Toubro, Kurla, Mumbai, India.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{ZEROGATE}
-\newcommand{\clrole}{Robotics Systems Engineer}
+\newcommand{\clcompany}{Larsen \& Toubro}
+\newcommand{\clrole}{ROS2 Software Engineer}
 
 \begin{document}
 
@@ -23,32 +23,29 @@
 
 \textbf{To:} \\
 \clcompany{} -- Talent Acquisition \\
-on behalf of your client \\
-Abu Dhabi, UAE
+Kurla, Mumbai \\
+Maharashtra, India
 
 \vspace{5pt}
-\textbf{Re: Application for the \clrole{} position (Abu Dhabi)}
+\textbf{Re: Application for the \clrole{} position (Kurla, Mumbai)}
 
 \vspace{5pt}
 Dear Hiring Team,
 
 \vspace{5pt}
-Making autonomy hold up outside the lab, when a sensor drops out or the environment is unstructured, is the part of robotics I enjoy most, and it is the core of this role. I would like to apply as \clrole{} for your client's autonomous systems programme. I have 4+ years in robotics, including two years full time at Sakar Robotics, and I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg.
+I studied in Mumbai and Pune and started my robotics career at Sakar Robotics in Pune, so the chance to build ROS~2 software for \clcompany{}'s robotic systems, at engineering scale and close to where I began, appeals to me a great deal. I would like to apply as \clrole{}. I have 4+ years in robotics, including two years full time in industry, and I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg, Germany.
 
 \vspace{4pt}
-\textbf{Real-world autonomous platforms, before 2025.} At Sakar Robotics (2021--2023) a 10-person team built several autonomous robots in parallel. As robotics engineer and Scrum Master I set up coordinate frames, LiDAR / IMU / encoder integration and ROS / ROS~2 navigation, turned CAD assemblies into URDF models for simulation, and owned hardware commissioning and configuration management. We contributed to \textbf{seven autonomous platforms}, \textbf{two delivered end-to-end}. Before that I built a low-cost LiDAR scanner and SLAM workflow for indoor mapping (published 2021).
+\textbf{Sensors, actuators and drivers in one ROS~2 stack.} At the Humanoid Robots Lab of the University of Bonn I am the main developer of the ROS~2 stack for Steve, a mobile manipulator with an omnidirectional base, a UR5e arm, a gripper, dual LiDARs, an IMU and several RGB-D cameras. I integrated the drivers over serial and CANopen into one ROS~2 / CMake workspace, so the robot comes up hands-off at power-on with a drive heartbeat watchdog, and the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}. On top of that I integrated Nav2 with SLAM Toolbox / AMCL and 3D RTAB-Map, and wrote a custom EKF node fusing LiDAR, IMU and encoders.
 
 \vspace{4pt}
-\textbf{System-level integration into one autonomy stack.} At the Humanoid Robots Lab of the University of Bonn I am the main developer of the ROS~2 stack for Steve, a mobile manipulator with an omnidirectional base, a UR5e arm, dual LiDARs, an IMU and several cameras. I integrated all of it over serial and CANopen interfaces in one ROS~2 / CMake workspace, so the robot comes up hands-off at power-on with a drive heartbeat watchdog, and the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}. On top of that I integrated Nav2 with SLAM Toolbox / AMCL and 3D RTAB-Map, and wrote a custom EKF node that fuses LiDAR, IMU and encoders for localisation without GNSS. For control, I replaced a weighted QP with a 9-DOF task hierarchy that cut end-effector error from 0.55 to \textbf{0.01\,cm RMS} while the base moves.
+\textbf{Performance for real-time control.} Steve has to keep its gripper precise while the base moves, but a weighted QP let the arm and base tasks fight each other: \textbf{0.55\,cm RMS} end-effector error. I rewrote the controller as a 9-DOF strict task hierarchy with the exact whole-body Jacobian, and switched the real UR5e to a velocity interface. Result: \textbf{0.01\,cm RMS} error at \textbf{10--13\,ms per solve}, and a figure-8 tracked on the real robot at 0.12\,cm RMS.
 
 \vspace{4pt}
-\textbf{Perception, decision-making and code quality.} With the b-it bots RoboCup@Home team I built person following and real-time pointing detection on the Toyota HSR with ROS~2, OpenCV and C++17: \textbf{95\% tracking success}, and the team completed ``Help Me Carry'' at RoboCup German Open 2025. I have built robot safety logic both as a SMACH state machine and as a py\_trees behaviour tree. At Navilan Solutions I shipped multithreaded C++/Qt applications (CMake) and Python services with Docker, automated tests and CI/CD quality gates, and as a research assistant I wrote CUDA-accelerated point cloud processing for UAV LiDAR data.
+\textbf{Delivering robots with a team.} At Sakar Robotics (2021--2023) I set up coordinate frames, LiDAR / IMU / encoder integration and ROS / ROS~2 navigation, built YOLO object detection and URDF models for simulation, and as Scrum Master of a 10-member team owned hardware commissioning: \textbf{seven autonomous platforms}, \textbf{two delivered end-to-end}. With the b-it bots RoboCup@Home team I built person following on the Toyota HSR with ROS~2, OpenCV and C++17 (\textbf{95\% tracking success}), and at Navilan Solutions I shipped C++ and Python services with Docker, automated tests and CI/CD.
 
 \vspace{4pt}
-To be transparent: my hands-on work so far is on ground robots. My PX4 / ArduPilot experience comes from university workshops, plus HIL testing, and I have not yet integrated a fixed-wing or VTOL airframe. The serial-interface, localisation and ROS~2 integration skills above transfer directly, and aerial integration is exactly what I want to learn in depth.
-
-\vspace{4pt}
-I complete my M.Sc.\ in February 2027 and am available full time from January 2027. I am happy to relocate to Abu Dhabi; I do not yet hold a UAE work permit and would need visa sponsorship. My English is fluent (C2). I would be glad to walk you through the Steve integration in an interview.
+I complete my M.Sc.\ in February 2027 and am available full time from January 2027. I am currently based in Germany and want to move back to India; I am happy to relocate to Mumbai and am eligible to work in India without sponsorship. As my German phone number may not be reachable from India, \textbf{email is the best way to contact me}. I would be glad to walk you through the Steve integration in an interview.
 
 \vspace{10pt}
 

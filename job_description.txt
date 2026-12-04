@@ -8,31 +8,96 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-Larsen & Toubro
-
-ROS2 Software Engineer
-Kurla, Maharashtra, India · 1 day ago · 87 people clicked apply
-
-About the job
-Skilled ROS2 Engineer to design, develop, and optimize robotic software solutions using the Robot Operating System 2 (ROS2), should have strong expertise in robotics middleware, real-time systems, and distributed communication frameworks, with hands-on experience in deploying ROS2 applications on embedded and edge platforms.
-
+Name of Role: Robotics Systems Engineer
+Location: Abu Dhabi, UAE
+About the Client
+Our client is a leading research and technology organization based in Abu Dhabi, UAE,
+focused on advancing innovative solutions across robotics, artificial intelligence, and
+autonomous systems.
+The organization conducts research and development in autonomous technologies,
+including unmanned aerial vehicles (UAVs), autonomous ground and marine vehicles,
+underwater robotics, swarm architectures, and advanced communication networks. Its
+work focuses on developing intelligent, reliable, and resilient autonomous systems for
+industrial and mission-critical applications.
+Role Overview
+Our client is seeking a Robotics Systems Engineer to perform system-level integration of
+various components on fixed-wing and VTOL aerial vehicles.
+The successful candidate will play a key role in designing, developing, and integrating the
+robotics software stack, including perception, control, planning, and decision-making
+systems. The role involves developing and integrating software solutions to achieve
+robust and resilient autonomy in dynamic and unstructured environments, including
+scenarios where GNSS availability is limited or unavailable.
+This is a hands-on engineering position requiring strong software development,
+embedded systems, and robotics integration experience, working closely with
+multidisciplinary engineering and research teams.
 Key Responsibilities
-
- Develop and maintain robotic applications using ROS2.
- Design and implement communication interfaces, middleware, and distributed systems.
- Integrate sensors, actuators, and hardware drivers with ROS2 nodes.
- Optimize performance for real-time robotic systems.
- Collaborate with cross-functional teams (electrical, AI/ML) to deliver end-to-end robotic solutions.
- Debug, test, and document software modules.
- Contribute to containerized deployments (Docker, Kubernetes).
- Strong proficiency in C++ and Python.
- Hands-on experience with ROS2
- Knowledge of real-time operating systems (RTOS) and embedded Linux.
- Experience with sensor integration (LiDAR, cameras, IMUs) and robotic perception.
- Familiarity with simulation tools (Gazebo, RViz, Ignition).
-
-
+• Design and develop customized software systems for fully autonomous aerial
+platforms.
+• Perform system-level integration of robotics components across fixed-wing
+and VTOL aircraft.
+• Integrate modular software components into a unified autonomy stack using
+simple, efficient, and maintainable engineering principles.
+• Develop and implement ROS and ROS2 components following good software
+engineering practices, including modularity, clarity, composition, and
+separation of concerns.
+• Develop and integrate embedded systems for autonomous robotic platforms.
+• Write efficient, readable, and maintainable code while conducting code
+reviews and improving existing software.
+• Collaborate with multidisciplinary teams across perception, control, decision-
+making, integration, and platform engineering.
+• Support the development of robust and resilient autonomous systems
+operating in dynamic and unstructured environments.
+• Integrate and troubleshoot communication interfaces between different
+hardware and software components.
+• Contribute to the realization, testing, and deployment of fully autonomous
+aerial platforms.
+Minimum Qualifications & Skills
+• Master's degree in Robotics, Computer Engineering, Aerospace Engineering,
+Aeronautical Engineering, Physics, Mechanical Engineering, or a related field.
+• Alternatively, a Bachelor's degree in one of the above disciplines combined
+with equivalent master's-level professional experience.
+• Strong interest and practical experience in robotics, programming, computer
+vision, mathematics, and embedded systems.
+• Strong experience with Gazebo or other robotics simulation platforms.
+• Experience with decision-making tools and concepts, particularly Behavior
+Trees and State Machines.
+• Strong understanding of multithreading, data structures, templates, and
+memory management.
+• Good programming skills in:
+• C/C++
+• ROS / ROS2
+• OpenCV
+• Python
+• Experience developing real-world autonomous vehicle applications,
+particularly projects completed before 2025.
+• Strong experience with serial communication protocols and device-to-device
+communication.
+• Familiarity with version control systems such as Git or SVN.
+• Experience using development and build tools such as Docker and CMake.
+• Excellent written and spoken English communication skills.
+• Self-motivated, independent, and capable of working effectively within
+multidisciplinary engineering teams.
+Preferred Qualifications & Skills
+• Familiarity with the PX4 autopilot software stack.
+• Experience with LiDAR-based or vision-based Simultaneous Localization and
+Mapping (SLAM).
+• Good understanding of GPS receivers and radio technologies.
+• Hands-on experience with STM32 microcontrollers.
+• Experience with PCB design using KiCad.
+• GPU optimization and performance tuning skills.
+• Familiarity with Agile methodologies and task management tools such as Jira
+or similar platforms.
+About us:
+ZEROGATE is a specialized provider of talent acquisition, talent outsourcing, and project delivery
+& management services, helping businesses achieve their goals through tailored, high-impact
+solutions. With expertise in sourcing globally recognized talent and managing complex projects,
+ZEROGATE supports clients with access to top-tier professionals, including technical
+consultants, PMOs, strategy consultants, and subject matter experts. By combining structured
+hiring processes, industry best practices, and client-focused project management, the company
+ensures efficient delivery, high-quality outcomes, and long-term partnerships built on trust,
+transparency, and measurable results.
+Want to know more?
+We invite you to follow us on LinkedIn
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

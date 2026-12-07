@@ -15,7 +15,7 @@ How to add something
       Link: github.com/ItsShriks/<repo>        (only if the repo is public)
       Tech: the tools and languages used
       - What I did, one line per point.
-      - Numbers if I have them (e.g. "95% tracking success").
+      - Numbers if I have them (e.g. "75% tracking success").
       Notes: anything the AI should know (e.g. "team of 2", "don't use this number").
 
 - For your strongest entries, add a STAR story. The CV only uses short bullets, but the

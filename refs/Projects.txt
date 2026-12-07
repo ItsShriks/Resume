@@ -116,7 +116,7 @@ When: Oct 2024 -- Present
 Where: H-BRS (extracurricular, official team member -- not a job)
 Tech: ROS 2, MediaPipe, OpenCV, C++17, Python, Docker, Toyota HSR
 - Person following and intention awareness on the Toyota HSR with ROS 2, MediaPipe and OpenCV:
-  95% tracking success rate.
+  75% tracking success rate.
 - Real-time pointing-gesture detection (ray intersection, TF transforms across camera, base and
   arm frames); helped the team complete "Help Me Carry" at RoboCup German Open 2025 (@Home).
 - Calibrated RGB-D, LiDAR and odometry; debugged hardware-software issues with rosbag, RViz and
@@ -132,9 +132,9 @@ STAR:
   Action: Built person following and intention awareness with ROS 2, MediaPipe and OpenCV;
     built pointing detection by intersecting the pointing ray with the scene, using TF
     transforms between camera, base and arm frames; calibrated RGB-D, LiDAR and odometry.
-  Result: 95% tracking success rate; the team completed Help Me Carry at RoboCup German
+  Result: 75% tracking success rate; the team completed Help Me Carry at RoboCup German
     Open 2025.
-  Missing: How was the 95% measured (how many runs)? Where did the team place overall?
+  Missing: How was the 75% measured (how many runs)? Where did the team place overall?
 
 ---------------------------------------------------------------------------
 PERSONAL & RESEARCH PROJECTS

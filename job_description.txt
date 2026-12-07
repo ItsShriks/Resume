@@ -8,96 +8,53 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Name of Role: Robotics Systems Engineer
-Location: Abu Dhabi, UAE
-About the Client
-Our client is a leading research and technology organization based in Abu Dhabi, UAE,
-focused on advancing innovative solutions across robotics, artificial intelligence, and
-autonomous systems.
-The organization conducts research and development in autonomous technologies,
-including unmanned aerial vehicles (UAVs), autonomous ground and marine vehicles,
-underwater robotics, swarm architectures, and advanced communication networks. Its
-work focuses on developing intelligent, reliable, and resilient autonomous systems for
-industrial and mission-critical applications.
-Role Overview
-Our client is seeking a Robotics Systems Engineer to perform system-level integration of
-various components on fixed-wing and VTOL aerial vehicles.
-The successful candidate will play a key role in designing, developing, and integrating the
-robotics software stack, including perception, control, planning, and decision-making
-systems. The role involves developing and integrating software solutions to achieve
-robust and resilient autonomy in dynamic and unstructured environments, including
-scenarios where GNSS availability is limited or unavailable.
-This is a hands-on engineering position requiring strong software development,
-embedded systems, and robotics integration experience, working closely with
-multidisciplinary engineering and research teams.
-Key Responsibilities
-• Design and develop customized software systems for fully autonomous aerial
-platforms.
-• Perform system-level integration of robotics components across fixed-wing
-and VTOL aircraft.
-• Integrate modular software components into a unified autonomy stack using
-simple, efficient, and maintainable engineering principles.
-• Develop and implement ROS and ROS2 components following good software
-engineering practices, including modularity, clarity, composition, and
-separation of concerns.
-• Develop and integrate embedded systems for autonomous robotic platforms.
-• Write efficient, readable, and maintainable code while conducting code
-reviews and improving existing software.
-• Collaborate with multidisciplinary teams across perception, control, decision-
-making, integration, and platform engineering.
-• Support the development of robust and resilient autonomous systems
-operating in dynamic and unstructured environments.
-• Integrate and troubleshoot communication interfaces between different
-hardware and software components.
-• Contribute to the realization, testing, and deployment of fully autonomous
-aerial platforms.
-Minimum Qualifications & Skills
-• Master's degree in Robotics, Computer Engineering, Aerospace Engineering,
-Aeronautical Engineering, Physics, Mechanical Engineering, or a related field.
-• Alternatively, a Bachelor's degree in one of the above disciplines combined
-with equivalent master's-level professional experience.
-• Strong interest and practical experience in robotics, programming, computer
-vision, mathematics, and embedded systems.
-• Strong experience with Gazebo or other robotics simulation platforms.
-• Experience with decision-making tools and concepts, particularly Behavior
-Trees and State Machines.
-• Strong understanding of multithreading, data structures, templates, and
-memory management.
-• Good programming skills in:
-• C/C++
-• ROS / ROS2
-• OpenCV
-• Python
-• Experience developing real-world autonomous vehicle applications,
-particularly projects completed before 2025.
-• Strong experience with serial communication protocols and device-to-device
-communication.
-• Familiarity with version control systems such as Git or SVN.
-• Experience using development and build tools such as Docker and CMake.
-• Excellent written and spoken English communication skills.
-• Self-motivated, independent, and capable of working effectively within
-multidisciplinary engineering teams.
-Preferred Qualifications & Skills
-• Familiarity with the PX4 autopilot software stack.
-• Experience with LiDAR-based or vision-based Simultaneous Localization and
-Mapping (SLAM).
-• Good understanding of GPS receivers and radio technologies.
-• Hands-on experience with STM32 microcontrollers.
-• Experience with PCB design using KiCad.
-• GPU optimization and performance tuning skills.
-• Familiarity with Agile methodologies and task management tools such as Jira
-or similar platforms.
-About us:
-ZEROGATE is a specialized provider of talent acquisition, talent outsourcing, and project delivery
-& management services, helping businesses achieve their goals through tailored, high-impact
-solutions. With expertise in sourcing globally recognized talent and managing complex projects,
-ZEROGATE supports clients with access to top-tier professionals, including technical
-consultants, PMOs, strategy consultants, and subject matter experts. By combining structured
-hiring processes, industry best practices, and client-focused project management, the company
-ensures efficient delivery, high-quality outcomes, and long-term partnerships built on trust,
-transparency, and measurable results.
-Want to know more?
-We invite you to follow us on LinkedIn
+Company logo for, Intrinsic.
+Intrinsic
+
+Forward Deployed Robotics Application Engineer
+Munich, Bavaria, Germany · 2 days ago · 53 people clicked apply
+Promoted by hirer · Responses managed off LinkedIn
+
+About the job
+Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near future – with software and data at the core.
+
+Our mission is to make industrial robotics intelligent, accessible, and usable for millions more businesses, entrepreneurs, and developers. We are a dynamic team of engineers, roboticists, designers, and technologists who are passionate about unlocking the creative and economic potential of industrial robotics.
+
+Role
+
+As a Forward Deployed Robotics Application Engineer, you will partner closely with external organizations to enable them to build, deliver, and scale their own robotic automation solutions on the Intrinsic platform. Rather than driving customer solutions directly, you will act as a technical advisor and co-developer, supporting partner teams across the APAC region in architecting solutions, integrating core capabilities, and maintaining long-term technical success. By enabling users to fully leverage Intrinsic’s product suite, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
+
+How your work moves the mission forward
+
+Support and empower our partner teams and external developers as they build, deploy, and scale robotic automation solutions powered by Intrinsic`s product suite.
+Contribute to projects directly by designing, implementing, testing, and maintaining high-quality software assets.
+Collaborate on research projects alongside key industry and academic partners, guiding technical integration and implementation of Intrinsic’s product suite.
+Help partners navigate Intrinsics product suite to maximize ecosystem interoperability and solution modularity.
+Maintain clear technical communication across internal product teams and partner stakeholders, channeling partner requirements into Intrinsic's core product roadmap.
+
+Skills you will need to be successful
+
+Bachelor’s degree in Robotics, Mechatronics, Computer Science, or a related technical field, or equivalent practical experience.
+Proven track record of delivering modern industrial automation solutions into production, with a demonstrated ability to navigate ambiguity, debug issues and drive results.
+Advanced end-to-end understanding of industrial automation systems and the ability to guide customers to scalable solutions.
+Proficiency in modern software development, specifically with C++ and/or Python in a professional environment.
+A passion for being part of a forward deployed team that, together with functions like BD and Product, engages closely with our users every day.
+Professional fluency in English and a willingness to frequently travel internationally to support customer engagements in the EMEA region.
+
+Skills that will differentiate your candidacy
+
+Demonstrable experience in one or more of the following areas: industrial robot programming (e.g., Fanuc, KUKA, UR, ABB, Yaskawa), PLC programming (e.g., Beckhoff, Siemens), machine vision or industrial bus systems (especially EtherCAT), virtual commissioning and simulation.
+Demonstrable experience of deploying automation systems do the shopfloor.
+Experience with cloud-native technologies and distributed systems, including Kubernetes, gRPC, Protobuf, Bazel, and real-time architectures.
+Ability to build responsive, custom operator interfaces using modern web frameworks such as Angular.
+Familiarity writing code that leverages Intrinsic Open Core, ROS (2), its major frameworks and Gazebo.
+Experience working in multidisciplinary project teams to deploy robotic systems.
+
+The base salary for this full-time position is between 102.000 - 104.550€ + 15% bonus + equity + benefits. Your recruiter will share more about the specific salary range for your targeted location during the hiring process.
+
+At Intrinsic, we are proud to be an equal opportunity workplace. Employment at Intrinsic is based solely on a person's merit and qualifications directly related to professional competence. Intrinsic does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. It is Intrinsic’s policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity.
+
+If you have a disability or special need that requires accommodation, please contact us at: candidate-support@intrinsic.ai.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

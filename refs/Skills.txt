@@ -19,6 +19,8 @@ Machine learning: PyTorch, TensorFlow, CUDA, PointNet / PointNet++, behavioural 
   Bayesian networks, Gaussian mixture models
 Human-robot interaction: Pepper (qiBullet), Rasa chatbot, text-to-speech
 Simulation: MuJoCo, Gazebo, Isaac Sim, Webots, ARGoS, URDF / Xacro / MJCF, PX4, ArduPilot
+Networking: DDS / Fast DDS configuration (unicast discovery), Ethernet / Wi-Fi robot networks,
+  DHCP & routing (NetworkManager), SSH, udev rules
 Software & tools: Python, Modern C++ (C++17), C#, Qt, Linux, Git, Docker, CI/CD, FastAPI,
   NumPy, Pandas, JSON / YAML, rosbag, RViz, Foxglove Studio, ONNX
 Hardware & CAD: embedded systems, NVIDIA Jetson, Arduino, Raspberry Pi, Dynamixel,

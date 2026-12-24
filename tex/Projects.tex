@@ -1,26 +1,26 @@
-% Angepasst: OVGU Magdeburg -- Wiss. Mitarbeiter*in Kognitive Robotik in der Notfallmedizin (221/2026)
+% Angepasst: BMW Group -- Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049
 %-----------PROJEKTE-----------------
 \section{Projekte}
 \resumeSubHeadingListStart
     \resumeProject
-      {b-it bots @Home -- RoboCup@Home-Team}{Okt 2024 -- heute}
-      {ROS 2 $\cdot$ MediaPipe $\cdot$ OpenCV $\cdot$ TF $\cdot$ C++17 $\cdot$ Python $\cdot$ Docker $\cdot$ Toyota HSR}{Offizielles Teammitglied, H-BRS}
+      {Steve: Simulation eines mobilen Manipulators}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ Python $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ URDF / MJCF $\cdot$ MoveIt 2 $\cdot$ UR5e $\cdot$ pytest}{Hauptentwickler, Uni Bonn, Mär 2026 -- heute}
       \resumeItemListStart
-        \resumeItemPlain{\textbf{Personenverfolgung} und Intentionserkennung auf dem Toyota HSR mit MediaPipe und OpenCV entwickelt: \textbf{95\,\%} Tracking-Erfolg.}
-        \resumeItemPlain{Echtzeit-Erkennung von \textbf{Zeigegesten} (Strahlschnitt, TF zwischen Kamera-, Basis- und Arm-Frames) gebaut: Aufgabe \textbf{Help Me Carry} bei RoboCup German Open 2025 gelöst.}
+        \resumeItemPlain{\textbf{MuJoCo-Simulation} mit autonomem Ablauf vom Fahren über das Greifen bis zum Anheben aufgebaut; derselbe ROS-2-Code läuft in MuJoCo, Gazebo und am realen Roboter.}
+        \resumeItemPlain{\textbf{Sim-to-Real-Abweichung} über \textbf{151 Läufe} am realen Roboter gemessen und geschätzte Simulationswerte ersetzt, z.\,B. rund 220\,ms Verzögerung der Basis und 94\,ms Erkennungslatenz (Median).}
       \resumeItemListEnd
     \resumeProject
-      {Steve -- Autonomes Greifen \& aktive Wahrnehmung}{\repo{ItsShriks/steve_wbc}}
-      {Python $\cdot$ ROS 2 $\cdot$ MuJoCo $\cdot$ RGB-D $\cdot$ VGN $\cdot$ MPC $\cdot$ hierarchisches QP $\cdot$ UR5e}{Masterarbeit, Humanoid Robots Lab, Uni Bonn}
+      {Schwarmrobotik-Simulation}{\repo{ItsShriks/Collective_Robotics}}
+      {ARGoS (C++) $\cdot$ Python $\cdot$ NumPy $\cdot$ NetworkX $\cdot$ Matplotlib}{Zweierteam, H-BRS, Apr 2025 -- Jun 2025}
       \resumeItemListStart
-        \resumeItemPlain{Autonome Pipeline Fahren $\rightarrow$ Erkennen (Kopf- + Hand-RGB-D) $\rightarrow$ Verfolgen $\rightarrow$ \textbf{Greifen} entwickelt, inkl. MPC-Abfangen rollender Objekte; Greifen läuft am realen Roboter.}
-        \resumeItemPlain{9-DOF-\textbf{Ganzkörperregler} mit Sichtbarkeitsaufgabe umgesetzt: \textbf{0,01\,cm RMS} Greiferfehler (vorher 0,55\,cm), Objekt \textbf{100\,\%} statt 29\,\% der Zeit im Blick (Sim.).}
+        \resumeItemPlain{Verhaltensbasierte Regler für Kollisionsvermeidung, Flächenabdeckung und Aggregation mehrerer Roboter entwickelt und im \textbf{ARGoS-Simulator} umgesetzt.}
+        \resumeItemPlain{Schwarmmodelle in \textbf{Python} für Sammelaufgaben (Foraging) und kollektive Entscheidungen programmiert; eine Schwarmsimulation auf ein Markov-Modell reduziert.}
       \resumeItemListEnd
     \resumeProject
-      {Steve -- Navigation, Sensorfusion \& Hardwareintegration}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ RTAB-Map $\cdot$ EKF $\cdot$ LiDAR / IMU $\cdot$ YOLO / VLM $\cdot$ Gazebo}{Hauptentwickler, Uni Bonn}
+      {UR5-Bewegungsbibliothek mit LLM-Co-Pilot}{\repo{ItsShriks/ur5_simulation}}
+      {ROS Noetic $\cdot$ Gazebo $\cdot$ MoveIt $\cdot$ KDL $\cdot$ Python $\cdot$ Hugging Face Transformers}{Jan 2025}
       \resumeItemListStart
-        \resumeItemPlain{Eigenen \textbf{EKF}-Knoten zur Fusion von LiDAR, IMU und Encodern geschrieben und \textbf{Nav2} mit SLAM Toolbox / AMCL sowie 3D-\textbf{SLAM} (RTAB-Map) auf der realen Plattform integriert.}
-        \resumeItemPlain{YOLO, OpenYOLO3D, Mask3D und Vision-Language-Modelle für semantische Objektsuche eingebunden; derselbe Code läuft in MuJoCo, Gazebo und am realen Roboter.}
+        \resumeItemPlain{\textbf{Gazebo-Simulation} eines UR5 mit Python-API für Gelenk- und lineare kartesische Bewegungen aufgebaut, mit kollisionsfreier Bahnplanung über MoveIt.}
+        \resumeItemPlain{\textbf{LLM-Co-Pilot} auf Basis von Open-Source-Modellen integriert, der passenden Code für diese API vorschlägt.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

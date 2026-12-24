@@ -1,3 +1,5 @@
+/humanizer:humanizer
+
 ================================================================================
   PROMPT ZUM ANPASSEN VON LEBENSLAUF & ANSCHREIBEN — Shrikar Nakhye  (Branch: Deutsch, Sprache: DEUTSCH)
   1. Stellenanzeige zwischen die beiden STELLENANZEIGE-Markierungen einfügen.
@@ -8,73 +10,106 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [STELLENANZEIGE — UNTERHALB DIESER ZEILE EINFÜGEN]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Logo
-STELLEN­AUSSCHREI­BUNG 221/2026
-Die Otto-von-Guericke- Universität Magdeburg (OVGU) ist eine forschungsstarke, regional vernetzte und international orientierte Profiluniversität.
-
-Banner
-An der Fakultät für Elektrotechnik und Informationstechnik ist am Fachbereich Neuro-Informationstechnik - vorbehaltlich der Mittelzuweisung - eine Stelle als
-
-Wissenschaftliche*r Mitarbeiter*in (w/m) Wissenschaftlicher Mitarbeiterin (m/w/d) – Kognitive Robotik in der Notfallmedizin
-zu besetzen.
-
-
-Entgelt­gruppe:
-13 TV-L
-Ein­stellungs­datum:
-zum nächstmögl. Zeitpunkt
-Befristung:
-31.12.2028
-Arbeitszeit:
-75-100 %
-Wir sind eine Universität mit Schwerpunkten in den Ingenieur- und Naturwissenschaften sowie Wirtschaftswissenschaft, Humanwissenschaften und Medizin. 13.000 Studierenden aus dem In- und Ausland sowie ca. 3.000 Beschäftigten bieten wir hervorragende Studien- und Arbeitsbedingungen.
-Zur Verstärkung unseres NIT-Forschungsteams im Bereich Mensch-Roboter-Kollaboration in der Medizin ist, zum nächstmöglichen Zeitpunkt, eine Stelle im Umfang von 75–100%, unter dem Vorbehalt der Bewilligung, zu besetzen. Die Stelle ist zunächst bis zum 31.12.2028 befristet; eine Verlängerung wird bei sehr guten Leistungen und entsprechender Mittelverfügbarkeit angestrebt. Die Möglichkeit zur Promotion bzw. Postdoc-Qualifikation ist gegeben.
-
-Ziel des Forschungsvorhabens ist die Entwicklung eines robusten und intelligenten Robotersystems für den Anwendungsfall „Assistenz in der interventionell-radiologischen Notfall- und Regelversorgung“. Das System soll interventionell tätige Ärztinnen und Ärzte entlasten und ein effizientes Management von Instrumenten, Medizinprodukten und Verbrauchsmaterialien ermöglichen. Aufgrund der komplexen und hochfrequentierten Abläufe in der interventionellen Regel- und Notfallversorgung ist ein hohes Maß an Resilienz, Autonomie, Situationsverständnis, sicherer Interaktion und motorischer Intelligenz erforderlich.
-
-Ihre Aufgaben:
-Entwicklung und Implementierung innovativer Methoden aus den Bereichen Robotik und maschinelles Lernen zur Verbesserung der Autonomie, Wahrnehmung und Mensch-Roboter-Interaktion in der interventionell-radiologischen Notfall-/Regelversorgung
-Planung, Durchführung und Auswertung von Experimenten mit Sensordaten sowie iterative Optimierung von Algorithmen und Systemkomponenten
-Integration, Wartung und Weiterentwicklung von Softwaremodulen innerhalb von ROS2-basierten Systemarchitekturen
-Erforschung und Anwendung moderner Ansätze aus Deep Learning, Computer Vision, Sensorfusion und Reinforcement Learning
-Modellierung und Interpretation von Nutzeraktionen in multipersonellen OP-Umgebungen
-Entwicklung autonomer Strategien zur Aufgabenidentifikation und -ausführung mittels robotischer Aktorik
-Sicherstellung hoher Qualitätsstandards durch strukturierte Testverfahren, Simulationen und Code-Reviews.
-Ihr Profil:
-abgeschlossenes wissenschaftliches Hochschulstudium (Master/Diplom) in Informatik, Mechatronik, Informationstechnik, Physik oder einem verwandten Fachgebiet
-fundierte Kenntnisse im Bereich der Sensordatenverarbeitung und Robotik
-praktische Erfahrung mit Machine Learning / Deep Learning, z. B. in Objekterkennung, Klassifikation, Reinforcement Learning
-sicherer Umgang mit gängigen ML-Frameworks wie PyTorch und/oder TensorFlow.
-Erfahrung im Einsatz von ROS / ROS2, insbesondere in den Bereichen Navigation, SLAM, Pfadplanung und Hardwareintegration
-sehr gute Kenntnisse in C++ und/oder Python für performante Entwicklungs- und Prototyping-Workflows
-Vertrautheit mit modernen Software-Engineering-Praktiken (CI/CD, Code Reviews, Versionskontrolle mit Git, Dokumentation)
-wünschenswert: Erfahrung in der Verarbeitung großer Sensordatenmengen sowie in der Entwicklung von Algorithmen für autonome Systeme (Lokalisierung, Mapping, Entscheidungsfindung)
-sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift (mind. Niveau C1)
-hohes Maß an Selbstständigkeit sowie Bereitschaft und Fähigkeit zur interdisziplinären Zusammenarbeit
-Teamfähigkeit, Kreativität und Innovationsfreude zur Entwicklung neuer Ansätze in Robotik und KI
-Unser Angebot:
-Im Fachgebiet Neuro-Informationstechnik der OVGU erwartet Sie die Mitarbeit innerhalb eines motivierten, interdisziplinären Teams bei der Bearbeitung spannender und abwechslungsreicher Schwerpunkte der Robotik, Computer Vision für medizinische und industrielle Anwendungen, intelligente Systeme, Mensch-Roboter-Kollaboration sowie auch künstlicher Intelligenz. In Ihrem Aufgabenfeld bietet sich für Sie die Möglichkeit Verantwortung zu übernehmen und eigene Ideen einzubringen. Sie erhalten Einblicke in hochexklusive Forschungsfelder der Arbeitsgruppe und knüpfen wegweisende Kontakte in die Industrie und nationale wie auch internationale Forschungseinrichtungen. Es besteht die Möglichkeit zur Promotion, die auch von dem Fachgebietsleiter unterstützt wird.
-
-Bei inhaltlichen Fragen zur ausgeschriebenen Stelle wenden Sie sich bitte an Herrn Prof. Ayoub Al-Hamadi: ayoub.al-hamadi@ovgu.de.
-
-Sie profitieren von unseren Strukturen und Angeboten für Nachhaltigkeit, Diversität, Familienfreundlichkeit und Personalentwicklung. Unser Standort im Zentrum einer florierenden, belebten und familienfreundlichen Landeshauptstadt garantiert eine hohe Lebensqualität und vielfältige Freizeitmöglichkeiten. Weitere Informationen erhalten Sie unter www.ovgu.de/karriere.
-
-Die Otto-von-Guericke-Universität Magdeburg ist Unterzeichnerin der Charta der Vielfalt. Ihre Bewerbung ist bei uns willkommen, unabhängig von Geschlecht, kultureller und sozialer Herkunft, Alter oder sexueller Orientierung. Bewerbungen von schwerbehinderten Menschen und ihnen Gleichgestellten werden bei gleicher Eignung, Befähigung und fachlicher Qualifikation bevorzugt berücksichtigt. Die Otto-von-Guericke-Universität Magdeburg setzt sich für die berufliche Gleichstellung von Frauen und Männern ein.
-
-Bitte beachten Sie die Informationen zur Erhebung personenbezogener Daten unter: https://www.uni-magdeburg.de/Datenschutz_Bewerber.html
-
-Ihre vollständige Bewerbung (Motivationsschreiben, Lebenslauf, Zeugnisse) senden Sie bitte bis zum
-25. November 2026 über das Online-Bewerbungsportal.
+ZUM HAUPTINHALT SPRINGEN
+BMW Logo
+BMW LogoMINI LogoRolls Royce Logo
+BMW Logo
+BMW LogoMINI LogoRolls Royce Logo
+Schüler:innen
+Studierende
+Direkteinsteiger:innen
+Arbeitsbereiche
+Standorte
+Beyond The Road
+Login
 
 
-www.ovgu.de
+Suche
+Kontakt
 
-Otto-von-Guericke-Universität Magdeburg
-Dezernat Personalwesen
+Forschung / Vorentwicklung
+München
+28.10.2026
+Praktikant Robotik und Logistiksimulation (w/m/x)
+THEORETISCH DIE BESTE ENTSCHEIDUNG. PRAKTISCH AUCH.
+TEILE DEINE LEIDENSCHAFT.
+Nur hochprofessionelle Abläufe in dynamischen Teams produzieren innovative Spitzentechnologie. Aber Fahrfreude wird bei uns von der Entwicklung bis zur Fertigung vor allem auch mit Spaß an der Arbeit und Begeisterung für das gemeinsame Projekt realisiert. Deshalb geben wir Studierenden bei uns nicht nur die Gelegenheit zum Zuhören, sondern auch zum Mitreden und Weiterdenken.
+Unser Team bei der BMW Group koordiniert als zentrale Steuerungseinheit wichtige Logistik-Innovationsthemen. Im Rahmen deines Praktikums unterstützt du uns bei verschiedenen Themen rund um Robotik und Simulation.
+Was erwartet dich?
+Du unterstützt bei der Simulation robotischer Systeme für innovative Logistiklösungen.
+Außerdem wirkst du mit bei der Erarbeitung von Konzeptvorschlägen für innovative Logistikprozesse.
+Darüber hinaus unterstützt du bei Forschungsprojekten rund um Robotik und Logistik.
+Zudem trägst du koordiniert zur Zusammenarbeit mit Fachbereichen, IT-Teams, Produktion und weiteren Projektbeteiligten bei.
+Außerdem wirkst du beim Einsatz von KI-Agenten mit.
 
-Familie
-FidH Logo
-Zurück zur Übersicht Online-Bewerbung
+Was bringst du mit?
+Studium der Informatik, Robotik, Logistik oder eines vergleichbaren Studiengangs, möglichst ab dem vierten Semester.
+Interesse an digitalen Supply-Chain-, Logistik- und Robotikthemen.
+Analytische, strukturierte und sorgfältige Arbeitsweise.
+Sicherer Umgang mit MS Office.
+Kenntnisse in Python, ROS oder vergleichbaren Technologien sowie erste Erfahrungen mit Blender oder Omniverse.
+Eigeninitiative, Engagement sowie professionelles Zeitmanagement und gute Team- und Kommunikationsfähigkeit.
+Gute Deutsch- und Englischkenntnisse in Wort und Schrift.
+
+Bringst du Begeisterung für neue Technologien und ein innovatives Umfeld mit? Dann bewirb dich jetzt!
+
+Was bieten wir dir?
+Umfassendes Mentoring & Onboarding.
+Persönliche & fachliche Weiterentwicklung.
+Flexible Arbeitszeiten.
+Mobilarbeit.
+Attraktive & faire Vergütung.
+Apartments für Studierende (nach Verfügbarkeit & nur am Standort München).
+Und vieles mehr siehe bmw.jobs/waswirbieten
+
+Startdatum: ab frühestens 01.12.2026
+Dauer: 6 Monate
+Arbeitszeit: Vollzeit
+
+Hilfreiche Tipps zu deiner Bewerbung und dem Bewerbungsprozess findest du hier.
+
+Wir bei der BMW Group legen großen Wert auf Gleichbehandlung und Chancengleichheit. Unsere Recruiting-Entscheidungen basieren auf der Persönlichkeit, den Erfahrungen und Fähigkeiten der Bewerber:innen. Mehr dazu hier.
+Praktikant Robotik und Logistiksimulation (w/m/x)
+Unternehmensbereich:
+BMW AG
+Standort:
+München
+Arbeitsbereich:
+Forschung / Vorentwicklung
+Job ID:
+197049
+Veröffentlichungsdatum:
+28.10.2026
+
+Seite drucken
+URL of this page was copied to paste buffer
+
+
+
+JETZT BEWERBEN
+BMW Logo
+BMW LogoMINI LogoRolls Royce Logo
+UNSERE MARKEN
+BMW
+MINI
+Rolls-Royce Motor Cars
+BMW Motorrad
+BMW GROUP ERLEBEN
+BMW Group
+BMW Welt
+BMW Museum
+BMW Group Classic
+SERVICES
+BMW Group Newsroom
+BMW Group Financial Services
+BMW Group Karriere weltweit
+Sitemap
+Rechtliche Hinweise
+Cookies
+Impressum
+Kontakt
+Datenschutz
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [ENDE DER STELLENANZEIGE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

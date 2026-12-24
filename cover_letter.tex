@@ -1,8 +1,8 @@
 %! jobname = Anschreiben_Shrikar_Nakhye
 %------------------------
 % Anschreiben (Deutsch) -- wird für jede Bewerbung neu geschrieben.
-% Stelle      : Wissenschaftliche*r Mitarbeiter*in (m/w/d) -- Kognitive Robotik in der Notfallmedizin (Ausschreibung 221/2026)
-% Unternehmen : Otto-von-Guericke-Universität Magdeburg, Fachgebiet Neuro-Informationstechnik
+% Stelle      : Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049
+% Unternehmen : BMW Group (BMW AG), München
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -22,34 +22,30 @@
 \vspace{4pt}
 
 \textbf{An:} \\
-Otto-von-Guericke-Universität Magdeburg \\
-Fakultät für Elektrotechnik und Informationstechnik \\
-Fachgebiet Neuro-Informationstechnik \\
-Herrn Prof. Ayoub Al-Hamadi
+BMW AG \\
+Recruiting, Forschung / Vorentwicklung \\
+München
+
+\vspace{8pt}
+\textbf{Betreff: Bewerbung als Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049}
+
+\vspace{8pt}
+Liebes Recruiting-Team der BMW Group,
 
 \vspace{5pt}
-\textbf{Betreff: Bewerbung als Wissenschaftlicher Mitarbeiter (m/w/d) -- Kognitive Robotik in der Notfallmedizin (Ausschreibung 221/2026)}
+wer neue Logistikprozesse in der Simulation plant, muss sich darauf verlassen können, dass sich der Roboter später in der Halle genauso verhält. An dieser Frage arbeite ich an der Universität Bonn mit einem realen mobilen Manipulator. In eurem Team, das bei der BMW Group die Logistik-Innovationsthemen koordiniert, möchte ich diese Erfahrung auf Abläufe in Logistik und Produktion anwenden.
 
 \vspace{5pt}
-Sehr geehrter Herr Prof. Al-Hamadi,
+\textbf{Simulation robotischer Systeme.} Ich bin Hauptentwickler der ROS-2-Software von \textit{Steve}, einem Roboter mit omnidirektionaler Basis und UR5e-Arm. Unsere MuJoCo-Simulation rechnete anfangs mit geschätzten Werten. Um sie realistischer zu machen, habe ich \textbf{151 Läufe} des echten Roboters ausgewertet und die Schätzungen, wo die Daten es zuließen, durch Messwerte ersetzt. Dabei zeigte sich zum Beispiel, dass die Basis Fahrbefehlen rund 220\,ms verzögert folgt und eine rollende Kugel achtmal schneller abbremst als angenommen. Derselbe Code läuft heute in MuJoCo, in Gazebo und am realen Roboter (\repo{ItsShriks/steve_ros2_ws}).
 
-\vspace{3pt}
-ein Roboter, der in der interventionellen Radiologie Instrumente und Verbrauchsmaterial bereitstellt, muss zwei Dinge zugleich können: verstehen, was die Menschen um ihn herum gerade tun, und Objekte zuverlässig autonom greifen. Genau an diesen beiden Fragen arbeite ich seit zwei Jahren an realen Robotern -- in der Mensch-Roboter-Interaktion im RoboCup@Home-Team und in der mobilen Manipulation in meiner Masterarbeit. Ihr Vorhaben, interventionell tätige Ärztinnen und Ärzte so zu entlasten, möchte ich als wissenschaftlicher Mitarbeiter mit Promotionsperspektive voranbringen.
+\vspace{5pt}
+\textbf{KI und Omniverse.} Für einen simulierten UR5 habe ich eine Bewegungsbibliothek in Python geschrieben und einen kleinen LLM-Co-Piloten ergänzt, der Code für deren Schnittstelle vorschlägt (\repo{ItsShriks/ur5_simulation}). Darauf möchte ich beim Einsatz von KI-Agenten in eurem Team aufbauen. Aus der Omniverse-Welt kenne ich bisher die Grundlagen von Isaac Sim. Mit MuJoCo und Gazebo habe ich deutlich mehr gearbeitet, und dieses Wissen hilft mir bei der Einarbeitung.
 
-\vspace{3pt}
-\textbf{Nutzeraktionen erkennen und interpretieren.} Bei RoboCup@Home muss der Toyota HSR in der Aufgabe \textit{Help Me Carry} einer Person folgen und verstehen, auf welche Tasche sie zeigt. Als Kernmitglied für Wahrnehmung und Navigation habe ich die Personenverfolgung und Intentionserkennung mit ROS 2, MediaPipe und OpenCV entwickelt und die Zeigegesten-Erkennung gebaut, indem ich den Zeigestrahl mit der Szene schneide (TF zwischen Kamera-, Basis- und Arm-Frames). Ergebnis: \textbf{95\,\%} Tracking-Erfolg, und unser Team hat Help Me Carry bei den RoboCup German Open 2025 gelöst.
+\vspace{5pt}
+\textbf{Zusammenarbeit und Praxis.} Bei Sakar Robotics in Pune entstanden mehrere Roboterplattformen parallel. Als Scrum Master habe ich das 10-köpfige Entwicklungsteam koordiniert, CAD-Baugruppen in simulationsfähige URDF-Modelle überführt und die Inbetriebnahme der Hardware verantwortet. Ich habe dort an \textbf{7 Plattformen} mitgewirkt, 2 davon haben wir vollständig ausgeliefert. Industrieroboter kenne ich aus einem Praktikum bei SSIG, wo ich ABB-Roboter in RobotStudio für Pick-and-Place-Abläufe programmiert habe.
 
-\vspace{3pt}
-\textbf{Autonome Aufgabenausführung mit robotischer Aktorik.} Unser Mobilmanipulator \textit{Steve} (Uni Bonn, UR5e auf omnidirektionaler Basis) soll greifen, während die Basis weiterfährt. Mit einem gewichteten QP arbeiteten Arm und Basis gegeneinander, der Greifer wich um 0,55\,cm RMS ab. Ich habe einen 9-DOF-Ganzkörperregler als strikte Aufgabenhierarchie geschrieben: \textbf{0,01\,cm RMS} bei 10--13\,ms pro Lösung. Eine Sichtbarkeitsaufgabe hält die Kamera 100\,\% statt 29\,\% der Zeit auf dem Objekt (Simulation); das Greifen läuft auf dem realen Roboter (\repo{ItsShriks/steve_wbc}).
-
-\vspace{3pt}
-\textbf{ROS 2, SLAM und Sensorfusion.} Als Hauptentwickler des ROS-2-Stacks von Steve habe ich einen eigenen EKF-Knoten für LiDAR, IMU und Encoder, Nav2 mit SLAM Toolbox und 3D-SLAM mit RTAB-Map integriert; derselbe Code läuft in MuJoCo, Gazebo und am realen Roboter -- eine Voraussetzung für das sichere Testen in Simulation.
-
-\vspace{3pt}
-\textbf{Deep Learning auf großen Sensordaten.} Als Research Assistant an der H-BRS habe ich PointNet und PointNet++ in PyTorch für die Segmentierung von UAV-LiDAR-Punktwolken eingesetzt (0,80 mIoU, vorläufig gegenüber Pseudo-Labels) und Annotationen per RANSAC + ICP mit 98,8\,\% Inliern registriert. Bei Navilan habe ich Bildverarbeitung mit Docker, automatisierten Tests und CI/CD ausgeliefert.
-
-\vspace{3pt}
-Meinen Master in Autonomous Systems schließe ich im Februar 2027 ab; danach stehe ich in Vollzeit (100\,\%) zur Verfügung. Ich spreche Englisch auf C2- und Deutsch auf B2-Niveau. Über die Gelegenheit, Ihnen meine Arbeit in einem Gespräch vorzustellen, freue ich mich sehr.
+\vspace{5pt}
+Meinen Master in Autonomous Systems an der Hochschule Bonn-Rhein-Sieg schließe ich voraussichtlich im Februar 2027 ab. Danach bin ich weiterhin immatrikuliert, stehe für sechs Monate in Vollzeit zur Verfügung und ziehe dafür gern nach München. Ich spreche Deutsch auf B2- und Englisch auf C2-Niveau. Am besten erreicht ihr mich per E-Mail, und über ein Gespräch, gern auch per Video, freue ich mich.
 
 \vspace{8pt}
 

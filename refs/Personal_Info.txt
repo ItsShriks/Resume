@@ -6,7 +6,7 @@ Name: Shrikar Nakhye
 Location: Bonn, Germany
 Email: nakhyeshrikar@icloud.com
 Phone: +49 152 19520308
-LinkedIn: https://www.linkedin.com/in/shrikar-nakhye-053262188/
+LinkedIn: https://www.linkedin.com/in/itshriks/
 GitHub: https://github.com/ItsShriks
 Google Scholar: https://scholar.google.com/citations?user=-kVcoO8AAAAJ&hl=en
 Date of birth: 30 August 2000 (shown on German CVs only, with the photo)
@@ -18,7 +18,7 @@ Robotics Simulation Engineer, Robotics Integration Engineer, Mobile Manipulation
 ## Key facts and numbers (the only numbers the AI may use)
 - 4+ years of robotics experience (Sakar Robotics, internships, research, lab work).
 - M.Sc. Autonomous Systems at H-BRS, expected to finish Feb 2027.
-- 95% tracking success rate: person following on the Toyota HSR (b-it bots).
+- 75% tracking success rate: person following on the Toyota HSR (b-it bots).
 - Completed the "Help Me Carry" task at RoboCup German Open 2025 (@Home, b-it bots).
 - Steve whole-body controller, kinematic check: 0.01 cm RMS end-effector error
   (0.03 cm max) while the base orbits, vs 0.55 cm for a weighted QP; 10--13 ms per solve.

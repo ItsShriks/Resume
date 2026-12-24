@@ -88,6 +88,22 @@ Tech: Python, MuJoCo, QP, MPC, EKF, VGN, ROS 2
   RMS vs 0.17 cm); marker-free eye-in-hand calibration at 0.17 cm RMS over 8 poses; EM-stop and
   LiDAR protective-field safety stop.
 
+## Steve -- Measured Sim-to-Real Gap (sim_realism)
+When: Nov 2026
+Link: none -- the code is in steve_wbc, which is private. Use github.com/ItsShriks/steve_ros2_ws for Steve.
+Tech: Python, MuJoCo, ROS 2, pytest
+- Measured the real robot over 151 logged runs (65,717 control ticks) and put the measured values
+  into the MuJoCo simulation in place of guessed ones.
+- Detection latency: median 94 ms, 90th percentile 234 ms, 99th 587 ms (the simulation had assumed
+  80 +- 15 ms). Control loop: 15.8% of ticks took longer than 25 ms (target 20 ms).
+- The real base follows velocity commands about 220 ms late, the arm joints about 120 ms late.
+- A rolling ball slows down 8x faster than the simulation had assumed.
+- Script that takes the same measurements from robot runs and simulated runs (latency, loop timing,
+  base / arm lag by cross-correlation); unit tests check the simulated distributions against the
+  measured ones.
+Notes: LiDAR noise, odometry drift, depth holes and hand-eye error could not be measured from the
+logs (no ground truth) and are still nominal values -- do not claim they were measured.
+
 ## Steve -- Multi-Tool Grasping
 Link: github.com/ItsShriks/steve_grasping
 Tech: Python, MuJoCo, MJCF, URDF, ROS 2
@@ -107,6 +123,14 @@ Link: github.com/ItsShriks/steve_hardware_bringup  (also github.com/ItsShriks/st
 Tech: ROS 2, Nav2, SLAM Toolbox, AMCL, RTAB-Map, Gazebo, CANopen
 - Hands-off start at power-on: base, arm, gripper, LiDARs, cameras and joystick come up
   automatically; drive heartbeat watchdog, LiDARs identified by serial number.
+- Robot networking (Nov -- Dec 2026): remote PCs saw no ROS 2 topics, or only small ones, over the
+  lab Wi-Fi. Cause: blocked multicast discovery and dropped fragmented UDP packets. Fixed with
+  Fast DDS profiles (unicast discovery, datagrams up to 1400 B, shared memory on the robot).
+- Wired link to the robot (DHCP, routing kept off the default route) for control runs: odometry
+  arrives at a steady 100 Hz, where gaps over Wi-Fi used to stop the whole-body controller.
+- One-time laptop setup script (Ethernet, Fast DDS, ROS domain) and a diagnostic tool,
+  "steve_doctor", that checks network, serial devices, cameras and ROS topics and gives a hint for
+  each problem; stable device names with udev rules.
 - Collected drivers and message definitions in steve_essentials; Gazebo simulation with the
   pan-tilt camera; Nav2 with SLAM Toolbox / AMCL and 3D SLAM with RTAB-Map.
 - Integrated YOLO, OpenYOLO3D, Mask3D and vision-language models for semantic object search.
@@ -116,7 +140,7 @@ When: Oct 2024 -- Present
 Where: H-BRS (extracurricular, official team member -- not a job)
 Tech: ROS 2, MediaPipe, OpenCV, C++17, Python, Docker, Toyota HSR
 - Person following and intention awareness on the Toyota HSR with ROS 2, MediaPipe and OpenCV:
-  95% tracking success rate.
+  75% tracking success rate.
 - Real-time pointing-gesture detection (ray intersection, TF transforms across camera, base and
   arm frames); helped the team complete "Help Me Carry" at RoboCup German Open 2025 (@Home).
 - Calibrated RGB-D, LiDAR and odometry; debugged hardware-software issues with rosbag, RViz and
@@ -132,9 +156,9 @@ STAR:
   Action: Built person following and intention awareness with ROS 2, MediaPipe and OpenCV;
     built pointing detection by intersecting the pointing ray with the scene, using TF
     transforms between camera, base and arm frames; calibrated RGB-D, LiDAR and odometry.
-  Result: 95% tracking success rate; the team completed Help Me Carry at RoboCup German
+  Result: 75% tracking success rate; the team completed Help Me Carry at RoboCup German
     Open 2025.
-  Missing: How was the 95% measured (how many runs)? Where did the team place overall?
+  Missing: How was the 75% measured (how many runs)? Where did the team place overall?
 
 ---------------------------------------------------------------------------
 PERSONAL & RESEARCH PROJECTS

@@ -1,0 +1,26 @@
+% Angepasst: PROGNUM Automotive GmbH -- Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Stuttgart
+%-----------PROJEKTE-----------------
+\section{Projekte}
+\resumeSubHeadingListStart
+    \resumeProject
+      {Steve: Ganzkörperregelung}{\repo{ItsShriks/steve_ros2_ws}}
+      {Python $\cdot$ MuJoCo $\cdot$ hierarchisches QP $\cdot$ MPC $\cdot$ ROS 2 $\cdot$ UR5e}{Masterarbeit, Humanoid Robots Lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{9-DOF-\textbf{Ganzkörperregler} (Basis + Arm) als strikte Aufgabenhierarchie mit Gelenk-, Geschwindigkeits- und Kollisionsgrenzen entwickelt: \textbf{0,01\,cm RMS} Greiferfehler (gewichtetes QP: 0,55\,cm), 10--13\,ms pro Lösung.}
+        \resumeItemPlain{Realen UR5e auf Geschwindigkeitsbefehle umgestellt (Acht-Bahn \textbf{0,12} statt 0,17\,cm RMS) und Handkamera markerfrei auf \textbf{0,17\,cm RMS} kalibriert; Not-Halt und LiDAR-Schutzfeld integriert.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve: Greifsysteme, Sensorik \& Aktorik}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ MuJoCo $\cdot$ URDF / MJCF $\cdot$ Robotiq 2F-85 $\cdot$ PSYONIC Ability Hand $\cdot$ Unitree Dex5 $\cdot$ CANopen}{Humanoid Robots Lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Framework für austauschbare Endeffektoren entwickelt (Robotiq-Greifer, \textbf{humanoide Hände} PSYONIC Ability Hand und Unitree Dex5): Ability Hand und Robotiq laufen \textbf{auf dem realen Roboter}.}
+        \resumeItemPlain{Als \textbf{Hauptentwickler} Basis, UR5e, Greifer, LiDARs und Handkamera so integriert, dass alles beim Einschalten startet (mit Watchdog); derselbe Code läuft in Simulation und am realen Roboter.}
+      \resumeItemListEnd
+    \resumeProject
+      {b-it bots @Home: Mensch-Roboter-Interaktion}{Okt 2024 -- heute}
+      {ROS 2 $\cdot$ MediaPipe $\cdot$ OpenCV $\cdot$ C++17 $\cdot$ TF $\cdot$ Toyota HSR}{Studentisches Engagement, H-BRS}
+      \resumeItemListStart
+        \resumeItemPlain{Personenverfolgung und Absichtserkennung auf dem Serviceroboter Toyota HSR entwickelt: \textbf{75\,\% Tracking-Erfolgsquote}.}
+        \resumeItemPlain{Zeigegesten in Echtzeit über TF-Transformationen erkannt; damit absolvierte das Team \textbf{Help Me Carry} bei den \textbf{RoboCup German Open 2025}.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd

@@ -1,0 +1,62 @@
+%! jobname = Anschreiben_Shrikar_Nakhye
+%------------------------
+% Anschreiben (Deutsch) -- wird für jede Bewerbung neu geschrieben.
+% Stelle      : Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Referenznummer 6358
+% Unternehmen : PROGNUM Automotive GmbH, Stuttgart
+%------------------------
+\documentclass[a4paper,10pt]{article}
+\input{tex/preamble.tex}
+
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
+
+\begin{document}
+
+\cvheader
+\vspace{10pt}
+\hspace{0.015\textwidth}
+\begin{minipage}{0.97\textwidth}
+
+\hfill \cvcity, \cvdate
+
+\vspace{4pt}
+
+\textbf{An:} \\
+PROGNUM Automotive GmbH \\
+Recruiting-Team \\
+Stuttgart
+
+\vspace{5pt}
+\textbf{Betreff: Bewerbung als Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Referenznummer 6358}
+
+\vspace{8pt}
+Hallo PROGNUM-Team,
+
+\vspace{5pt}
+ihr sucht jemanden, der Bewegungsfunktionen, Greifsysteme, Sensorik und Aktorik zu einem humanoiden Robotersystem zusammenbringt. Als Mechatroniker habe ich in über vier Jahren Robotik an all diesen Teilen gearbeitet, vom CAD-Bauteil bis zum Regler am realen Roboter. Diese Erfahrung möchte ich in eure Projekte für Servicerobotik und Industrieautomation einbringen.
+
+\vspace{5pt}
+\textbf{Regelung und Bewegungsabläufe.} An der Universität Bonn soll unser mobiler Manipulator \textit{Steve} greifen, während seine Basis weiterfährt. Anfangs arbeiteten Arm und Basis gegeneinander, und der Greifer wich in der kinematischen Prüfung um 0,55\,cm RMS ab. Ich habe deshalb einen Ganzkörperregler für alle neun Freiheitsgrade entwickelt, der die Aufgaben streng nach Priorität löst und Gelenk- und Kollisionsgrenzen einhält. Die Abweichung sank auf \textbf{0,01\,cm RMS}. Den realen UR5e habe ich auf Geschwindigkeitsbefehle umgestellt; einer Acht-Bahn folgt er nun mit \textbf{0,12} statt 0,17\,cm RMS.
+
+\vspace{5pt}
+\textbf{Greifsysteme, Sensorik und Aktorik.} Als Hauptentwickler der ROS-2-Software habe ich Basis, Arm, Greifer, LiDARs und Handkamera so integriert, dass sie beim Einschalten automatisch starten (\repo{ItsShriks/steve_ros2_ws}). Für das Greifen habe ich ein Framework für austauschbare Endeffektoren gebaut, darunter die humanoiden Hände PSYONIC Ability Hand und Unitree Dex5. Die Ability Hand und der Robotiq-Greifer laufen bereits auf dem realen Roboter.
+
+\vspace{5pt}
+\textbf{Mensch-Roboter-Interaktion.} Im RoboCup-Team b-it bots habe ich für den Serviceroboter Toyota HSR eine Personenverfolgung mit \textbf{75\,\%} Erfolgsquote und eine Zeigegestenerkennung in Echtzeit entwickelt. Mit dem Team habe ich damit bei den RoboCup German Open 2025 die Aufgabe \textit{Help Me Carry} gelöst.
+
+\vspace{5pt}
+\textbf{Abstimmung im Team.} Bei Sakar Robotics habe ich als Scrum Master ein 10-köpfiges Entwicklungsteam koordiniert, Bauteile in Fusion 360 konstruiert und die Inbetriebnahme der Hardware verantwortet. Ich habe dort an \textbf{7 Roboterplattformen} mitgewirkt, 2 davon haben wir vollständig ausgeliefert.
+
+\vspace{5pt}
+Meinen Master in Autonomous Systems schließe ich voraussichtlich im Februar 2027 ab und stehe danach in Vollzeit zur Verfügung. Stuttgart ist einer meiner Wunschstandorte, und Einsätze bei Kunden vor Ort passen für mich gut. Ich spreche Deutsch auf B2- und Englisch auf C2-Niveau. Am besten erreicht ihr mich per E-Mail, und über ein Gespräch, gern auch per Video, freue ich mich.
+
+\vspace{8pt}
+
+\cvclosing
+
+\vspace{6pt}
+Shrikar Nakhye
+
+\end{minipage}
+
+\end{document}

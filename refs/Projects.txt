@@ -107,6 +107,14 @@ Link: github.com/ItsShriks/steve_hardware_bringup  (also github.com/ItsShriks/st
 Tech: ROS 2, Nav2, SLAM Toolbox, AMCL, RTAB-Map, Gazebo, CANopen
 - Hands-off start at power-on: base, arm, gripper, LiDARs, cameras and joystick come up
   automatically; drive heartbeat watchdog, LiDARs identified by serial number.
+- Robot networking (Nov -- Dec 2026): remote PCs saw no ROS 2 topics, or only small ones, over the
+  lab Wi-Fi. Cause: blocked multicast discovery and dropped fragmented UDP packets. Fixed with
+  Fast DDS profiles (unicast discovery, datagrams up to 1400 B, shared memory on the robot).
+- Wired link to the robot (DHCP, routing kept off the default route) for control runs: odometry
+  arrives at a steady 100 Hz, where gaps over Wi-Fi used to stop the whole-body controller.
+- One-time laptop setup script (Ethernet, Fast DDS, ROS domain) and a diagnostic tool,
+  "steve_doctor", that checks network, serial devices, cameras and ROS topics and gives a hint for
+  each problem; stable device names with udev rules.
 - Collected drivers and message definitions in steve_essentials; Gazebo simulation with the
   pan-tilt camera; Nav2 with SLAM Toolbox / AMCL and 3D SLAM with RTAB-Map.
 - Integrated YOLO, OpenYOLO3D, Mask3D and vision-language models for semantic object search.

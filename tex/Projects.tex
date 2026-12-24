@@ -1,30 +1,30 @@
-% Tailored: Intrinsic (Google), Munich -- Forward Deployed Robotics Application Engineer
+% Tailored: Ekumen, Munich -- Software Engineer - Roboticist (AGV)
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Master Thesis -- Continuous Mobile Manipulation (MPC + TSID)}{\repo{ItsShriks/steve_ros2_ws}}
-      {C++17 $\cdot$ Python $\cdot$ ROS 2 $\cdot$ MPC $\cdot$ TSID $\cdot$ MuJoCo $\cdot$ VGN}{Apr 2026 -- Present}
+      {Steve -- Mobile Manipulator: Bring-up, Networking \& Sim-to-Real}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ C++ $\cdot$ Python $\cdot$ Fast DDS $\cdot$ CANopen $\cdot$ Gazebo $\cdot$ MuJoCo}{Humanoid Robots Lab, Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Designing a visibility-aware \textbf{MPC planner} coupled to a high-frequency \textbf{TSID controller}, with an asynchronous ROS~2 bridge in \textbf{C++17}, so a mobile manipulator grasps while it keeps moving instead of stopping first: grasp in \textbf{about 12\,s}.}
+        \resumeItemPlain{Automated \textbf{hardware bring-up} of base, arm, LiDARs and cameras at power-on, with a drive heartbeat watchdog and LiDAR safety stop; as main developer (137 of 163 commits), kept one code base for \textbf{Gazebo}, MuJoCo and the real robot.}
+        \resumeItemPlain{Traced missing ROS~2 topics to blocked multicast and dropped UDP fragments on the lab Wi-Fi, fixed them with \textbf{Fast DDS} unicast profiles, and wrote a \textbf{diagnostic tool} that checks network, serial devices, cameras and topics.}
       \resumeItemListEnd
     \resumeProject
-      {Steve -- Mobile Manipulator: Hardware Integration, Sim-to-Real \& Control}{\repo{ItsShriks/steve_ros2_ws}}
-      {C++ $\cdot$ Python $\cdot$ ROS 2 $\cdot$ UR5e / URCap $\cdot$ EtherCAT $\cdot$ MoveIt 2 $\cdot$ Nav2 $\cdot$ Gazebo $\cdot$ MuJoCo $\cdot$ RealSense}{Humanoid Robots Lab, Uni Bonn, Mar 2026 -- Present}
+      {Robot Butler -- Navigation \& Localization}{\repo{ItsShriks/steve_navigation}}
+      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ AMCL $\cdot$ Gazebo $\cdot$ RViz}{Student lab, Uni Bonn, Oct 2025 -- Feb 2026}
       \resumeItemListStart
-        \resumeItemPlain{Integrated a \textbf{UR5e} arm, Robotiq 2F-85 (via \textbf{URCap}) and PSYONIC Ability Hand, an omnidirectional base (\textbf{EtherCAT}), dual LiDARs and RGB-D cameras into one ROS~2 stack that starts hands-off at power-on, with EM-stop and LiDAR protective-field safety stop; as main developer (137 of 163 commits), the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}.}
-        \resumeItemPlain{Replaced a weighted QP that let the gripper drift by 0.55\,cm RMS with a 9-DOF \textbf{strict task hierarchy}: \textbf{0.01\,cm RMS} at 10--13\,ms per solve; on hardware, tracked a figure-8 at \textbf{0.12\,cm RMS} and calibrated the wrist camera marker-free to 0.17\,cm RMS.}
+        \resumeItemPlain{Integrated \textbf{Nav2} with SLAM Toolbox mapping and AMCL \textbf{localization} on an omnidirectional base with two LiDARs, in Gazebo first and then \textbf{on the real robot}, giving Steve its navigation stack.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home -- Autonomous Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {C++17 $\cdot$ Python $\cdot$ ROS 2 $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker $\cdot$ Toyota HSR}{Official team member, H-BRS}
+      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker $\cdot$ Toyota HSR}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Built person following and real-time pointing detection on the Toyota HSR with ROS~2, \textbf{OpenCV} and TF transforms, and calibrated RGB-D, LiDAR and odometry: \textbf{75\% tracking success}; the team completed ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Built \textbf{perception} for person following on the Toyota HSR (\textbf{75\% tracking success}), calibrated RGB-D, LiDAR and odometry, and wrote \textbf{C++17} / Python hardware adapters deployed with \textbf{Docker}; the team completed ``Help Me Carry'' at RoboCup German Open 2025.}
       \resumeItemListEnd
     \resumeProject
-      {UR5 Motion Library \& Python Robot API}{\repo{ItsShriks/ur5_simulation}}
-      {Python $\cdot$ ROS $\cdot$ MoveIt $\cdot$ KDL $\cdot$ Gazebo $\cdot$ Hugging Face Transformers}{Jan 2025}
+      {Robile AMR -- Navigation Stack \& Commissioning}{}
+      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM $\cdot$ EKF $\cdot$ rosbag $\cdot$ RViz}{}
       \resumeItemListStart
-        \resumeItemPlain{Built a \textbf{Python API} with joint and linear Cartesian motion primitives (velocity / acceleration limits, KDL IK, MoveIt collision-free planning) for a simulated UR5, plus an LLM co-pilot that suggests code for it, so a developer can script robot tasks quickly.}
+        \resumeItemPlain{Wrote a custom \textbf{Extended Kalman Filter} node for localization and validated costmaps, planners and recovery behaviors on the real robot, with root causes written up in QA reports.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

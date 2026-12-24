@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Forward Deployed Robotics Application Engineer -- Intrinsic (Google), Munich.
+% Position: Software Engineer - Roboticist (AGV) -- Ekumen, Munich.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Intrinsic}
-\newcommand{\clrole}{Forward Deployed Robotics Application Engineer}
+\newcommand{\clcompany}{Ekumen}
+\newcommand{\clrole}{Software Engineer - Roboticist}
 
 \begin{document}
 
@@ -22,7 +22,7 @@
 \vspace{5pt}
 
 \textbf{To:} \\
-\clcompany{} -- Recruiting Team \\
+\clcompany{}, Recruiting Team \\
 Munich, Germany
 
 \vspace{5pt}
@@ -32,19 +32,25 @@ Munich, Germany
 Dear Hiring Team,
 
 \vspace{5pt}
-I would like to apply as \clrole{} at Intrinsic. Making industrial robots usable for teams that are not robotics specialists is the problem I find most worth working on, and the part of my work I enjoy most is the step from ``it works in simulation'' to ``it works on the real robot, for someone else''. I have 4+ years in robotics, including two years full time at Sakar Robotics, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
+I would like to apply as \clrole{} for your AGV project in Munich. Ekumen maintains Beluga, an open-source library for Monte Carlo localization, which is the method I run through AMCL on our lab's mobile robot in Bonn. The job you describe, from simulation and navigation down to finding out why the physical robot will not move, is close to what I do there now. I have 4+ years in robotics, including two years full time in industry, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
 
 \vspace{4pt}
-At the Humanoid Robots Lab of the University of Bonn I am the main developer of the ROS~2 stack for Steve, a mobile manipulator with an omnidirectional base on EtherCAT, a \textbf{UR5e} arm, a Robotiq 2F-85 gripper (via URCap), a PSYONIC Ability Hand, two LiDARs and several RGB-D cameras. I integrated it so the robot starts hands-off at power-on, with an EM-stop and a LiDAR protective-field safety stop, and the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}. When the arm and base fought each other under a weighted QP, the gripper drifted by 0.55\,cm RMS while the base moved. I replaced it with a 9-DOF strict task hierarchy that holds the error at \textbf{0.01\,cm RMS} at 10--13\,ms per solve; on the real arm it tracks a figure-8 at 0.12\,cm RMS, and I calibrated the wrist camera without markers to 0.17\,cm RMS. My thesis builds on this so the robot grasps while it keeps driving, in about 12\,s.
+At the University of Bonn I integrated \textbf{Nav2} with SLAM Toolbox and AMCL for the Robot Butler student lab, in Gazebo first and then on the real omnidirectional base. That work continues in Steve, the lab's mobile manipulator, where I am the main developer of the \textbf{ROS~2} stack. Base, arm, LiDARs and cameras come up on their own at power-on, a heartbeat watchdog monitors the drives, and the \textbf{same code runs in Gazebo, MuJoCo and on the real robot}.
 
 \vspace{4pt}
-Industrial automation is where I started. As an intern at SSIG Manufacturing I programmed ABB IRB1320 pick-and-place sequences in RAPID / RobotStudio, programmed the PLC, calibrated tool centre points and integrated industrial I/O. During my master's I also worked with KUKA robots at H-BRS. At Sakar Robotics (2021--2023) a 10-person team built several autonomous robots in parallel; I integrated sensors and ROS navigation, turned CAD into URDF so every robot was tested in simulation first, and owned hardware commissioning. We contributed to \textbf{seven platforms} and delivered \textbf{two end-to-end}. I also helped set up automation labs and mentored robotics teams, which is close to what a forward deployed role asks: helping other people get their system running rather than doing it for them.
+Some of the hardest faults on Steve had nothing to do with robotics code. Laptops on the lab Wi-Fi saw no ROS~2 topics, or only the small ones. I traced this to blocked multicast and dropped UDP fragments, wrote \textbf{Fast DDS} profiles that work around both, and set up a wired link for control runs, where odometry now arrives at a steady \textbf{100\,Hz}. I also wrote a diagnostic tool that checks the network, serial devices, cameras and topics and suggests a fix for each problem.
 
 \vspace{4pt}
-On the software side, at Navilan Solutions I shipped C++/Qt desktop applications with custom GUIs and Python services with Docker, automated tests and CI/CD, including an offline vision pipeline with \textbf{90--95\% accuracy} on low-end CPUs. I have used Kubernetes and DDS, but not yet gRPC, Protobuf, Bazel or Angular; my interface work so far is in Qt rather than web frameworks. These are the first things I would work on.
+At Sakar Robotics (2021--2023) a 10-person team was building several autonomous robots in parallel. I set up the LiDAR, IMU and encoder integration and the ROS / ROS~2 navigation, owned hardware commissioning, and ran the team's process as Scrum Master. I contributed to \textbf{seven platforms}, and \textbf{two were delivered end-to-end}. If your project grows to the point where someone has to coordinate people as well as write code, I have done that before.
 
 \vspace{4pt}
-I am available full time from January 2027 and happy to relocate to Munich and to travel frequently for customer engagements. My English is fluent (C2) and my German is B2. I would be glad to walk you through the Steve integration in an interview.
+For perception, I built person following on the Toyota HSR with the b-it bots RoboCup@Home team (\textbf{75\% tracking success}) and calibrated its depth camera, LiDAR and odometry. We completed the ``Help Me Carry'' task at RoboCup German Open 2025. I wrote hardware adapters for that robot in \textbf{C++17} and Python and deployed them with \textbf{Docker}. At Navilan Solutions I built C++/Qt applications and Python services with automated tests and CI/CD.
+
+\vspace{4pt}
+Two years of full-time industry work is less than your ad has in mind. The rest of my experience comes from research, lab and student roles, much of it on real robots, and the Steve workspace is public on GitHub if you would like to look at it.
+
+\vspace{4pt}
+I am available full time from January 2027, happy to move to Munich and work on site, and fine with travelling for deployments of one to two weeks. My English is fluent (C2) and my German is B2. I would be glad to talk through the AGV project and show you how Steve is set up.
 
 \vspace{10pt}
 

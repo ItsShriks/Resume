@@ -1,26 +1,26 @@
-% Angepasst: BMW Group -- Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049
+% Angepasst: PROGNUM Automotive GmbH -- Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Stuttgart
 %-----------PROJEKTE-----------------
 \section{Projekte}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve: Simulation eines mobilen Manipulators}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ Python $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ URDF / MJCF $\cdot$ MoveIt 2 $\cdot$ UR5e $\cdot$ pytest}{Hauptentwickler, Uni Bonn, Mär 2026 -- heute}
+      {Steve: Ganzkörperregelung}{\repo{ItsShriks/steve_ros2_ws}}
+      {Python $\cdot$ MuJoCo $\cdot$ hierarchisches QP $\cdot$ MPC $\cdot$ ROS 2 $\cdot$ UR5e}{Masterarbeit, Humanoid Robots Lab, Uni Bonn}
       \resumeItemListStart
-        \resumeItemPlain{\textbf{MuJoCo-Simulation} mit autonomem Ablauf vom Fahren über das Greifen bis zum Anheben aufgebaut; derselbe ROS-2-Code läuft in MuJoCo, Gazebo und am realen Roboter.}
-        \resumeItemPlain{\textbf{Sim-to-Real-Abweichung} über \textbf{151 Läufe} am realen Roboter gemessen und geschätzte Simulationswerte ersetzt, z.\,B. rund 220\,ms Verzögerung der Basis und 94\,ms Erkennungslatenz (Median).}
+        \resumeItemPlain{9-DOF-\textbf{Ganzkörperregler} (Basis + Arm) als strikte Aufgabenhierarchie mit Gelenk-, Geschwindigkeits- und Kollisionsgrenzen entwickelt: \textbf{0,01\,cm RMS} Greiferfehler (gewichtetes QP: 0,55\,cm), 10--13\,ms pro Lösung.}
+        \resumeItemPlain{Realen UR5e auf Geschwindigkeitsbefehle umgestellt (Acht-Bahn \textbf{0,12} statt 0,17\,cm RMS) und Handkamera markerfrei auf \textbf{0,17\,cm RMS} kalibriert; Not-Halt und LiDAR-Schutzfeld integriert.}
       \resumeItemListEnd
     \resumeProject
-      {Schwarmrobotik-Simulation}{\repo{ItsShriks/Collective_Robotics}}
-      {ARGoS (C++) $\cdot$ Python $\cdot$ NumPy $\cdot$ NetworkX $\cdot$ Matplotlib}{Zweierteam, H-BRS, Apr 2025 -- Jun 2025}
+      {Steve: Greifsysteme, Sensorik \& Aktorik}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ MuJoCo $\cdot$ URDF / MJCF $\cdot$ Robotiq 2F-85 $\cdot$ PSYONIC Ability Hand $\cdot$ Unitree Dex5 $\cdot$ CANopen}{Humanoid Robots Lab, Uni Bonn}
       \resumeItemListStart
-        \resumeItemPlain{Verhaltensbasierte Regler für Kollisionsvermeidung, Flächenabdeckung und Aggregation mehrerer Roboter entwickelt und im \textbf{ARGoS-Simulator} umgesetzt.}
-        \resumeItemPlain{Schwarmmodelle in \textbf{Python} für Sammelaufgaben (Foraging) und kollektive Entscheidungen programmiert; eine Schwarmsimulation auf ein Markov-Modell reduziert.}
+        \resumeItemPlain{Framework für austauschbare Endeffektoren entwickelt (Robotiq-Greifer, \textbf{humanoide Hände} PSYONIC Ability Hand und Unitree Dex5): Ability Hand und Robotiq laufen \textbf{auf dem realen Roboter}.}
+        \resumeItemPlain{Als \textbf{Hauptentwickler} Basis, UR5e, Greifer, LiDARs und Handkamera so integriert, dass alles beim Einschalten startet (mit Watchdog); derselbe Code läuft in Simulation und am realen Roboter.}
       \resumeItemListEnd
     \resumeProject
-      {UR5-Bewegungsbibliothek mit LLM-Co-Pilot}{\repo{ItsShriks/ur5_simulation}}
-      {ROS Noetic $\cdot$ Gazebo $\cdot$ MoveIt $\cdot$ KDL $\cdot$ Python $\cdot$ Hugging Face Transformers}{Jan 2025}
+      {b-it bots @Home: Mensch-Roboter-Interaktion}{Okt 2024 -- heute}
+      {ROS 2 $\cdot$ MediaPipe $\cdot$ OpenCV $\cdot$ C++17 $\cdot$ TF $\cdot$ Toyota HSR}{Studentisches Engagement, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{\textbf{Gazebo-Simulation} eines UR5 mit Python-API für Gelenk- und lineare kartesische Bewegungen aufgebaut, mit kollisionsfreier Bahnplanung über MoveIt.}
-        \resumeItemPlain{\textbf{LLM-Co-Pilot} auf Basis von Open-Source-Modellen integriert, der passenden Code für diese API vorschlägt.}
+        \resumeItemPlain{Personenverfolgung und Absichtserkennung auf dem Serviceroboter Toyota HSR entwickelt: \textbf{75\,\% Tracking-Erfolgsquote}.}
+        \resumeItemPlain{Zeigegesten in Echtzeit über TF-Transformationen erkannt; damit absolvierte das Team \textbf{Help Me Carry} bei den \textbf{RoboCup German Open 2025}.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

@@ -1,8 +1,8 @@
 %! jobname = Anschreiben_Shrikar_Nakhye
 %------------------------
 % Anschreiben (Deutsch) -- wird für jede Bewerbung neu geschrieben.
-% Stelle      : Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049
-% Unternehmen : BMW Group (BMW AG), München
+% Stelle      : Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Referenznummer 6358
+% Unternehmen : PROGNUM Automotive GmbH, Stuttgart
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -22,30 +22,33 @@
 \vspace{4pt}
 
 \textbf{An:} \\
-BMW AG \\
-Recruiting, Forschung / Vorentwicklung \\
-München
+PROGNUM Automotive GmbH \\
+Recruiting-Team \\
+Stuttgart
+
+\vspace{5pt}
+\textbf{Betreff: Bewerbung als Entwicklungsingenieur Humanoide Robotik (m/w/d/x), Referenznummer 6358}
 
 \vspace{8pt}
-\textbf{Betreff: Bewerbung als Praktikant Robotik und Logistiksimulation (w/m/x), Job-ID 197049}
-
-\vspace{8pt}
-Liebes Recruiting-Team der BMW Group,
+Hallo PROGNUM-Team,
 
 \vspace{5pt}
-wer neue Logistikprozesse in der Simulation plant, muss sich darauf verlassen können, dass sich der Roboter später in der Halle genauso verhält. An dieser Frage arbeite ich an der Universität Bonn mit einem realen mobilen Manipulator. In eurem Team, das bei der BMW Group die Logistik-Innovationsthemen koordiniert, möchte ich diese Erfahrung auf Abläufe in Logistik und Produktion anwenden.
+ihr sucht jemanden, der Bewegungsfunktionen, Greifsysteme, Sensorik und Aktorik zu einem humanoiden Robotersystem zusammenbringt. Als Mechatroniker habe ich in über vier Jahren Robotik an all diesen Teilen gearbeitet, vom CAD-Bauteil bis zum Regler am realen Roboter. Diese Erfahrung möchte ich in eure Projekte für Servicerobotik und Industrieautomation einbringen.
 
 \vspace{5pt}
-\textbf{Simulation robotischer Systeme.} Ich bin Hauptentwickler der ROS-2-Software von \textit{Steve}, einem Roboter mit omnidirektionaler Basis und UR5e-Arm. Unsere MuJoCo-Simulation rechnete anfangs mit geschätzten Werten. Um sie realistischer zu machen, habe ich \textbf{151 Läufe} des echten Roboters ausgewertet und die Schätzungen, wo die Daten es zuließen, durch Messwerte ersetzt. Dabei zeigte sich zum Beispiel, dass die Basis Fahrbefehlen rund 220\,ms verzögert folgt und eine rollende Kugel achtmal schneller abbremst als angenommen. Derselbe Code läuft heute in MuJoCo, in Gazebo und am realen Roboter (\repo{ItsShriks/steve_ros2_ws}).
+\textbf{Regelung und Bewegungsabläufe.} An der Universität Bonn soll unser mobiler Manipulator \textit{Steve} greifen, während seine Basis weiterfährt. Anfangs arbeiteten Arm und Basis gegeneinander, und der Greifer wich in der kinematischen Prüfung um 0,55\,cm RMS ab. Ich habe deshalb einen Ganzkörperregler für alle neun Freiheitsgrade entwickelt, der die Aufgaben streng nach Priorität löst und Gelenk- und Kollisionsgrenzen einhält. Die Abweichung sank auf \textbf{0,01\,cm RMS}. Den realen UR5e habe ich auf Geschwindigkeitsbefehle umgestellt; einer Acht-Bahn folgt er nun mit \textbf{0,12} statt 0,17\,cm RMS.
 
 \vspace{5pt}
-\textbf{KI und Omniverse.} Für einen simulierten UR5 habe ich eine Bewegungsbibliothek in Python geschrieben und einen kleinen LLM-Co-Piloten ergänzt, der Code für deren Schnittstelle vorschlägt (\repo{ItsShriks/ur5_simulation}). Darauf möchte ich beim Einsatz von KI-Agenten in eurem Team aufbauen. Aus der Omniverse-Welt kenne ich bisher die Grundlagen von Isaac Sim. Mit MuJoCo und Gazebo habe ich deutlich mehr gearbeitet, und dieses Wissen hilft mir bei der Einarbeitung.
+\textbf{Greifsysteme, Sensorik und Aktorik.} Als Hauptentwickler der ROS-2-Software habe ich Basis, Arm, Greifer, LiDARs und Handkamera so integriert, dass sie beim Einschalten automatisch starten (\repo{ItsShriks/steve_ros2_ws}). Für das Greifen habe ich ein Framework für austauschbare Endeffektoren gebaut, darunter die humanoiden Hände PSYONIC Ability Hand und Unitree Dex5. Die Ability Hand und der Robotiq-Greifer laufen bereits auf dem realen Roboter.
 
 \vspace{5pt}
-\textbf{Zusammenarbeit und Praxis.} Bei Sakar Robotics in Pune entstanden mehrere Roboterplattformen parallel. Als Scrum Master habe ich das 10-köpfige Entwicklungsteam koordiniert, CAD-Baugruppen in simulationsfähige URDF-Modelle überführt und die Inbetriebnahme der Hardware verantwortet. Ich habe dort an \textbf{7 Plattformen} mitgewirkt, 2 davon haben wir vollständig ausgeliefert. Industrieroboter kenne ich aus einem Praktikum bei SSIG, wo ich ABB-Roboter in RobotStudio für Pick-and-Place-Abläufe programmiert habe.
+\textbf{Mensch-Roboter-Interaktion.} Im RoboCup-Team b-it bots habe ich für den Serviceroboter Toyota HSR eine Personenverfolgung mit \textbf{75\,\%} Erfolgsquote und eine Zeigegestenerkennung in Echtzeit entwickelt. Mit dem Team habe ich damit bei den RoboCup German Open 2025 die Aufgabe \textit{Help Me Carry} gelöst.
 
 \vspace{5pt}
-Meinen Master in Autonomous Systems an der Hochschule Bonn-Rhein-Sieg schließe ich voraussichtlich im Februar 2027 ab. Danach bin ich weiterhin immatrikuliert, stehe für sechs Monate in Vollzeit zur Verfügung und ziehe dafür gern nach München. Ich spreche Deutsch auf B2- und Englisch auf C2-Niveau. Am besten erreicht ihr mich per E-Mail, und über ein Gespräch, gern auch per Video, freue ich mich.
+\textbf{Abstimmung im Team.} Bei Sakar Robotics habe ich als Scrum Master ein 10-köpfiges Entwicklungsteam koordiniert, Bauteile in Fusion 360 konstruiert und die Inbetriebnahme der Hardware verantwortet. Ich habe dort an \textbf{7 Roboterplattformen} mitgewirkt, 2 davon haben wir vollständig ausgeliefert.
+
+\vspace{5pt}
+Meinen Master in Autonomous Systems schließe ich voraussichtlich im Februar 2027 ab und stehe danach in Vollzeit zur Verfügung. Stuttgart ist einer meiner Wunschstandorte, und Einsätze bei Kunden vor Ort passen für mich gut. Ich spreche Deutsch auf B2- und Englisch auf C2-Niveau. Am besten erreicht ihr mich per E-Mail, und über ein Gespräch, gern auch per Video, freue ich mich.
 
 \vspace{8pt}
 

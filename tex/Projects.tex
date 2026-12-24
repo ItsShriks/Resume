@@ -1,38 +1,25 @@
-% Tailored: Agile Robots SE, Munich -- Robotics Software Engineer, Mobile Robotic Platform & Infrastructure
+% Tailored: Kawasaki Robotics India, Bengaluru -- Robotics and Automation Intern
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Mobile Robot Platform \& Infrastructure}{\repo{ItsShriks/steve_hardware_bringup}}
-      {ROS 2 $\cdot$ Python $\cdot$ Bash $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ udev $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
+      {Steve -- Mobile Manipulator with UR5e Arm}{\repo{ItsShriks/steve_hardware_bringup}}
+      {UR5e $\cdot$ Robotiq 2F-85 $\cdot$ ROS 2 $\cdot$ MoveIt 2 $\cdot$ Python $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Automated \textbf{hardware bring-up} of base, arm, gripper, LiDARs and wrist camera at power-on, with a drive heartbeat watchdog and stable device names through udev rules, for a hands-off start.}
-        \resumeItemPlain{Traced missing \textbf{ROS~2} topics to blocked multicast and dropped UDP fragments, fixed them with \textbf{Fast DDS} profiles (unicast discovery, shared memory on the robot), and wrote a \textbf{diagnostic tool} for network, serial devices, cameras and topics.}
-      \resumeItemListEnd
-    \resumeProject
-      {Steve -- Latency Measurement \& Sim-to-Real}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ pytest}{Uni Bonn, Mar 2026 -- Present}
-      \resumeItemListStart
-        \resumeItemPlain{Measured \textbf{detection latency}, control-loop overruns and actuator lag from \textbf{151 logged robot runs}, finding a median of 94\,ms but 234\,ms at the 90th percentile, and put the measured delays into the simulation.}
-        \resumeItemPlain{Maintained one code base for Gazebo, MuJoCo and the real robot as main developer (137 of 163 commits), with a single \textbf{shell script} that syncs all package repositories between GitLab and GitHub.}
+        \resumeItemPlain{Integrated a \textbf{UR5e arm}, two interchangeable end effectors (Robotiq gripper, PSYONIC hand), LiDARs and a wrist camera on a mobile base, with automatic start-up at power-on and a drive heartbeat watchdog.}
+        \resumeItemPlain{Calibrated the wrist camera to \textbf{0.17\,cm RMS} over 8 poses and tested arm motion on the real robot, tracking a small figure-8 at \textbf{0.12\,cm RMS} (0.17\,cm before).}
+        \resumeItemPlain{Wrote a \textbf{diagnostic tool} that checks network, serial devices, cameras and topics and gives a hint for each fault, to speed up troubleshooting.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home -- Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker $\cdot$ Toyota HSR}{Official team member, H-BRS}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ Docker}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Wrote hardware adapters in \textbf{C++17} and Python and deployed them reproducibly with \textbf{Docker}; calibrated RGB-D, LiDAR and odometry, and debugged hardware-software issues with rosbag, RViz and Foxglove Studio.}
-        \resumeItemPlain{Built real-time person following on the Toyota HSR (\textbf{75\% tracking success}) and pointing-gesture detection, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Calibrated RGB-D camera, LiDAR and odometry and debugged hardware-software faults on the Toyota HSR, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
       \resumeItemListEnd
     \resumeProject
-      {JungleLook -- LiDAR Point Cloud Segmentation}{\repo{ItsShriks/JungleLook}}
-      {Python $\cdot$ PyTorch $\cdot$ CUDA $\cdot$ Open3D $\cdot$ Docker $\cdot$ CI}{Oct 2024 -- Sep 2026}
+      {UR5 Robot Motion Library}{\repo{ItsShriks/ur5_simulation}}
+      {Gazebo $\cdot$ MoveIt $\cdot$ KDL $\cdot$ ROS Noetic $\cdot$ Python}{Jan 2025}
       \resumeItemListStart
-        \resumeItemPlain{Wrote PointNet and PointNet++ from scratch in \textbf{PyTorch} to run on CPU, \textbf{CUDA} and Apple MPS, and packaged them as a library with one CLI, \textbf{CI}, Docker and tests on synthetic scenes.}
-      \resumeItemListEnd
-    \resumeProject
-      {Edge Inference on NVIDIA Jetson Nano}{}
-      {Jetson Nano $\cdot$ YOLO $\cdot$ PointNet / PointNet++ $\cdot$ Pose Estimation}{Course and personal work}
-      \resumeItemListStart
-        \resumeItemPlain{Converted and ran object detection, point cloud and pose models on a \textbf{Jetson Nano} for on-device inference.}
+        \resumeItemPlain{Built joint-space and linear Cartesian motions with velocity and acceleration limits for a simulated UR5, with inverse kinematics in KDL and collision-free planning in MoveIt.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Robotics Software Engineer (m/f/d) - Mobile Robotic Platform & Infrastructure -- Agile Robots SE, Munich.
+% Position: Robotics and Automation Intern -- Kawasaki Robotics India Private Limited, Bengaluru.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Agile Robots SE}
-\newcommand{\clrole}{Robotics Software Engineer (m/f/d) -- Mobile Robotic Platform \& Infrastructure}
+\newcommand{\clcompany}{Kawasaki Robotics India Private Limited}
+\newcommand{\clrole}{Robotics and Automation Intern (6 months)}
 
 \begin{document}
 
@@ -22,32 +22,30 @@
 \vspace{5pt}
 
 \textbf{To:} \\
-\clcompany{}, Recruiting Team \\
-Munich, Germany
+Deepanshu Kaushik \\
+\clcompany{} \\
+Bengaluru, India
 
 \vspace{5pt}
 \textbf{Re: \clrole{}}
 
 \vspace{5pt}
-Dear Hiring Team,
+Dear Deepanshu Kaushik,
 
 \vspace{5pt}
-You are looking for someone to work between the hardware and the rest of the software stack on your mobile robots. That is what I do on Steve, the mobile manipulator at the University of Bonn's Humanoid Robots Lab, where I am the main developer of the ROS~2 stack. I have 4+ years in robotics, two of them full time in industry, and I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg.
+I would like to apply for the Robotics and Automation internship in Bengaluru. I have a B.Tech.\ in Mechatronics Engineering from Symbiosis in Pune and will finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg, Germany, in February 2027. I started out with industrial robot arms and would like to work with them again.
 
 \vspace{5pt}
-Part of that work is making ROS~2 reliable. Remote PCs on our lab Wi-Fi saw no ROS~2 topics from Steve, or only the small ones. I traced this to blocked multicast discovery and dropped UDP fragments, and wrote Fast DDS profiles that use unicast discovery, smaller datagrams and shared memory on the robot. Gaps over Wi-Fi were also stopping our whole-body controller, so I set up a wired link for control runs, where odometry now arrives at a steady \textbf{100\,Hz}. A diagnostic tool I wrote checks the network, serial devices, cameras and topics, and gives a hint for each problem it finds.
+At SSIG Manufacturing Advancements in Pune I programmed \textbf{ABB IRB1320} robots in RAPID and RobotStudio for motion sequences and pick-and-place. I also calibrated tool center points, programmed PLCs, integrated industrial I/O, and did sensor checks and hardware troubleshooting. I have not programmed a Kawasaki robot yet, and learning your controllers and AS language is one reason I am applying.
 
 \vspace{5pt}
-I also measured how the robot behaves in time. Our simulation assumed that object detection took about 80\,ms. I took measurements from \textbf{151 logged robot runs} and found a median of 94\,ms, but one detection in ten took longer than \textbf{234\,ms}, and 15.8\% of control-loop ticks overran 25\,ms against a 20\,ms target. The simulation now uses the measured delays, with unit tests that check them against the robot data.
+On the design side, I designed and analysed a 3-DOF picking manipulator in SolidWorks and CATIA at LearnByResearch, and published a paper on a strawberry-picking industrial arm with IEEE. My bachelor's thesis was a waste separation system with a robotic manipulator. At Sakar Robotics I designed robot parts in Fusion 360 and Inventor and was responsible for hardware commissioning. I contributed to \textbf{seven robot platforms} there, and \textbf{two were delivered end-to-end}.
 
 \vspace{5pt}
-Steve's base, arm, gripper, LiDARs and wrist camera start on their own at power-on, and a watchdog monitors the drive heartbeat. Before my master's I worked at Sakar Robotics, where I integrated LiDAR, IMU and encoders with ROS / ROS~2 and owned hardware commissioning. I contributed to \textbf{seven platforms} there, and \textbf{two were delivered end-to-end}.
+Most of my work now is integration and testing on Steve, a mobile manipulator with a UR5e arm at the University of Bonn. When remote PCs could not see the robot's data over the lab Wi-Fi, I traced the fault to blocked multicast discovery and dropped network packets, and fixed the configuration. I then wrote a diagnostic tool that checks the network, serial devices and cameras and gives a hint for each problem it finds. I also calibrated the wrist camera to \textbf{0.17\,cm RMS} over eight poses.
 
 \vspace{5pt}
-On the AI side, as a research assistant I built CUDA-accelerated point cloud segmentation in C++ and Python on embedded Linux and GPU hardware. At Navilan Solutions I built an offline OCR pipeline that had to run on low-end CPUs and reached \mbox{\textbf{90--95\%}} \textbf{accuracy}, and shipped it with Docker, automated tests and GitLab CI. In course and personal work I have also converted and run YOLO, PointNet and pose models on a Jetson Nano. So far that has meant conversion and inference, and I would like to go further into optimization with your team.
-
-\vspace{5pt}
-I am available full time after I finish my thesis in February 2027. I am happy to move to Munich and have a work permit for Germany. My English is fluent (C2) and my German is B2. The Steve workspace is public on GitHub, and I would be glad to walk you through it.
+I know your advertisement is aimed at final-year students and fresh graduates. I finished my B.Tech.\ in 2022 and have worked in robotics since, so I can take on practical tasks early. I am planning to move back to India, can work there without sponsorship, and am available full time once my thesis is finished in February 2027. As I am still in Germany, email is the best way to reach me.
 
 \vspace{10pt}
 

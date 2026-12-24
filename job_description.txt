@@ -10,110 +10,13 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Agile Robots SE Logo
-Back to jobs
-Robotics Software Engineer (m/f/d) – Mobile Robotic Platform & Infrastructure
-Munich, Bavaria, Germany
-About the Role
-
-We are looking for a Robotics Software Engineer (m/f/d) to build and optimize the foundational software, runtime environments, and data infrastructure powering our mobile robotic platforms. Acting as the critical bridge between hardware and the rest of the software stack, you will configure lightweight system environments, streamline sensory input pipelines, and optimize edge compute so cutting-edge AI models run reliably on physical robots.
-
-You will work in a collaborative, interdisciplinary environment alongside hardware engineers, perception and control specialists, and AI researchers—seeing your infrastructure code directly bring complex robotic systems to life. Join us to be at the frontier of physical AI and work on projects for industry customers and as part of exciting partnerships.
-
-Your Responsibilities
-
-AI Enablement: Build, maintain, and optimize the runtime software required to deploy and execute cutting-edge AI models
-Edge Compute & Jetson Optimization: Profile and optimize inference pipelines, memory management, and system-level performance specifically targeting NVIDIA Jetson platforms under real-world compute and thermal constraints.
-Sensory & Data Infrastructure: Improve the reliability, latency, and throughput of high-bandwidth sensory input signals and build robust data-logging and streaming infrastructure for downstream teams.
-Platform & System Environments: Design and maintain lightweight system environments, containers, and core interfaces that allow cross-functional software teams to seamlessly deploy their applications onto the robot.
-Cross-Team Integration & Hardware Bring-Up: Act as a key technical interface across disciplines to integrate sensors, actuators, and compute modules via ROS 2.
-System Stability & Debugging: Investigate and resolve system-level issues—such as timing bottlenecks, driver conflicts, and hardware-software race conditions—encountered during testing and field deployments.
-Collect & Resolve Fleet Feedback: Receive feedback and issues from the fleet and support the service team to resolve them quickly.
-Essential Skills
-
-Bachelor's or Master's degree in Computer Science, Electrical Engineering, Robotics or a related field.
-2+ years of professional software development experience, preferably on robotics, autonomous systems or embedded/real-time platforms.
-Strong Linux, Python/C++ and Shell script skills for tooling and automation.
-Hands-on experience with ROS 2, a solid understanding of communication middleware like DDS.
-Good written and spoken English
-Beneficial Skills
-
-A strong foundation in software architecture: modular design, design patterns, concurrency models and interface design for large codebases.
-Practical experience building and maintaining CI/CD pipelines with Docker and containerized build environments.
-What we offer
-
-A dynamic high-tech company, combined with financial soundness and world-class investors.
-Join an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment.
-Lots of development opportunities as we continue to grow.
-Challenging tasks and impactful projects alongside experts that enable professional and personal growth.
-Corporate Benefits Program covering health, mobility, and learning for 100€ net per month.
-Modern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment
-About us
-
-Agile Robots is a leading provider of AI-powered robotics solutions. By combining artificial intelligence and robotics, the company makes industries smarter, more flexible, and more efficient.
-
-Founded in Munich in 2018 by renowned robotics researchers from the German Aerospace Center (DLR), Agile Robots has experienced rapid global growth. Today, more than 3,500 highly skilled robotics and AI enthusiasts are employed worldwide. The company has one of the largest research and development teams in the AI and robotics industry.
-
-Agile Robots has built a unique portfolio; together with the subsidiaries BÄR Automation, Franka Robotics, idealworks, and Krause Automation, the company covers all areas of AI-driven robotics.
-
-Find out more at: https://www.agile-robots.com/en/
-
-Apply for this job
-*
-indicates a required field
-First Name*
-
-Last Name*
-
-Email*
-
-Phone
-Country*
-
-
-
-Phone*
-
-Resume/CV*
-Attach
-Enter manually
-Accepted file types: pdf, doc, docx, txt, rtf
-Cover Letter
-Attach
-Enter manually
-Accepted file types: pdf, doc, docx, txt, rtf
-What is your English level proficiency? *
-Select...
-
-
-
-What is your notice period? *
-Select...
-
-
-
-What is your salary expectation? (Annual gross range)*
-
-Are you able to work onsite 5 days per week as required for this role?*
-Select...
-
-
-
-Are you based in the jobs location or willing to relocate?
-Select...
-
-
-Are you legally authorized to work in the country where this position is located?*
-Select...
-
-
-
-Website
-
-LinkedIn Profile
-
-Powered by
-
+Kawasaki Robotics India Private Limited
+WE'RE HIRING: Robotics and Automation Intern
+Bengaluru | 6 months | 4 openings
+Final-year B.Tech students and fresh graduates
+Mechanical, Electrical, Mechatronics, Robotics and Automation
+Support robot design, assembly, testing and troubleshooting.
+Share your resume via LinkedIn DM or email: deepanshu.kaushik@khi-india.com
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]

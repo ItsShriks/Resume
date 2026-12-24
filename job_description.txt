@@ -10,57 +10,111 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Robotics Simulation Engineer
-Stuttgart
-Full-time
-Permanent employee
-Apply for this job
-Your mission
-As a Robotics Simulation Engineer, you will build and own the simulation infrastructure that underpins development and testing at NODE. You will create high-fidelity digital twins of intralogistics environments, develop and maintain robot models, and build the CI pipelines that run simulation-based regression tests against our navigation and fleet management software.
+Agile Robots SE Logo
+Back to jobs
+Robotics Software Engineer (m/f/d) – Mobile Robotic Platform & Infrastructure
+Munich, Bavaria, Germany
+About the Role
 
-What you will do:
-Design, build, and maintain simulation environments for autonomous mobile robots in intralogistics settings
-Develop and refine robot models (URDF, SDF) including sensor simulation (LiDAR, odometry, cameras)
-Build and own simulation-based CI/CD pipelines on GitLab to automate regression testing
-Collaborate with Robotics Core engineers to close the sim-to-real gap and validate navigation and fleet management behaviors
-Evaluate and integrate new simulation tooling (e.g. NVIDIA Isaac Sim) where it improves fidelity or coverage
-Maintain and extend our custom simulation tooling alongside Gazebo
-What makes this role exciting:
-Meaningful problems: real sim-to-real challenges on hardware that operates in production warehouses
-Greenfield opportunities: you shape how we build and evolve our simulation infrastructure
-Close to hardware: direct collaboration with the team building the physical robots
-Small, senior team: your work has direct impact on every release
-Your profile
-Must-have:
-3–5 years of hands-on experience in robotics software development
-Strong proficiency in ROS 2
-Solid C++ and Python skills
-Experience with Gazebo (Ignition/Harmonic) — building environments, robot models, plugins
-Understanding of mobile robot fundamentals: kinematics, sensor models, localization, navigation
-Familiarity with CI/CD — specifically GitLab CI — for automated software testing
-Nice-to-have:
-Experience with NVIDIA Isaac Sim or other high-fidelity simulators
-Exposure to intralogistics, warehouse automation, or fleet management systems
-Multi-robot simulation experience
-Knowledge of digital twin concepts and tooling
-Side quest
-All 412 simulation regression tests are green. The release ships on Monday. By Wednesday, robots at a customer site keep braking hard and replanning in front of shrink-wrapped pallets near the loading dock. Simulation never saw it coming.
-Why did our simulation say yes? Walk us through how you'd find out, what you'd change in the simulation and in the pipeline, and how you'd make sure the new test catches the real problem instead of just turning green.
-Now a twist: the real-world issue turns out to be a low-frequency steering oscillation around the intended path, while simulation always shows smooth steering. How does that change your approach?
+We are looking for a Robotics Software Engineer (m/f/d) to build and optimize the foundational software, runtime environments, and data infrastructure powering our mobile robotic platforms. Acting as the critical bridge between hardware and the rest of the software stack, you will configure lightweight system environments, streamline sensory input pipelines, and optimize edge compute so cutting-edge AI models run reliably on physical robots.
 
-Under a page. Bullets fine. No right answer, we want the reasoning. And if this exact kind of thing has bitten you before, tell us how it ended.
-Send it instead of a cover letter ("work sample upload") in addition to your CV. A good answer gets you a conversation, fast.
+You will work in a collaborative, interdisciplinary environment alongside hardware engineers, perception and control specialists, and AI researchers—seeing your infrastructure code directly bring complex robotic systems to life. Join us to be at the frontier of physical AI and work on projects for industry customers and as part of exciting partnerships.
+
+Your Responsibilities
+
+AI Enablement: Build, maintain, and optimize the runtime software required to deploy and execute cutting-edge AI models
+Edge Compute & Jetson Optimization: Profile and optimize inference pipelines, memory management, and system-level performance specifically targeting NVIDIA Jetson platforms under real-world compute and thermal constraints.
+Sensory & Data Infrastructure: Improve the reliability, latency, and throughput of high-bandwidth sensory input signals and build robust data-logging and streaming infrastructure for downstream teams.
+Platform & System Environments: Design and maintain lightweight system environments, containers, and core interfaces that allow cross-functional software teams to seamlessly deploy their applications onto the robot.
+Cross-Team Integration & Hardware Bring-Up: Act as a key technical interface across disciplines to integrate sensors, actuators, and compute modules via ROS 2.
+System Stability & Debugging: Investigate and resolve system-level issues—such as timing bottlenecks, driver conflicts, and hardware-software race conditions—encountered during testing and field deployments.
+Collect & Resolve Fleet Feedback: Receive feedback and issues from the fleet and support the service team to resolve them quickly.
+Essential Skills
+
+Bachelor's or Master's degree in Computer Science, Electrical Engineering, Robotics or a related field.
+2+ years of professional software development experience, preferably on robotics, autonomous systems or embedded/real-time platforms.
+Strong Linux, Python/C++ and Shell script skills for tooling and automation.
+Hands-on experience with ROS 2, a solid understanding of communication middleware like DDS.
+Good written and spoken English
+Beneficial Skills
+
+A strong foundation in software architecture: modular design, design patterns, concurrency models and interface design for large codebases.
+Practical experience building and maintaining CI/CD pipelines with Docker and containerized build environments.
 What we offer
-Flexible Working Hours: There are no such thing as core work times.
-Public Transportation Allowance: We cover the majority of the cost of your commuter pass
-Sports: Get a free Urban Sports Club membership
-Learning Budget: A fixed yearly learning budget can be spent on anything.
-Discounts: We are part of the "Corporate Benefits" program.
-Accessibility: Our modern office space at ARENA2036 is barrier-free.
+
+A dynamic high-tech company, combined with financial soundness and world-class investors.
+Join an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment.
+Lots of development opportunities as we continue to grow.
+Challenging tasks and impactful projects alongside experts that enable professional and personal growth.
+Corporate Benefits Program covering health, mobility, and learning for 100€ net per month.
+Modern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment
+About us
+
+Agile Robots is a leading provider of AI-powered robotics solutions. By combining artificial intelligence and robotics, the company makes industries smarter, more flexible, and more efficient.
+
+Founded in Munich in 2018 by renowned robotics researchers from the German Aerospace Center (DLR), Agile Robots has experienced rapid global growth. Today, more than 3,500 highly skilled robotics and AI enthusiasts are employed worldwide. The company has one of the largest research and development teams in the AI and robotics industry.
+
+Agile Robots has built a unique portfolio; together with the subsidiaries BÄR Automation, Franka Robotics, idealworks, and Krause Automation, the company covers all areas of AI-driven robotics.
+
+Find out more at: https://www.agile-robots.com/en/
+
 Apply for this job
-Powered by Personio
-Powered by Personio
-Data privacy statement
+*
+indicates a required field
+First Name*
+
+Last Name*
+
+Email*
+
+Phone
+Country*
+
+
+
+Phone*
+
+Resume/CV*
+Attach
+Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+Cover Letter
+Attach
+Enter manually
+Accepted file types: pdf, doc, docx, txt, rtf
+What is your English level proficiency? *
+Select...
+
+
+
+What is your notice period? *
+Select...
+
+
+
+What is your salary expectation? (Annual gross range)*
+
+Are you able to work onsite 5 days per week as required for this role?*
+Select...
+
+
+
+Are you based in the jobs location or willing to relocate?
+Select...
+
+
+Are you legally authorized to work in the country where this position is located?*
+Select...
+
+
+
+Website
+
+LinkedIn Profile
+
+Powered by
+
+
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

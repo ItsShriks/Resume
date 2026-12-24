@@ -1,37 +1,38 @@
-% Tailored: NODE, Stuttgart -- Robotics Simulation Engineer
+% Tailored: Agile Robots SE, Munich -- Robotics Software Engineer, Mobile Robotic Platform & Infrastructure
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Simulation \& Sim-to-Real}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ Python $\cdot$ C++ $\cdot$ Gazebo $\cdot$ MuJoCo $\cdot$ URDF / MJCF $\cdot$ pytest}{Humanoid Robots Lab, Uni Bonn, Mar 2026 -- Present}
+      {Steve -- Mobile Robot Platform \& Infrastructure}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ Python $\cdot$ Bash $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ udev $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Measured the \textbf{sim-to-real gap} over \textbf{151 robot runs} (detection latency, control-loop overruns, a base that follows commands \textbf{220\,ms late}) and replaced guessed delays in the \textbf{MuJoCo} simulation with the measured ones.}
-        \resumeItemPlain{Wrote \textbf{unit tests} that check the simulated delays against the measured ones, and as main developer (137 of 163 commits) kept one code base for \textbf{Gazebo}, MuJoCo and the real robot.}
+        \resumeItemPlain{Automated \textbf{hardware bring-up} of base, arm, gripper, LiDARs and wrist camera at power-on, with a drive heartbeat watchdog and stable device names through udev rules, for a hands-off start.}
+        \resumeItemPlain{Traced missing \textbf{ROS~2} topics to blocked multicast and dropped UDP fragments, fixed them with \textbf{Fast DDS} profiles (unicast discovery, shared memory on the robot), and wrote a \textbf{diagnostic tool} for network, serial devices, cameras and topics.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve -- Latency Measurement \& Sim-to-Real}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ pytest}{Uni Bonn, Mar 2026 -- Present}
+      \resumeItemListStart
+        \resumeItemPlain{Measured \textbf{detection latency}, control-loop overruns and actuator lag from \textbf{151 logged robot runs}, finding a median of 94\,ms but 234\,ms at the 90th percentile, and put the measured delays into the simulation.}
+        \resumeItemPlain{Maintained one code base for Gazebo, MuJoCo and the real robot as main developer (137 of 163 commits), with a single \textbf{shell script} that syncs all package repositories between GitLab and GitHub.}
+      \resumeItemListEnd
+    \resumeProject
+      {b-it bots @Home -- Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
+      {ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker $\cdot$ Toyota HSR}{Official team member, H-BRS}
+      \resumeItemListStart
+        \resumeItemPlain{Wrote hardware adapters in \textbf{C++17} and Python and deployed them reproducibly with \textbf{Docker}; calibrated RGB-D, LiDAR and odometry, and debugged hardware-software issues with rosbag, RViz and Foxglove Studio.}
+        \resumeItemPlain{Built real-time person following on the Toyota HSR (\textbf{75\% tracking success}) and pointing-gesture detection, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
       \resumeItemListEnd
     \resumeProject
       {JungleLook -- LiDAR Point Cloud Segmentation}{\repo{ItsShriks/JungleLook}}
-      {Python $\cdot$ PyTorch $\cdot$ Open3D $\cdot$ Docker $\cdot$ CI}{Oct 2024 -- Sep 2026}
+      {Python $\cdot$ PyTorch $\cdot$ CUDA $\cdot$ Open3D $\cdot$ Docker $\cdot$ CI}{Oct 2024 -- Sep 2026}
       \resumeItemListStart
-        \resumeItemPlain{Packaged a LiDAR segmentation pipeline as a library with \textbf{CI}, Docker and tests on \textbf{synthetic forest scenes}, so changes are checked without field data; aligned field annotations to real scans at \textbf{98.8\% inliers}.}
+        \resumeItemPlain{Wrote PointNet and PointNet++ from scratch in \textbf{PyTorch} to run on CPU, \textbf{CUDA} and Apple MPS, and packaged them as a library with one CLI, \textbf{CI}, Docker and tests on synthetic scenes.}
       \resumeItemListEnd
     \resumeProject
-      {Robot Butler -- Gazebo Simulation \& Navigation}{\repo{ItsShriks/steve_simulation}}
-      {ROS 2 $\cdot$ Gazebo $\cdot$ URDF / Xacro $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ AMCL}{Uni Bonn, Oct 2025 -- Feb 2026}
+      {Edge Inference on NVIDIA Jetson Nano}{}
+      {Jetson Nano $\cdot$ YOLO $\cdot$ PointNet / PointNet++ $\cdot$ Pose Estimation}{Course and personal work}
       \resumeItemListStart
-        \resumeItemPlain{Extended the \textbf{Gazebo} and \textbf{URDF} model of an omnidirectional mobile robot with two LiDARs and a pan-tilt camera, to test the robot's software before running it on hardware.}
-        \resumeItemPlain{Integrated \textbf{Nav2} with SLAM Toolbox and AMCL \textbf{localization} in simulation first and then on the real robot.}
-      \resumeItemListEnd
-    \resumeProject
-      {Swarm Robotics -- Multi-Robot Simulation}{\repo{ItsShriks/Collective_Robotics}}
-      {ARGoS (C++) $\cdot$ Python $\cdot$ NumPy $\cdot$ NetworkX}{H-BRS, Apr 2025 -- Jun 2025}
-      \resumeItemListStart
-        \resumeItemPlain{Built controllers for collision avoidance, coverage and aggregation in the \textbf{ARGoS multi-robot simulator}, in a team of two, to compare swarm behavior with mathematical models in Python.}
-      \resumeItemListEnd
-    \resumeProject
-      {Robile AMR -- Localization}{\repo{ItsShriks/AMR-Assignments}}
-      {ROS 2 $\cdot$ Python $\cdot$ Kalman Filter $\cdot$ RFID Landmarks}{M.Sc. course project}
-      \resumeItemListStart
-        \resumeItemPlain{Implemented landmark-based \textbf{Kalman filter localization} as a ROS~2 node to correct drifting wheel odometry.}
+        \resumeItemPlain{Converted and ran object detection, point cloud and pose models on a \textbf{Jetson Nano} for on-device inference.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

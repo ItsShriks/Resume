@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
-% Work sample ("side quest"), sent INSTEAD of a cover letter.
-% Position: Robotics Simulation Engineer -- NODE, Stuttgart.
+% Cover Letter (English) -- rewritten for every application.
+% Position: Robotics Software Engineer (m/f/d) - Mobile Robotic Platform & Infrastructure -- Agile Robots SE, Munich.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{NODE}
-\newcommand{\clrole}{Robotics Simulation Engineer}
+\newcommand{\clcompany}{Agile Robots SE}
+\newcommand{\clrole}{Robotics Software Engineer (m/f/d) -- Mobile Robotic Platform \& Infrastructure}
 
 \begin{document}
 
@@ -19,45 +19,42 @@
 \hspace{0.015\textwidth}
 \begin{minipage}{0.97\textwidth}
 \hfill \cvcity, \cvdate
+\vspace{5pt}
 
-\textbf{Side quest: why did our simulation say yes?} \hfill \clrole{}, \clcompany{}
+\textbf{To:} \\
+\clcompany{}, Recruiting Team \\
+Munich, Germany
 
-\vspace{7pt}
-\textbf{My first guess.} In simulation a pallet is a solid box, and every LiDAR beam that hits it comes back clean. Stretch film reflects some beams away, lets others through to the load, and moves in the draught of a dock door. The obstacle then flickers in the costmap, and the robot brakes and replans. I have not debugged film on pallets myself, so I would test this guess before building anything on it.
+\vspace{5pt}
+\textbf{Re: \clrole{}}
 
-\vspace{6pt}
-\textbf{How I'd find out}
-\begin{itemize}[leftmargin=1.3em,itemsep=1pt,parsep=0pt,topsep=1pt]
-  \item Take the rosbags from the site and find what triggered each stop: safety scanner, local planner, or a localization jump near the open dock.
-  \item Replay the recorded scans through Monday's release and the one before it. If both brake, the bug is old and the site is new. If only the new one does, I look at the diff.
-  \item Put the simulated robot at the same pose and compare the scans beam by beam: missing returns, range error, points behind the film.
-  \item Read the 412 tests. If they only assert ``goal reached'', a robot that brakes ten times on the way still passes.
-\end{itemize}
+\vspace{5pt}
+Dear Hiring Team,
 
-\vspace{6pt}
-\textbf{What I'd change}
-\begin{itemize}[leftmargin=1.3em,itemsep=1pt,parsep=0pt,topsep=1pt]
-  \item \textbf{Simulation:} a film material whose dropouts, pass-through and noise depend on the beam angle and are fitted to the site bags. A node that edits the simulated scan is enough to start; a Gazebo plugin can come later.
-  \item \textbf{Pipeline:} replay the site bags on every merge request and assert that they trigger no false stops. Run the full dock scenario nightly over many random seeds and assert hard-brake count, replans per minute and clearance.
-\end{itemize}
+\vspace{5pt}
+You are looking for someone to work between the hardware and the rest of the software stack on your mobile robots. That is what I do on Steve, the mobile manipulator at the University of Bonn's Humanoid Robots Lab, where I am the main developer of the ROS~2 stack. I have 4+ years in robotics, two of them full time in industry, and I am finishing my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg.
 
-\vspace{6pt}
-\textbf{How I'd know the test is real.} It has to fail on Monday's release and pass with the fix. With the film model switched off, Monday's release should pass again, which shows that the film causes the failure. I would keep some bags out of the fitting and check the model against those. A second test puts a real obstacle in the same spot, so nobody can fix the braking by making the robot ignore pallets. The last check is the robot at the dock.
+\vspace{5pt}
+Part of that work is making ROS~2 reliable. Remote PCs on our lab Wi-Fi saw no ROS~2 topics from Steve, or only the small ones. I traced this to blocked multicast discovery and dropped UDP fragments, and wrote Fast DDS profiles that use unicast discovery, smaller datagrams and shared memory on the robot. Gaps over Wi-Fi were also stopping our whole-body controller, so I set up a wired link for control runs, where odometry now arrives at a steady \textbf{100\,Hz}. A diagnostic tool I wrote checks the network, serial devices, cameras and topics, and gives a hint for each problem it finds.
 
-\vspace{6pt}
-\textbf{The twist.} Steering oscillation is a feedback problem, so replaying bags no longer helps: the recorded robot cannot react to a new command. I would suspect delay first, because simulated steering usually obeys at once.
-\begin{itemize}[leftmargin=1.3em,itemsep=1pt,parsep=0pt,topsep=1pt]
-  \item Check the IMU to confirm that the robot really swings and it isn't the pose estimate.
-  \item Measure commanded against actual steering angle: lag, rate limit, backlash, with and without load. See how the frequency changes with speed.
-  \item Put those measured values into the simulation. I would not tune friction until it wobbles. If the old release then oscillates at the real frequency, the model is good enough to test against.
-  \item Assert on oscillation in the path error, and add delay step by step to track how much margin the controller has left.
-\end{itemize}
+\vspace{5pt}
+I also measured how the robot behaves in time. Our simulation assumed that object detection took about 80\,ms. I took measurements from \textbf{151 logged robot runs} and found a median of 94\,ms, but one detection in ten took longer than \textbf{234\,ms}, and 15.8\% of control-loop ticks overran 25\,ms against a 20\,ms target. The simulation now uses the measured delays, with unit tests that check them against the robot data.
 
-\vspace{6pt}
-\textbf{Has this bitten me?} Yes, on Steve, our lab's mobile manipulator in Bonn. My MuJoCo simulation assumed 80\,ms of detection latency, give or take 15. When I measured \textbf{151 real runs}, the median was 94\,ms, but one detection in ten took longer than \textbf{234\,ms}. The base also followed its commands about \textbf{220\,ms} late. I put the measured distributions into the simulation, added unit tests for them, and wrote a script that runs the same measurements on robot and simulated runs. It is not finished: LiDAR noise and odometry drift are still nominal values, because my logs have no ground truth for them.
+\vspace{5pt}
+Steve's base, arm, gripper, LiDARs and wrist camera start on their own at power-on, and a watchdog monitors the drive heartbeat. Before my master's I worked at Sakar Robotics, where I integrated LiDAR, IMU and encoders with ROS / ROS~2 and owned hardware commissioning. I contributed to \textbf{seven platforms} there, and \textbf{two were delivered end-to-end}.
 
-\vspace{6pt}
-I can start full time in January 2027 and would be happy to show you the Steve simulation. \hfill Shrikar Nakhye
+\vspace{5pt}
+On the AI side, as a research assistant I built CUDA-accelerated point cloud segmentation in C++ and Python on embedded Linux and GPU hardware. At Navilan Solutions I built an offline OCR pipeline that had to run on low-end CPUs and reached \mbox{\textbf{90--95\%}} \textbf{accuracy}, and shipped it with Docker, automated tests and GitLab CI. In course and personal work I have also converted and run YOLO, PointNet and pose models on a Jetson Nano. So far that has meant conversion and inference, and I would like to go further into optimization with your team.
+
+\vspace{5pt}
+I am available full time after I finish my thesis in February 2027. I am happy to move to Munich and have a work permit for Germany. My English is fluent (C2) and my German is B2. The Steve workspace is public on GitHub, and I would be glad to walk you through it.
+
+\vspace{10pt}
+
+Kind regards,
+
+\vspace{10pt}
+Shrikar Nakhye
 
 \end{minipage}
 

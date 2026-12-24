@@ -88,6 +88,22 @@ Tech: Python, MuJoCo, QP, MPC, EKF, VGN, ROS 2
   RMS vs 0.17 cm); marker-free eye-in-hand calibration at 0.17 cm RMS over 8 poses; EM-stop and
   LiDAR protective-field safety stop.
 
+## Steve -- Measured Sim-to-Real Gap (sim_realism)
+When: Nov 2026
+Link: none -- the code is in steve_wbc, which is private. Use github.com/ItsShriks/steve_ros2_ws for Steve.
+Tech: Python, MuJoCo, ROS 2, pytest
+- Measured the real robot over 151 logged runs (65,717 control ticks) and put the measured values
+  into the MuJoCo simulation in place of guessed ones.
+- Detection latency: median 94 ms, 90th percentile 234 ms, 99th 587 ms (the simulation had assumed
+  80 +- 15 ms). Control loop: 15.8% of ticks took longer than 25 ms (target 20 ms).
+- The real base follows velocity commands about 220 ms late, the arm joints about 120 ms late.
+- A rolling ball slows down 8x faster than the simulation had assumed.
+- Script that takes the same measurements from robot runs and simulated runs (latency, loop timing,
+  base / arm lag by cross-correlation); unit tests check the simulated distributions against the
+  measured ones.
+Notes: LiDAR noise, odometry drift, depth holes and hand-eye error could not be measured from the
+logs (no ground truth) and are still nominal values -- do not claim they were measured.
+
 ## Steve -- Multi-Tool Grasping
 Link: github.com/ItsShriks/steve_grasping
 Tech: Python, MuJoCo, MJCF, URDF, ROS 2

@@ -10,13 +10,62 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Kawasaki Robotics India Private Limited
-WE'RE HIRING: Robotics and Automation Intern
-Bengaluru | 6 months | 4 openings
-Final-year B.Tech students and fresh graduates
-Mechanical, Electrical, Mechatronics, Robotics and Automation
-Support robot design, assembly, testing and troubleshooting.
-Share your resume via LinkedIn DM or email: deepanshu.kaushik@khi-india.com
+Sereact
+Robotic Systems & Reliability Engineer (m/f/d)
+Location
+
+Germany
+Employment Type
+
+Full time
+Location Type
+
+Hybrid
+Department
+
+Operations
+Support
+Overview
+Application
+Who We Are
+We are a fast-growing embodied AI company building robots that reason and act in real warehouse and factory environments. Our AI-powered systems help businesses streamline operations, boost productivity and transform physical work.
+Overview
+We are seeking a highly motivated and technically strong individual to join our Performance Engineering team. You will be responsible for providing exceptional support to our customers, ensuring smooth operation and rapid resolution of technical issues. You will remotely access and diagnose robots using tools like SSH, Docker and Python and guiding customers through structured problem-solving processes on-site and collaborating with internal teams to resolve complex hardware and software issues. This role involves significant travel (approximately 50-75%) to customer sites across Europe.
+Your Responsibilities
+Support:
+Provide first-line technical support to customers for our AI robotics systems.
+Serve as the primary point of contact for customers, delivering technical support with a focus on clear communication, active listening, and empathetic problem-solving to ensure a positive customer experience.
+Diagnose and troubleshoot hardware and software issues using SSH, Python, Docker and other tools in our stack.
+Collaborate with internal and external hardware and software teams to solve complex technical problems.
+Escalate unresolved issues and ensure timely resolution by engaging the right specialists.
+Act as an on-call support contact during assigned shifts to address urgent customer issues.
+Optimize:
+Share your learnings, improve our knowledge base and tooling to foster a collaborative and learning-focused environment.
+Maintain accurate documentation of incidents, solutions, and customer interactions.
+Identify recurring problems and contribute to product and process improvement initiatives.
+Develop and lead the development of platform improvements including ticketing system, customer-facing dashboards and debug tooling.
+Qualifications:
+Education and Experience
+2+ years of work experience in robotics and customer-facing roles.
+Experience with remote support tools and techniques, including SSH and Docker.
+Willingness to travel across Germany
+Skills
+Proficiency in Python programming and the ability to debug code.
+Working knowledge of databases and SQL
+Strong troubleshooting skills with a methodical approach to problem-solving.
+Excellent communication skills and experience working with customers in a technical support capacity.
+Familiarity with robotics systems and their operational environments.
+Ability to work in a fast-paced startup environment and handle on-call responsibilities as needed.
+What We Offer
+Wellpass (gym membership)
+Flexible working hours
+Option to work from home when needed
+A motivated team and an open culture
+Competitive compensation and excellent career development opportunities
+Apply for this Job
+Powered by
+Privacy PolicySecurityVulnerability Disclosure
+
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]

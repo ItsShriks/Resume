@@ -1,25 +1,28 @@
-% Tailored: Kawasaki Robotics India, Bengaluru -- Robotics and Automation Intern
+% Tailored: Sereact -- Robotic Systems & Reliability Engineer
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve -- Mobile Manipulator with UR5e Arm}{\repo{ItsShriks/steve_hardware_bringup}}
-      {UR5e $\cdot$ Robotiq 2F-85 $\cdot$ ROS 2 $\cdot$ MoveIt 2 $\cdot$ Python $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Mobile Manipulator with UR5e Arm}{\repo{ItsShriks/steve_hardware_bringup}}
+      {Python $\cdot$ ROS 2 $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ UR5e $\cdot$ Robotiq 2F-85 $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Integrated a \textbf{UR5e arm}, two interchangeable end effectors (Robotiq gripper, PSYONIC hand), LiDARs and a wrist camera on a mobile base, with automatic start-up at power-on and a drive heartbeat watchdog.}
-        \resumeItemPlain{Calibrated the wrist camera to \textbf{0.17\,cm RMS} over 8 poses and tested arm motion on the real robot, tracking a small figure-8 at \textbf{0.12\,cm RMS} (0.17\,cm before).}
-        \resumeItemPlain{Wrote a \textbf{diagnostic tool} that checks network, serial devices, cameras and topics and gives a hint for each fault, to speed up troubleshooting.}
+        \resumeItemPlain{Traced missing ROS 2 data on remote PCs to blocked multicast discovery and dropped UDP packets, and fixed it with Fast DDS profiles; a wired link now delivers odometry at a steady \textbf{100 Hz} for control runs.}
+        \resumeItemPlain{Wrote a \textbf{diagnostic tool} in Python that checks network, serial devices, cameras and ROS topics and gives a hint for each fault, plus a one-time setup script for new laptops.}
+        \resumeItemPlain{Automated start-up at power-on for base, arm, gripper, LiDARs and wrist camera, with a drive heartbeat watchdog and stable device names, so the robot comes up without manual steps.}
+        \resumeItemPlain{Added an EM-stop and a LiDAR protective-field \textbf{safety stop} to protect people and hardware during real-robot runs.}
+        \resumeItemPlain{Analysed \textbf{151 logged robot runs} for latency and loop timing, showing that 15.8\% of control ticks exceeded 25~ms (target 20~ms), and fed the measured values back into the simulation.}
       \resumeItemListEnd
     \resumeProject
-      {b-it bots @Home -- Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {Toyota HSR $\cdot$ ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ Docker}{Official team member, H-BRS}
+      {b-it bots @Home: Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Docker $\cdot$ Python $\cdot$ C++17 $\cdot$ rosbag $\cdot$ RViz $\cdot$ Foxglove Studio}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Calibrated RGB-D camera, LiDAR and odometry and debugged hardware-software faults on the Toyota HSR, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Debugged hardware and software faults with rosbag, RViz and Foxglove Studio and calibrated RGB-D camera, LiDAR and odometry, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Built hardware adapters in C++17 and Python and used \textbf{Docker} for reproducible deployments.}
       \resumeItemListEnd
     \resumeProject
-      {UR5 Robot Motion Library}{\repo{ItsShriks/ur5_simulation}}
-      {Gazebo $\cdot$ MoveIt $\cdot$ KDL $\cdot$ ROS Noetic $\cdot$ Python}{Jan 2025}
+      {RoboCompanion: Person-Following Assistive Robot}{\repo{ItsShriks/RoboCompanion}}
+      {Python $\cdot$ ROS Noetic $\cdot$ Docker $\cdot$ YOLOv8 $\cdot$ RGB-D}{Dec 2024 -- Sep 2025}
       \resumeItemListStart
-        \resumeItemPlain{Built joint-space and linear Cartesian motions with velocity and acceleration limits for a simulated UR5, with inverse kinematics in KDL and collision-free planning in MoveIt.}
+        \resumeItemPlain{Built modular person tracking with YOLOv8 and pose estimation on RGB-D cameras, shipped as a Docker deployment so it runs the same on different machines.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

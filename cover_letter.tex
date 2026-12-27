@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Robotic Systems & Reliability Engineer (m/f/d) -- Sereact, Germany.
+% Position: Proof-of-concept (POC) Engineer, Humanoid Robotics -- NEURA Robotics, Frankfurt am Main.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Sereact}
-\newcommand{\clrole}{Robotic Systems \& Reliability Engineer (m/f/d)}
+\newcommand{\clcompany}{NEURA Robotics GmbH}
+\newcommand{\clrole}{Proof-of-concept (POC) Engineer, Humanoid Robotics}
 
 \begin{document}
 
@@ -23,32 +23,32 @@
 
 \textbf{To:} \\
 \clcompany{} \\
-Performance Engineering Team \\
-Germany
+Hiring Team \\
+Frankfurt am Main, Germany
 
 \vspace{5pt}
 \textbf{Re: Application as \clrole{}}
 
 \vspace{5pt}
-Dear Sereact Team,
+Dear NEURA Robotics Team,
 
 \vspace{5pt}
-Your robots work in warehouses and factories where a stopped robot holds up someone's day, and this role is about getting it running again and finding out why it stopped. I would like to do that work. I have more than four years of experience in robotics, two of them full time at Sakar Robotics, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
+Your POC engineers take a humanoid robot to a customer or a trade fair and have to make it work there, in a short time. I would like to do that work. I have more than four years of experience in robotics, two of them full time at Sakar Robotics, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
 
 \vspace{5pt}
-At the University of Bonn I work on Steve, a mobile manipulator with a UR5e arm. Remote PCs on the lab Wi-Fi saw either no data from the robot or only small messages. I traced this to two separate causes, blocked multicast discovery and dropped UDP fragments, and fixed both in the network configuration. For control runs I added a wired link, which delivers odometry at a steady \textbf{100 Hz}. I then wrote a \textbf{diagnostic tool} that checks the network, serial devices, cameras and ROS topics and gives a hint for each problem it finds, so the next fault takes less searching. I would enjoy building the same kind of debug tooling for your support team.
+At the University of Bonn I am the main developer of Steve, a mobile manipulator with an omnidirectional base and a UR5e arm. Remote PCs on the lab Wi-Fi saw either no data from the robot or only small messages. I traced this to two separate causes, blocked multicast discovery and dropped UDP fragments, and fixed both with \textbf{Fast DDS} profiles. I then wrote a \textbf{diagnostic tool} that checks the network, serial devices, cameras and ROS~2 topics and gives a hint for each problem it finds. The robot now starts by itself at power-on, and its guide covers operation, safety stops and network setup.
 
 \vspace{5pt}
-I also look for problems that repeat. I analysed \textbf{151 logged runs} of the same robot and found that 15.8\% of control ticks took longer than 25 ms, against a target of 20 ms. As a research assistant I traced sensor timing jitter to its root cause and wrote up the results.
+Steve also has to grasp while its base is moving. With the first controller, arm and base worked against each other and the gripper drifted by 0.55~cm RMS in our kinematic check. I replaced it with a \textbf{whole-body controller} that ranks the tasks by priority, which brought the error down to \textbf{0.01~cm}. Full grasps now work on the real robot. I also integrated a five-finger PSYONIC Ability Hand next to the standard gripper. In a student lab before that, I set up navigation with Nav2 and SLAM, first in simulation and then on the real robot.
 
 \vspace{5pt}
-At Sakar Robotics I was responsible for hardware commissioning and configuration management. I contributed to \textbf{seven robot platforms}, and \textbf{two were delivered end-to-end}. I was Scrum Master for a team of ten, mentored robotics teams and helped build automation labs, which meant explaining technical topics to people who were still learning them. At Navilan Solutions I built Python services and set up Docker deployment, automated tests and CI/CD. I have used SQL at Navilan, at Sakar and at Hochschule Bonn-Rhein-Sieg.
+At Sakar Robotics I was responsible for hardware commissioning in a customer-facing role. Our customers included a hospital clinic, universities and training institutes. I contributed to \textbf{seven robot platforms}, and \textbf{two were delivered end-to-end}. I was Scrum Master for a team of ten, mentored robotics teams and helped build automation labs, so the training side of the NeuraGyms appeals to me. At Navilan Solutions I set up \textbf{Docker} deployment, automated tests and CI/CD.
 
 \vspace{5pt}
-My work at Sakar was customer-facing, and alongside my studies I advise customers at EDEKA in shift work. Most of my recent troubleshooting has been for lab and project teams, and I want to do it directly for customers. I am happy to travel frequently to customer sites. I speak fluent English (C2) and good German (B2), and I have a work permit for Germany.
+I have not yet worked on a legged humanoid. My hardware experience is with wheeled robots, arms and hands, so locomotion is the area where I would have the most to learn.
 
 \vspace{5pt}
-I am available full time once my thesis is finished in February 2027. I would be glad to show you the diagnostic tool in a video call; email is the best way to reach me.
+I am available full time once my thesis is finished in February 2027. I can work on site in Frankfurt and am happy to travel often for deployments, demonstrations and trade fairs. I speak fluent English (C2) and good German (B2), and I have a work permit for Germany. I would be glad to show you Steve in a video call; email is the best way to reach me.
 
 \vspace{10pt}
 

@@ -10,62 +10,45 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Sereact
-Robotic Systems & Reliability Engineer (m/f/d)
+Neura Robotics
+Proof-of-concept (POC) Engineer – Humanoid Robotics
 Location
 
-Germany
+Frankfurt am Main
 Employment Type
 
 Full time
 Location Type
 
-Hybrid
+On-site
 Department
 
-Operations
-Support
+Hardware
 Overview
 Application
-Who We Are
-We are a fast-growing embodied AI company building robots that reason and act in real warehouse and factory environments. Our AI-powered systems help businesses streamline operations, boost productivity and transform physical work.
-Overview
-We are seeking a highly motivated and technically strong individual to join our Performance Engineering team. You will be responsible for providing exceptional support to our customers, ensuring smooth operation and rapid resolution of technical issues. You will remotely access and diagnose robots using tools like SSH, Docker and Python and guiding customers through structured problem-solving processes on-site and collaborating with internal teams to resolve complex hardware and software issues. This role involves significant travel (approximately 50-75%) to customer sites across Europe.
-Your Responsibilities
-Support:
-Provide first-line technical support to customers for our AI robotics systems.
-Serve as the primary point of contact for customers, delivering technical support with a focus on clear communication, active listening, and empathetic problem-solving to ensure a positive customer experience.
-Diagnose and troubleshoot hardware and software issues using SSH, Python, Docker and other tools in our stack.
-Collaborate with internal and external hardware and software teams to solve complex technical problems.
-Escalate unresolved issues and ensure timely resolution by engaging the right specialists.
-Act as an on-call support contact during assigned shifts to address urgent customer issues.
-Optimize:
-Share your learnings, improve our knowledge base and tooling to foster a collaborative and learning-focused environment.
-Maintain accurate documentation of incidents, solutions, and customer interactions.
-Identify recurring problems and contribute to product and process improvement initiatives.
-Develop and lead the development of platform improvements including ticketing system, customer-facing dashboards and debug tooling.
-Qualifications:
-Education and Experience
-2+ years of work experience in robotics and customer-facing roles.
-Experience with remote support tools and techniques, including SSH and Docker.
-Willingness to travel across Germany
-Skills
-Proficiency in Python programming and the ability to debug code.
-Working knowledge of databases and SQL
-Strong troubleshooting skills with a methodical approach to problem-solving.
-Excellent communication skills and experience working with customers in a technical support capacity.
-Familiarity with robotics systems and their operational environments.
-Ability to work in a fast-paced startup environment and handle on-call responsibilities as needed.
-What We Offer
-Wellpass (gym membership)
-Flexible working hours
-Option to work from home when needed
-A motivated team and an open culture
-Competitive compensation and excellent career development opportunities
+Your Mission & Challenges
+As a Proof of Concept Engineer, you'll be doing fast short-period projects for the Humanoid Robots Business Units.
+· Commission, test, and deploy humanoid robotic systems in customer and demonstration environments.
+· Support product development teams during commissioning, testing, and field validation of humanoid robot software and hardware functions (manipulation, locomotion and navigation).
+· Assist robot setup and customer project work at NeuraGyms, Neura’s robot training facilities
+· Work closely with hardware, software, AI, and project teams to turn ideas into working robotic applications.
+· Create documentation and troubleshooting guides to support commissioning, quality assurance, and customer acceptance.
+· Support customers and internal stakeholders during deployments, training sessions, and technical investigations.
+What We Can Look Forward To
+· A degree in Robotics, Software Engineering or a comparable field
+· 2+ years of relevant work experience in robotics, application engineering, or a related technical field is preferred.
+· Good software programming skills (Python and/or C++)
+· Confident usage of robotic software middleware (ROS / ROS 2 and DDS)
+· Hands-on experience with Docker and containerized software environments
+· Solid understanding of robotics concepts and IP networking basics
+· Hands-on experience with software deployment, maintenance and troubleshooting
+· Problem-solving mindset with the ability to adapt in a fast-paced environment,
+· Willingness to travel for customer deployments, demonstrations, and trade fairs.
+· Team worker with good communication skills in English and German
+· Preferably with a driving license valid in Germany
 Apply for this Job
 Powered by
 Privacy PolicySecurityVulnerability Disclosure
-
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]

@@ -1,28 +1,32 @@
-% Tailored: Sereact -- Robotic Systems & Reliability Engineer
+% Tailored: NEURA Robotics -- Proof-of-concept (POC) Engineer, Humanoid Robotics
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve: Mobile Manipulator with UR5e Arm}{\repo{ItsShriks/steve_hardware_bringup}}
-      {Python $\cdot$ ROS 2 $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ UR5e $\cdot$ Robotiq 2F-85 $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Mobile Manipulator Commissioning}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ Python $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ UR5e $\cdot$ Robotiq 2F-85 $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Traced missing ROS 2 data on remote PCs to blocked multicast discovery and dropped UDP packets, and fixed it with Fast DDS profiles; a wired link now delivers odometry at a steady \textbf{100 Hz} for control runs.}
-        \resumeItemPlain{Wrote a \textbf{diagnostic tool} in Python that checks network, serial devices, cameras and ROS topics and gives a hint for each fault, plus a one-time setup script for new laptops.}
-        \resumeItemPlain{Automated start-up at power-on for base, arm, gripper, LiDARs and wrist camera, with a drive heartbeat watchdog and stable device names, so the robot comes up without manual steps.}
-        \resumeItemPlain{Added an EM-stop and a LiDAR protective-field \textbf{safety stop} to protect people and hardware during real-robot runs.}
-        \resumeItemPlain{Analysed \textbf{151 logged robot runs} for latency and loop timing, showing that 15.8\% of control ticks exceeded 25~ms (target 20~ms), and fed the measured values back into the simulation.}
+        \resumeItemPlain{Automated start-up of base, arm, gripper, LiDARs and wrist camera at power-on, and documented operation, safety stops and network setup in a \textbf{guide} so others can run the robot.}
+        \resumeItemPlain{Traced missing ROS 2 data on remote PCs to blocked multicast and dropped UDP packets, fixed it with \textbf{Fast DDS} profiles, and wrote a \textbf{diagnostic tool} that gives a hint for each network, device, camera or topic fault.}
+      \resumeItemListEnd
+    \resumeProject
+      {Steve: Whole-Body Control \& Grasping}{\repo{ItsShriks/steve_ros2_ws}}
+      {Python $\cdot$ C++17 $\cdot$ ROS 2 $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ MoveIt 2 $\cdot$ PSYONIC Ability Hand}{Uni Bonn, incl.\ Master Thesis, Mar 2026 -- Present}
+      \resumeItemListStart
+        \resumeItemPlain{Built a \textbf{whole-body controller} for base and arm that keeps the gripper within \textbf{0.01~cm RMS} in a kinematic check while the base moves (0.55~cm before), and brought full grasps to the \textbf{real robot}.}
+        \resumeItemPlain{Integrated a five-finger \textbf{PSYONIC Ability Hand} and a Robotiq gripper as swappable tools on the real robot, with MuJoCo models so grasps can be tested in simulation first.}
+      \resumeItemListEnd
+    \resumeProject
+      {Robot Butler: Navigation}{Oct 2025 -- Feb 2026}
+      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ AMCL $\cdot$ Gazebo $\cdot$ RViz}{Student lab, Uni Bonn}
+      \resumeItemListStart
+        \resumeItemPlain{Integrated \textbf{Nav2} with SLAM Toolbox mapping and AMCL localization on an omnidirectional base, tested in Gazebo first and then validated on the real robot.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home: Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Docker $\cdot$ Python $\cdot$ C++17 $\cdot$ rosbag $\cdot$ RViz $\cdot$ Foxglove Studio}{Official team member, H-BRS}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Docker $\cdot$ Python $\cdot$ C++17 $\cdot$ OpenCV $\cdot$ rosbag $\cdot$ Foxglove Studio}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Debugged hardware and software faults with rosbag, RViz and Foxglove Studio and calibrated RGB-D camera, LiDAR and odometry, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
-        \resumeItemPlain{Built hardware adapters in C++17 and Python and used \textbf{Docker} for reproducible deployments.}
-      \resumeItemListEnd
-    \resumeProject
-      {RoboCompanion: Person-Following Assistive Robot}{\repo{ItsShriks/RoboCompanion}}
-      {Python $\cdot$ ROS Noetic $\cdot$ Docker $\cdot$ YOLOv8 $\cdot$ RGB-D}{Dec 2024 -- Sep 2025}
-      \resumeItemListStart
-        \resumeItemPlain{Built modular person tracking with YOLOv8 and pose estimation on RGB-D cameras, shipped as a Docker deployment so it runs the same on different machines.}
+        \resumeItemPlain{Built person following on the Toyota HSR (\textbf{75\% tracking success}) and calibrated its RGB-D camera, LiDAR and odometry, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Wrote hardware adapters in C++17 and Python and used \textbf{Docker} for reproducible deployments.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

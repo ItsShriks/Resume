@@ -10,39 +10,73 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Job Requisition ID
-JR2030860
-Time Type
-Full time
-NVIDIA is the engine of modern AI, and robotics is where AI meets the physical world. The Isaac robotics platform — spanning Isaac Sim, Isaac Lab, Isaac ROS, the foundation models behind Isaac GR00T, and the accelerated libraries that run on Jetson and in the data center — is how the world’s developers and industrial leaders build intelligent robots.
-We are seeking a dedicated and highly skilled Senior SWQA Test Developer to join our Robotics QA team. In this role, you join a dynamic group responsible for advanced computing systems. They develop and ensure quality for embedded products used in Artificial Intelligence, Retail, Healthcare.You will build, develop, and complete tests to ensure that our embedded software and hardware stack meets the highest standards of quality. Experience using AI tools to automate end-to-end QA workflows is essential, as this capability is central to our digital initiatives. Familiarity with developing, automating, or demonstrating sophisticated AI agents and workflows is also highly desirable. This position will require frequent collaboration with various engineering and release teams across multiple product verticals. Join us at the forefront of the Embedded and AI revolution and help shape the future of intelligent systems. You can read more about it here: https://www.nvidia.com/en-in/industries/robotics/
-What you'll be doing:
-Using AI Tools enabling and implementing CI/CD pipelines, adding tests to improve Code Coverage, fixing regression bugs, building/automating workflows/agents.
-Using different approaches to train, re-train and fine-tune different models towards Agents/Workflows Accuracy, Performance & Throughput optimization.
-Develop and implement tests on embedded/GPU based systems and components.
-Build test strategy, detailed, and well-structured test plans and test cases based on high level customer requirement.
-Identify, record, document, and regress internal and external filed bugs.
-Participate in reviewing and influencing product feature requirements, specifications, and technical design documents.
-Liaising with various teams including project management, hardware, and software developers, provide technical analysis of the Top Bugs filed and periodically publish statistical data reports to all stakeholders.
-Application development, test tools and automation of tests using Nvidia Test framework.
-What we need to see:
-B.Tech. or M.Tech. or Equivalent degree in CS/CE/IT/ECE/EEE
-2+ years’ hands on testing experience in complete embedded software stack
-Excellent programming skills with Python and/or C/C++ and able to write logical scripts/code from scratch
-Must have exposure to Linux and be aware of complex scripts/commands
-Good knowledge in areas of Robotics perception, navigation, manipulation and simulation
-Knowledge of robotics simulator engine and ability to develop automated test scenarios using the same
-You have strong python skills – able to write logical scripts/code from scratch.
-Development experience using AI development tool for testing
-Hands on experience of functional safety standards (ISO 26262), particularly in Autonomous systems.
-Passionate about debugging failures and root causing the issues
-Ways to stand out from the crowd:
-AI/ML degree, certification, or demonstrable project work in reinforcement learning, sim-to-real transfer, or robot learning
-Experience optimizing test workflows using AI tools
-Experience writing or evaluating robot foundation model inference pipelines (e.g., GR00T-based policies)
-Contributions to open-source robotics projects or ROS community packages
-With competitive salaries and a generous benefits package, we are widely considered to be one of the world’s most desirable technology employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our best-in-class engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.
-Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/
+
+Field Robotics Engineer – Data Operations (All Genders)
+Munich, Bavaria, Germany
+At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners  with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.
+
+We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.
+
+
+WHY JOIN US
+
+The software and systems you work on directly protect personnel and defend European and national sovereignty.
+You will work alongside industry-leading minds on autonomous systems, advanced propulsion, and secure cyber platforms.
+We foster a fast-paced, collaborative environment where bold ideas are supported by serious R&D backing.
+ABOUT THE TEAM
+
+The Data Operations team owns the entire data lifecycle behind STARK's AI stack: collection, acquisition, generation, curation, and management. We run our own data-collection campaigns across Europe, evaluate new sensors and platforms, and build the internal data platform that turns raw recordings into ready-to-use datasets. Everything we produce feeds directly into the perception and autonomy systems deployed on STARK's platforms — a real data advantage is built, not bought. The team is scaling up right now: real scope, direct impact, no legacy.
+
+YOUR MISSION
+
+You are the technical owner of our multi-sensor recording systems — the bridge between raw hardware and the datasets our ML teams train on. You work at the critical intersection of hardware and software: integrating EO/IR cameras, lidar, radar, and IMUs over their real interfaces, adapting the drivers and ROS2 nodes that capture them, solving time synchronization down to the microsecond, and calibrating multi-sensor rigs so every stream is spatially and temporally unified. And you don't just build in the lab: you regularly join our data-collection campaigns across Europe, deploying your systems under real conditions and making sure the data we bring home is worth training on.
+
+WHAT YOU WILL DO AT STARK
+
+Own the end-to-end integration of our sensor suites — EO/IR cameras, gimbals, lidar, radar, IMU, GNSS — from electrical interfaces and wiring to working recording pipelines
+Design and implement sensor drivers and ROS2 nodes, working directly with hardware protocols including I2C, SPI, CAN, Serial, MIPI/CSI-2, GigE Vision, and Ethernet (RTSP/UDP)
+Solve temporal synchronization across distributed sensors (PTP, PPS, hardware triggering) so all streams are perfectly aligned for fusion and labeling
+Develop and execute rigorous intrinsic and extrinsic calibration routines (camera-camera, camera-IMU) to spatially unify the sensor rigs
+Build and optimize the onboard recording stack on embedded compute (NVIDIA Jetson): hardware-accelerated video pipelines (GStreamer), efficient logging (MCAP/rosbag), and storage throughput under compute, thermal, and bandwidth constraints
+Evaluate new sensors hands-on at the bench — from probing electrical interfaces with diagnostic tools to benchmarking SDKs — and turn results into clear integration decisions
+Join field data-collection campaigns across Europe: prepare and verify sensor setups, operate the recording systems on-site, diagnose hardware and software issues in real time, and validate recordings before leaving the site
+Produce integration documentation and calibration reports so every setup is reproducible by the team
+WHAT YOU BRING TO THE MISSION
+
+Degree in Robotics, Mechatronics, Electrical Engineering, Computer Science, or comparable practical experience
+Proficiency in Python and C++ for robotics and hardware interfacing
+Experience with ROS2, including deployment on physical systems
+Hands-on experience with several hardware protocols such as I2C, SPI, CAN, Serial, or Ethernet-based sensor communication
+Experience integrating cameras or other sensors on embedded Linux platforms, ideally NVIDIA Jetson
+Solid computer vision fundamentals: camera models, distortion, projection geometry, OpenCV
+Good understanding of coordinate frames, transformations, and time synchronization in distributed systems — practical calibration experience is a strong plus
+Comfortable with hardware diagnostic tools (multimeter, oscilloscope) as well as modern software workflows (Git, CI, Docker)
+Practical and structured; willingness to travel regularly for field campaigns and to work outdoors in various conditions
+NICE TO HAVE
+
+UAV or mobile robot experience; PX4/ArduPilot and MAVLink basics
+Photogrammetry + 3D Reconstruction
+Low-level driver development or customization on embedded Linux
+GStreamer hardware-accelerated pipelines, JetPack/L4T, CUDA/TensorRT
+MIPI/CSI-2 camera bring-up, ISP tuning, or Linux kernel/device tree exposure
+Calibration tooling such as Kalibr; lidar and point cloud processing (PCL, Open3D)
+Experience with detection/tracking models and modern CV pipelines (PyTorch, ONNX)
+Experience with simulation (Gazebo, Isaac Sim) or synthetic data generation
+
+
+If you're interested in building the future of European Defence with us, and you see yourself reflected on the description above, please send us your CV in English. We're looking forward to meeting you!
+
+
+
+SECURITY CLEARANCE
+
+Due to the nature of our work in the defence sector, candidates must be eligible to obtain and maintain the appropriate security clearance required for this position. Details will be provided during the recruitment process.
+
+
+
+EQUAL OPPORTUNITY
+
+We are an equal-opportunity employer committed to fostering a diverse and inclusive workplace. All qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, national origin, disability, or any other characteristic protected by applicable law.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

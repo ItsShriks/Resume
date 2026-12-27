@@ -1,31 +1,31 @@
-% GENERIC CV (robotics software)
+% Tailored: Stark -- Field Robotics Engineer, Data Operations (Munich)
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve: Whole-Body Control \& Grasping}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ Python $\cdot$ C++17 $\cdot$ MPC $\cdot$ TSID $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ MoveIt 2 $\cdot$ UR5e}{Uni Bonn, incl.\ Master Thesis, Mar 2026 -- Present}
+      {Steve: Sensor Integration \& Calibration}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ Python $\cdot$ SICK S300 LiDARs $\cdot$ RealSense $\cdot$ IMU $\cdot$ CANopen $\cdot$ serial $\cdot$ udev}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Built a 9-DOF \textbf{whole-body controller} that keeps the gripper within \textbf{0.01~cm RMS} in a kinematic check while the base moves (0.55~cm with a weighted QP), and brought full grasps to the real robot.}
-        \resumeItemPlain{Developing a visibility-aware \textbf{MPC} planner coupled with \textbf{TSID} so the robot can grasp while it keeps driving.}
+        \resumeItemPlain{Integrated two \textbf{LiDARs}, a wrist camera, arm and drives over serial, \textbf{CANopen} and Ethernet, with stable device names and automatic start at power-on, so the robot comes up without manual steps.}
+        \resumeItemPlain{Calibrated the wrist camera to the arm without markers, reaching \textbf{0.17~cm RMS} over 8 poses.}
       \resumeItemListEnd
     \resumeProject
-      {Steve: Bring-up, Networking \& Sim-to-Real}{\repo{ItsShriks/steve_hardware_bringup}}
-      {ROS 2 $\cdot$ Python $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ CANopen $\cdot$ pytest}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Recorded Data, Latency \& Diagnostics}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ Python $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ MuJoCo $\cdot$ pytest}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Automated start-up of base, arm, gripper and sensors, traced missing ROS 2 data to blocked multicast and dropped UDP packets, and wrote a \textbf{diagnostic tool} that gives a hint for each fault.}
-        \resumeItemPlain{Measured latency and loop timing over \textbf{151 logged robot runs} to replace guessed values in the simulation.}
+        \resumeItemPlain{Measured latency and loop timing over \textbf{151 logged robot runs}, finding a median detection latency of 94~ms but 587~ms at the 99th percentile, and used the measured values in the simulation.}
+        \resumeItemPlain{Traced missing ROS 2 data to blocked multicast and \textbf{dropped UDP packets}, and wrote a diagnostic tool that checks network, serial devices, cameras and topics and gives a hint for each fault.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home: Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Python $\cdot$ C++17 $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker}{Official team member, H-BRS}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ Docker $\cdot$ rosbag $\cdot$ Foxglove Studio}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Built person following on the Toyota HSR (\textbf{75\% tracking success}) and calibrated its RGB-D camera, LiDAR and odometry, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Calibrated RGB-D camera, LiDAR and odometry, wrote hardware adapters in \textbf{C++17} and Python, and debugged faults with rosbag, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
       \resumeItemListEnd
     \resumeProject
-      {JungleLook: LiDAR Point Cloud Segmentation}{\repo{ItsShriks/JungleLook}}
-      {Python $\cdot$ PyTorch $\cdot$ PointNet++ $\cdot$ Open3D $\cdot$ CUDA $\cdot$ pytest $\cdot$ GitHub Actions}{Oct 2024 -- Sep 2026}
+      {JungleLook: From Raw UAV LiDAR to Labelled Data}{\repo{ItsShriks/JungleLook}}
+      {Python $\cdot$ PyTorch $\cdot$ PointNet++ $\cdot$ Open3D $\cdot$ RANSAC $\cdot$ ICP $\cdot$ Docker}{Oct 2024 -- Sep 2026}
       \resumeItemListStart
-        \resumeItemPlain{Trained PointNet and PointNet++ on automatically generated labels, so forest scans need no manual annotation, reaching \textbf{0.80 validation mIoU} (preliminary, vs.\ pseudo-labels).}
+        \resumeItemPlain{Built a pipeline that labels \textbf{UAV LiDAR} scans without manual annotation and trains PointNet++ on them, and registered field annotations to the scans at \textbf{98.8\% inliers} (0.11~m RMS).}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

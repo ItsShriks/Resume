@@ -10,46 +10,39 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Neura Robotics
-Proof-of-concept (POC) Engineer – Humanoid Robotics
-Location
-
-Frankfurt am Main
-Employment Type
-
+Job Requisition ID
+JR2030860
+Time Type
 Full time
-Location Type
-
-On-site
-Department
-
-Hardware
-Overview
-Application
-Your Mission & Challenges
-As a Proof of Concept Engineer, you'll be doing fast short-period projects for the Humanoid Robots Business Units.
-· Commission, test, and deploy humanoid robotic systems in customer and demonstration environments.
-· Support product development teams during commissioning, testing, and field validation of humanoid robot software and hardware functions (manipulation, locomotion and navigation).
-· Assist robot setup and customer project work at NeuraGyms, Neura’s robot training facilities
-· Work closely with hardware, software, AI, and project teams to turn ideas into working robotic applications.
-· Create documentation and troubleshooting guides to support commissioning, quality assurance, and customer acceptance.
-· Support customers and internal stakeholders during deployments, training sessions, and technical investigations.
-What We Can Look Forward To
-· A degree in Robotics, Software Engineering or a comparable field
-· 2+ years of relevant work experience in robotics, application engineering, or a related technical field is preferred.
-· Good software programming skills (Python and/or C++)
-· Confident usage of robotic software middleware (ROS / ROS 2 and DDS)
-· Hands-on experience with Docker and containerized software environments
-· Solid understanding of robotics concepts and IP networking basics
-· Hands-on experience with software deployment, maintenance and troubleshooting
-· Problem-solving mindset with the ability to adapt in a fast-paced environment,
-· Willingness to travel for customer deployments, demonstrations, and trade fairs.
-· Team worker with good communication skills in English and German
-· Preferably with a driving license valid in Germany
-Apply for this Job
-Powered by
-Privacy PolicySecurityVulnerability Disclosure
-
+NVIDIA is the engine of modern AI, and robotics is where AI meets the physical world. The Isaac robotics platform — spanning Isaac Sim, Isaac Lab, Isaac ROS, the foundation models behind Isaac GR00T, and the accelerated libraries that run on Jetson and in the data center — is how the world’s developers and industrial leaders build intelligent robots.
+We are seeking a dedicated and highly skilled Senior SWQA Test Developer to join our Robotics QA team. In this role, you join a dynamic group responsible for advanced computing systems. They develop and ensure quality for embedded products used in Artificial Intelligence, Retail, Healthcare.You will build, develop, and complete tests to ensure that our embedded software and hardware stack meets the highest standards of quality. Experience using AI tools to automate end-to-end QA workflows is essential, as this capability is central to our digital initiatives. Familiarity with developing, automating, or demonstrating sophisticated AI agents and workflows is also highly desirable. This position will require frequent collaboration with various engineering and release teams across multiple product verticals. Join us at the forefront of the Embedded and AI revolution and help shape the future of intelligent systems. You can read more about it here: https://www.nvidia.com/en-in/industries/robotics/
+What you'll be doing:
+Using AI Tools enabling and implementing CI/CD pipelines, adding tests to improve Code Coverage, fixing regression bugs, building/automating workflows/agents.
+Using different approaches to train, re-train and fine-tune different models towards Agents/Workflows Accuracy, Performance & Throughput optimization.
+Develop and implement tests on embedded/GPU based systems and components.
+Build test strategy, detailed, and well-structured test plans and test cases based on high level customer requirement.
+Identify, record, document, and regress internal and external filed bugs.
+Participate in reviewing and influencing product feature requirements, specifications, and technical design documents.
+Liaising with various teams including project management, hardware, and software developers, provide technical analysis of the Top Bugs filed and periodically publish statistical data reports to all stakeholders.
+Application development, test tools and automation of tests using Nvidia Test framework.
+What we need to see:
+B.Tech. or M.Tech. or Equivalent degree in CS/CE/IT/ECE/EEE
+2+ years’ hands on testing experience in complete embedded software stack
+Excellent programming skills with Python and/or C/C++ and able to write logical scripts/code from scratch
+Must have exposure to Linux and be aware of complex scripts/commands
+Good knowledge in areas of Robotics perception, navigation, manipulation and simulation
+Knowledge of robotics simulator engine and ability to develop automated test scenarios using the same
+You have strong python skills – able to write logical scripts/code from scratch.
+Development experience using AI development tool for testing
+Hands on experience of functional safety standards (ISO 26262), particularly in Autonomous systems.
+Passionate about debugging failures and root causing the issues
+Ways to stand out from the crowd:
+AI/ML degree, certification, or demonstrable project work in reinforcement learning, sim-to-real transfer, or robot learning
+Experience optimizing test workflows using AI tools
+Experience writing or evaluating robot foundation model inference pipelines (e.g., GR00T-based policies)
+Contributions to open-source robotics projects or ROS community packages
+With competitive salaries and a generous benefits package, we are widely considered to be one of the world’s most desirable technology employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our best-in-class engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.
+Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

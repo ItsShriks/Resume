@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Proof-of-concept (POC) Engineer, Humanoid Robotics -- NEURA Robotics, Frankfurt am Main.
+% Position: Senior SWQA Test Developer, Robotics (JR2030860) -- NVIDIA, India.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{NEURA Robotics GmbH}
-\newcommand{\clrole}{Proof-of-concept (POC) Engineer, Humanoid Robotics}
+\newcommand{\clcompany}{NVIDIA}
+\newcommand{\clrole}{Senior SWQA Test Developer, Robotics}
 
 \begin{document}
 
@@ -18,37 +18,36 @@
 \vspace{10pt}
 \hspace{0.015\textwidth}
 \begin{minipage}{0.97\textwidth}
-\hfill \cvcity, \cvdate
+\hfill \cvdate
 \vspace{5pt}
 
 \textbf{To:} \\
 \clcompany{} \\
-Hiring Team \\
-Frankfurt am Main, Germany
+Robotics QA Team
 
 \vspace{5pt}
-\textbf{Re: Application as \clrole{}}
+\textbf{Re: Application as \clrole{} (JR2030860)}
 
 \vspace{5pt}
-Dear NEURA Robotics Team,
+Dear NVIDIA Robotics QA Team,
 
 \vspace{5pt}
-Your POC engineers take a humanoid robot to a customer or a trade fair and have to make it work there, in a short time. I would like to do that work. I have more than four years of experience in robotics, two of them full time at Sakar Robotics, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
+Developers who build on Isaac need to trust that what works in simulation also works on their robot. Checking that has been a large part of my recent work, and I would like to do it on your team. I have more than four years of experience in robotics, two of them full time at Sakar Robotics in Pune. In February 2027 I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg and move from Germany back to India, to Pune.
 
 \vspace{5pt}
-At the University of Bonn I am the main developer of Steve, a mobile manipulator with an omnidirectional base and a UR5e arm. Remote PCs on the lab Wi-Fi saw either no data from the robot or only small messages. I traced this to two separate causes, blocked multicast discovery and dropped UDP fragments, and fixed both with \textbf{Fast DDS} profiles. I then wrote a \textbf{diagnostic tool} that checks the network, serial devices, cameras and ROS~2 topics and gives a hint for each problem it finds. The robot now starts by itself at power-on, and its guide covers operation, safety stops and network setup.
+At the University of Bonn I am the main developer of Steve, a mobile manipulator with a UR5e arm. Our MuJoCo simulation used guessed values for delays, so I measured the real robot over \textbf{151 logged runs}. Detection latency had a median of 94~ms, close to the 80~ms we had assumed, but the 99th percentile was 587~ms. In addition, 15.8\% of control ticks took longer than 25~ms against a target of 20~ms. I put the measured values into the simulation and wrote a script that takes the same measurements from real and simulated runs. \textbf{Unit tests} now check the simulated distributions against the measured ones.
 
 \vspace{5pt}
-Steve also has to grasp while its base is moving. With the first controller, arm and base worked against each other and the gripper drifted by 0.55~cm RMS in our kinematic check. I replaced it with a \textbf{whole-body controller} that ranks the tasks by priority, which brought the error down to \textbf{0.01~cm}. Full grasps now work on the real robot. I also integrated a five-finger PSYONIC Ability Hand next to the standard gripper. In a student lab before that, I set up navigation with Nav2 and SLAM, first in simulation and then on the real robot.
+I also enjoy finding out why something fails. Remote PCs on our lab Wi-Fi saw either no ROS~2 data from the robot or only small messages. I traced this to two separate causes, blocked multicast discovery and dropped UDP fragments, and fixed both with Fast DDS profiles. Afterwards I wrote a \textbf{diagnostic tool} that checks the network, serial devices, cameras and topics and gives a hint for each problem it finds.
 
 \vspace{5pt}
-At Sakar Robotics I was responsible for hardware commissioning in a customer-facing role. Our customers included a hospital clinic, universities and training institutes. I contributed to \textbf{seven robot platforms}, and \textbf{two were delivered end-to-end}. I was Scrum Master for a team of ten, mentored robotics teams and helped build automation labs, so the training side of the NeuraGyms appeals to me. At Navilan Solutions I set up \textbf{Docker} deployment, automated tests and CI/CD.
+At Navilan Solutions I set up automated test suites, Docker deployment and \textbf{CI/CD} quality gates. To test our document recognition I used Padh\_Lo, a prototype I wrote that generates synthetic invoices with randomized data. The offline OCR pipeline reached 90--95\% accuracy on low-end CPUs. My open-source project JungleLook, which segments LiDAR point clouds with PyTorch, has a \textbf{pytest} suite that goes from unit checks to a full train-and-predict run on synthetic data. I use Claude Code as a tool in my test work. I have also fine-tuned YOLOv11, run models on a Jetson Nano and built a small LLM co-pilot that suggests code for a robot motion API.
 
 \vspace{5pt}
-I have not yet worked on a legged humanoid. My hardware experience is with wheeled robots, arms and hands, so locomotion is the area where I would have the most to learn.
+There are gaps too. I have only basic experience with Isaac Sim, and I have not worked with ISO 26262 or GR00T. On Steve I added an EM-stop and a LiDAR protective-field safety stop, so I know safety from the robot side, and I would need to learn the standard.
 
 \vspace{5pt}
-I am available full time once my thesis is finished in February 2027. I can work on site in Frankfurt and am happy to travel often for deployments, demonstrations and trade fairs. I speak fluent English (C2) and good German (B2), and I have a work permit for Germany. I would be glad to show you Steve in a video call; email is the best way to reach me.
+I am available full time in India once my thesis is finished in February 2027, and I do not need sponsorship to work there. Until I have moved, email is the best way to reach me, and I am happy to talk in a video call.
 
 \vspace{10pt}
 

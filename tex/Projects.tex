@@ -1,38 +1,31 @@
-% Tailored: NVIDIA -- Senior SWQA Test Developer, Robotics (JR2030860)
+% GENERIC CV (robotics software)
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve: Sim-to-Real Testing of a Mobile Manipulator}{\repo{ItsShriks/steve_ros2_ws}}
-      {Python $\cdot$ pytest $\cdot$ ROS 2 $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ MoveIt 2 $\cdot$ UR5e}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Whole-Body Control \& Grasping}{\repo{ItsShriks/steve_ros2_ws}}
+      {ROS 2 $\cdot$ Python $\cdot$ C++17 $\cdot$ MPC $\cdot$ TSID $\cdot$ MuJoCo $\cdot$ Gazebo $\cdot$ MoveIt 2 $\cdot$ UR5e}{Uni Bonn, incl.\ Master Thesis, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Measured latency, loop timing and actuator lag over \textbf{151 logged robot runs} (65,717 control ticks), replacing guessed simulation values; median detection latency was 94~ms, but the 99th percentile reached 587~ms.}
-        \resumeItemPlain{Automated the same measurements for real and simulated runs, with \textbf{unit tests} that check the simulated distributions against the measured ones.}
+        \resumeItemPlain{Built a 9-DOF \textbf{whole-body controller} that keeps the gripper within \textbf{0.01~cm RMS} in a kinematic check while the base moves (0.55~cm with a weighted QP), and brought full grasps to the real robot.}
+        \resumeItemPlain{Developing a visibility-aware \textbf{MPC} planner coupled with \textbf{TSID} so the robot can grasp while it keeps driving.}
       \resumeItemListEnd
     \resumeProject
-      {Steve: Bring-up \& Fault Diagnosis}{\repo{ItsShriks/steve_hardware_bringup}}
-      {Python $\cdot$ ROS 2 $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ udev $\cdot$ CANopen}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Bring-up, Networking \& Sim-to-Real}{\repo{ItsShriks/steve_hardware_bringup}}
+      {ROS 2 $\cdot$ Python $\cdot$ Fast DDS $\cdot$ Linux networking $\cdot$ CANopen $\cdot$ pytest}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Traced missing ROS 2 data to its \textbf{root causes}, blocked multicast and dropped UDP packets, and wrote a diagnostic tool that checks network, serial devices, cameras and topics and gives a hint for each fault.}
-        \resumeItemPlain{Added an EM-stop and a LiDAR protective-field \textbf{safety stop} to protect people and hardware during real-robot runs.}
+        \resumeItemPlain{Automated start-up of base, arm, gripper and sensors, traced missing ROS 2 data to blocked multicast and dropped UDP packets, and wrote a \textbf{diagnostic tool} that gives a hint for each fault.}
+        \resumeItemPlain{Measured latency and loop timing over \textbf{151 logged robot runs} to replace guessed values in the simulation.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home: Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Python $\cdot$ C++17 $\cdot$ OpenCV $\cdot$ Docker $\cdot$ rosbag $\cdot$ Foxglove Studio}{Official team member, H-BRS}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Python $\cdot$ C++17 $\cdot$ OpenCV $\cdot$ MediaPipe $\cdot$ Docker}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Built person following (\textbf{75\% tracking success}), calibrated the sensors and debugged hardware-software faults with rosbag and RViz, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
+        \resumeItemPlain{Built person following on the Toyota HSR (\textbf{75\% tracking success}) and calibrated its RGB-D camera, LiDAR and odometry, helping the team complete ``Help Me Carry'' at RoboCup German Open 2025.}
       \resumeItemListEnd
     \resumeProject
       {JungleLook: LiDAR Point Cloud Segmentation}{\repo{ItsShriks/JungleLook}}
-      {Python $\cdot$ PyTorch $\cdot$ CUDA $\cdot$ pytest $\cdot$ GitHub Actions $\cdot$ Docker}{Oct 2024 -- Sep 2026}
+      {Python $\cdot$ PyTorch $\cdot$ PointNet++ $\cdot$ Open3D $\cdot$ CUDA $\cdot$ pytest $\cdot$ GitHub Actions}{Oct 2024 -- Sep 2026}
       \resumeItemListStart
-        \resumeItemPlain{Wrote a \textbf{pytest} suite on synthetic forests, from unit checks to a full train-and-predict run, and set up \textbf{GitHub Actions} to lint and test on two Python versions.}
-        \resumeItemPlain{Trained PointNet and PointNet++, written from scratch in PyTorch, without manual labels, reaching 0.80 validation mIoU (preliminary, vs.\ pseudo-labels).}
-      \resumeItemListEnd
-    \resumeProject
-      {UR5 Motion Library \& LLM Co-Pilot}{\repo{ItsShriks/ur5_simulation}}
-      {Python $\cdot$ ROS Noetic $\cdot$ Gazebo $\cdot$ MoveIt $\cdot$ Hugging Face Transformers}{Jan 2025}
-      \resumeItemListStart
-        \resumeItemPlain{Built a robot motion API and a small \textbf{LLM co-pilot} on open-source models that suggests code for it.}
+        \resumeItemPlain{Trained PointNet and PointNet++ on automatically generated labels, so forest scans need no manual annotation, reaching \textbf{0.80 validation mIoU} (preliminary, vs.\ pseudo-labels).}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

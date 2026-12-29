@@ -10,73 +10,56 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Company logo for, Apex.AI.
+Apex.AI
 
-Field Robotics Engineer – Data Operations (All Genders)
-Munich, Bavaria, Germany
-At Stark, we forge the future of European and national security through cutting-edge, AI-driven technology and unmatched engineering precision. As a premier defence technology company, our mission is clear: to equip NATO Allies and their partners  with next-generation autonomous defence platforms and advanced AI-driven software built to perform in the world’s most demanding environments.
+Roboticist – Off-Road Autonomy
+Munich, Bavaria, Germany · 1 day ago · 34 people clicked apply
+Responses managed off LinkedIn
 
-We believe that true security stems from relentless innovation. By combining elite engineering talent with agile technology and an AI-native operational culture, Stark turns complex defence challenges into field-tested, multi-domain solutions.
+About the job
+Your mission
 
+Apex.AI builds software for sovereign, software-defined defense systems, including unmanned ground vehicles (UGVs). Our UGVs follow mapped routes autonomously under operator supervision and keep driving when communication drops. As Roboticist, you take autonomy for off-road ground vehicles from model to field. You design and deploy end-to-end driving models, build the tools that measure them, and show them working in front of customers.
 
-WHY JOIN US
+What You’ll Do
 
-The software and systems you work on directly protect personnel and defend European and national sovereignty.
-You will work alongside industry-leading minds on autonomous systems, advanced propulsion, and secure cyber platforms.
-We foster a fast-paced, collaborative environment where bold ideas are supported by serious R&D backing.
-ABOUT THE TEAM
+Build end-to-end autonomy. Design, implement and deploy autonomy for off-road ground vehicles using end-to-end models, from sensor input to trajectory, trained on real driving data.
+Bring models onto the vehicle. Optimize models for real-time inference on embedded compute and integrate them with the vehicle’s software, sensors and safety layer.
+Build data and KPI tooling. Design tools for data recording, storage and curation, developer productivity, and KPI reporting, for example distance between interventions, route completion and speed.
+Test in the field. Plan and run field tests in rough terrain, analyse failures and feed the data back into training.
+Demo for customers. Run live demos for customers and potential customers, and explain clearly what the system does and where its limits are.
+Work AI-first. Use AI coding and analysis tools every day to move faster, and help the team do the same.
 
-The Data Operations team owns the entire data lifecycle behind STARK's AI stack: collection, acquisition, generation, curation, and management. We run our own data-collection campaigns across Europe, evaluate new sensors and platforms, and build the internal data platform that turns raw recordings into ready-to-use datasets. Everything we produce feeds directly into the perception and autonomy systems deployed on STARK's platforms — a real data advantage is built, not bought. The team is scaling up right now: real scope, direct impact, no legacy.
+Your profile
 
-YOUR MISSION
+Superb software engineering skills: clean architecture, testing, code review, and code that runs reliably on real vehicles.
+Proficiency in modern C++ (C++17 or later) and Python.
+Proficiency with end-to-end and foundation models for autonomous driving, for example imitation learning, vision-language-action (VLA) or world models, in PyTorch.
+Experience deploying ML models on embedded or edge compute, for example with CUDA and TensorRT.
+Hands-on experience with real robots or vehicles. Off-road or unstructured environments are a plus.
+Experience building data pipelines for large driving or robotics datasets.
+ROS 2 or Apex.Grace experience is a plus.
+MSc or PhD in robotics, computer science, machine learning or a related field, or equivalent experience.
+Fluent English. German is a plus.
+EU citizenship with the right to work in Germany without visa sponsorship (required for defense programs). An existing security clearance is a plus.
+Driving licence class B for field tests.
 
-You are the technical owner of our multi-sensor recording systems — the bridge between raw hardware and the datasets our ML teams train on. You work at the critical intersection of hardware and software: integrating EO/IR cameras, lidar, radar, and IMUs over their real interfaces, adapting the drivers and ROS2 nodes that capture them, solving time synchronization down to the microsecond, and calibrating multi-sensor rigs so every stream is spatially and temporally unified. And you don't just build in the lab: you regularly join our data-collection campaigns across Europe, deploying your systems under real conditions and making sure the data we bring home is worth training on.
+Who You Are
 
-WHAT YOU WILL DO AT STARK
+Fearless. You put your system in front of customers, own failures in the field and fix them fast.
+AI-savvy. You already use AI tools heavily in your daily work and can show examples in the interview.
+Fully committed. You own outcomes end to end and put in extra effort when it counts: field campaigns, demos, deadlines.
+Hands-on. You are at home in the codebase and in the mud next to the vehicle.
+Ready to travel to test sites and customers (up to 60% of your time).
 
-Own the end-to-end integration of our sensor suites — EO/IR cameras, gimbals, lidar, radar, IMU, GNSS — from electrical interfaces and wiring to working recording pipelines
-Design and implement sensor drivers and ROS2 nodes, working directly with hardware protocols including I2C, SPI, CAN, Serial, MIPI/CSI-2, GigE Vision, and Ethernet (RTSP/UDP)
-Solve temporal synchronization across distributed sensors (PTP, PPS, hardware triggering) so all streams are perfectly aligned for fusion and labeling
-Develop and execute rigorous intrinsic and extrinsic calibration routines (camera-camera, camera-IMU) to spatially unify the sensor rigs
-Build and optimize the onboard recording stack on embedded compute (NVIDIA Jetson): hardware-accelerated video pipelines (GStreamer), efficient logging (MCAP/rosbag), and storage throughput under compute, thermal, and bandwidth constraints
-Evaluate new sensors hands-on at the bench — from probing electrical interfaces with diagnostic tools to benchmarking SDKs — and turn results into clear integration decisions
-Join field data-collection campaigns across Europe: prepare and verify sensor setups, operate the recording systems on-site, diagnose hardware and software issues in real time, and validate recordings before leaving the site
-Produce integration documentation and calibration reports so every setup is reproducible by the team
-WHAT YOU BRING TO THE MISSION
+Why us?
 
-Degree in Robotics, Mechatronics, Electrical Engineering, Computer Science, or comparable practical experience
-Proficiency in Python and C++ for robotics and hardware interfacing
-Experience with ROS2, including deployment on physical systems
-Hands-on experience with several hardware protocols such as I2C, SPI, CAN, Serial, or Ethernet-based sensor communication
-Experience integrating cameras or other sensors on embedded Linux platforms, ideally NVIDIA Jetson
-Solid computer vision fundamentals: camera models, distortion, projection geometry, OpenCV
-Good understanding of coordinate frames, transformations, and time synchronization in distributed systems — practical calibration experience is a strong plus
-Comfortable with hardware diagnostic tools (multimeter, oscilloscope) as well as modern software workflows (Git, CI, Docker)
-Practical and structured; willingness to travel regularly for field campaigns and to work outdoors in various conditions
-NICE TO HAVE
+Build autonomy for a new UGV program that is used in real defense missions, not only in the lab.
+Own the stack from model to field in a small team that moves fast.
+Build on Apex.AI’s proven, safety-certified software platform.
+Combine automotive-grade engineering discipline with startup speed.
 
-UAV or mobile robot experience; PX4/ArduPilot and MAVLink basics
-Photogrammetry + 3D Reconstruction
-Low-level driver development or customization on embedded Linux
-GStreamer hardware-accelerated pipelines, JetPack/L4T, CUDA/TensorRT
-MIPI/CSI-2 camera bring-up, ISP tuning, or Linux kernel/device tree exposure
-Calibration tooling such as Kalibr; lidar and point cloud processing (PCL, Open3D)
-Experience with detection/tracking models and modern CV pipelines (PyTorch, ONNX)
-Experience with simulation (Gazebo, Isaac Sim) or synthetic data generation
-
-
-If you're interested in building the future of European Defence with us, and you see yourself reflected on the description above, please send us your CV in English. We're looking forward to meeting you!
-
-
-
-SECURITY CLEARANCE
-
-Due to the nature of our work in the defence sector, candidates must be eligible to obtain and maintain the appropriate security clearance required for this position. Details will be provided during the recruitment process.
-
-
-
-EQUAL OPPORTUNITY
-
-We are an equal-opportunity employer committed to fostering a diverse and inclusive workplace. All qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, national origin, disability, or any other characteristic protected by applicable law.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

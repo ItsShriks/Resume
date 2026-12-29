@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Roboticist, Off-Road Autonomy -- Apex.AI, Munich.
+% Position: Navigation, Guidance and Control Systems Engineer -- IIT Bombay, Mumbai.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Apex.AI}
-\newcommand{\clrole}{Roboticist, Off-Road Autonomy}
+\newcommand{\clcompany}{Indian Institute of Technology Bombay}
+\newcommand{\clrole}{Navigation, Guidance and Control Systems Engineer}
 
 \begin{document}
 
@@ -23,32 +23,32 @@
 
 \textbf{To:} \\
 \clcompany{} \\
-Off-Road Autonomy Team \\
-Munich, Germany
+Drone Project, Project Research Staff Recruitment \\
+Mumbai, India
 
 \vspace{5pt}
 \textbf{Re: Application as \clrole{}}
 
 \vspace{5pt}
-Dear Apex.AI Team,
+Dear Hiring Committee,
 
 \vspace{5pt}
-Your vehicles have to keep driving when communication drops. I have met a small version of that problem in the lab: gaps in the Wi-Fi used to stop the controller of our robot in the middle of a run. I would like to work on autonomy that has to cope with such conditions outdoors. I have more than four years of experience in robotics, two of them full time at Sakar Robotics, and I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
+I went to school in Mumbai, studied mechatronics in Pune, and will move back to India in February 2027, when I finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in Germany. I would like to use what I have learned about navigation and control on your drone project. I have more than four years of experience in robotics, two of them full time at Sakar Robotics in Pune.
 
 \vspace{5pt}
-The robot is Steve, a mobile manipulator at the University of Bonn, and I am the main developer of its ROS~2 software. I traced the network problems to blocked multicast discovery and dropped UDP fragments, fixed both, and set up a wired link for control runs, where odometry now arrives at a steady 100~Hz. The same controller code runs in simulation and on the real robot, with collision constraints and a LiDAR safety stop.
+Most of my control work is on Steve, a mobile manipulator at the University of Bonn. I am the main developer of its ROS~2 software. One of its tasks, so far in simulation, is to pick up a rolling ball: a tracker estimates the ball's motion from camera detections, corrects for their delay, and a model predictive controller plans the gripper's path to meet it. The whole-body controller handles base and arm together under velocity, acceleration and collision limits, takes 10--13~ms per solve, and runs unchanged in Gazebo, MuJoCo and on the robot.
 
 \vspace{5pt}
-You also need tools that show how well the autonomy works. Our simulation assumed a detection latency of about 80~ms, and I wanted to know if that was true. I wrote a tool that takes the timing from robot logs and ran it on \textbf{151 runs}. The median was 94~ms, but the 99th percentile was \textbf{587~ms}, and the base followed commands about 220~ms late. The simulation now uses the measured values, and unit tests check them.
+You ask for testing in a simulation that is close to real flight conditions. I had the same need on Steve, where the simulation used guessed delays. I wrote a tool that measures them from robot logs and ran it on \textbf{151 runs}. The base followed commands about \textbf{220~ms} late and the arm about 120~ms late. Camera detections took 94~ms at the median but 587~ms at the 99th percentile. The simulation now uses these values, and unit tests check them.
 
 \vspace{5pt}
-My learning work has been on rough terrain, seen from the air. JungleLook takes unlabelled UAV LiDAR scans of forest sites, labels them without manual annotation and trains PointNet++ models that I wrote from scratch in PyTorch. Field annotations line up with the scans at \textbf{98.8\% inliers}. As a research assistant I worked on CUDA-accelerated segmentation in C++ and Python, and I have converted detection and point cloud models with ONNX and \textbf{TensorRT} and run them on a Jetson Nano. I also use Claude Code to write and automate tests.
+At Sakar Robotics I integrated LiDAR, IMU and encoders with ROS navigation, commissioned the hardware and led a 10-member team as Scrum Master. We worked on \textbf{seven robot platforms} and delivered two end-to-end. I also mentored robotics teams and supported IndiaSkills Mobile Robotics training, so I would be glad to help with the training part of your project. My drone-related work has been on the data side: JungleLook, which grew out of my research assistant job, turns UAV LiDAR scans of forest sites into labelled maps, with field annotations registered at \textbf{98.8\% inliers}.
 
 \vspace{5pt}
-I have not yet trained an end-to-end driving model or worked on an off-road vehicle, and I would like to learn both in this role. Two of your formal requirements also need a direct answer: I live in Germany on a work permit, and I do not have a driving licence that is valid here. If either rules me out for this program, I would still be glad to hear about other robotics roles at Apex.AI.
+My control experience is on ground robots and arms. I know PX4 and ArduPilot from university workshops, but I have not yet flown my own algorithms on a drone or worked with MAVLink or STM32. Flight dynamics and autopilot integration are what I would need to learn first. State estimation, predictive control, sensor integration and testing on real hardware are what I can contribute from the start.
 
 \vspace{5pt}
-I am available full time once my thesis is finished in February 2027, and I am happy to move to Munich and to travel up to 60\% of the time for field tests and customer demos. I speak fluent English (C2) and good German (B2). Email is the best way to reach me, and I would be glad to show you Steve in a video call.
+I can start full time once my thesis is finished in February 2027, and I am happy to relocate to Mumbai. I do not need sponsorship to work in India. My German phone number is not active at the moment, so email is the best way to reach me, and I would be glad to show you Steve in a video call.
 
 \vspace{10pt}
 

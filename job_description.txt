@@ -10,56 +10,60 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Company logo for, Apex.AI.
-Apex.AI
+Job Role: Navigation, Guidance and Control Systems Engineer
+Location: Indian Institute of Technology Bombay, Mumbai
+Job Category: Project Research StaƯ
 
-Roboticist – Off-Road Autonomy
-Munich, Bavaria, Germany · 1 day ago · 34 people clicked apply
-Responses managed off LinkedIn
+About the project:
+The Government-funded project focuses on the development and demonstration of
+drone and allied technologies. With applications spanning various sectors, the initiative
 
-About the job
-Your mission
+leverages advanced technologies and infrastructure. It aims to foster strong industry-
+academia collaborations to address real-world challenges and drive innovation.
 
-Apex.AI builds software for sovereign, software-defined defense systems, including unmanned ground vehicles (UGVs). Our UGVs follow mapped routes autonomously under operator supervision and keep driving when communication drops. As Roboticist, you take autonomy for off-road ground vehicles from model to field. You design and deploy end-to-end driving models, build the tools that measure them, and show them working in front of customers.
+Comprehensive training programs are an integral component, ensuring awareness and
+proficiency in drone operations.
 
-What You’ll Do
+Institute:
+Indian Institute of Technology (IIT) Bombay, Mumbai
 
-Build end-to-end autonomy. Design, implement and deploy autonomy for off-road ground vehicles using end-to-end models, from sensor input to trajectory, trained on real driving data.
-Bring models onto the vehicle. Optimize models for real-time inference on embedded compute and integrate them with the vehicle’s software, sensors and safety layer.
-Build data and KPI tooling. Design tools for data recording, storage and curation, developer productivity, and KPI reporting, for example distance between interventions, route completion and speed.
-Test in the field. Plan and run field tests in rough terrain, analyse failures and feed the data back into training.
-Demo for customers. Run live demos for customers and potential customers, and explain clearly what the system does and where its limits are.
-Work AI-first. Use AI coding and analysis tools every day to move faster, and help the team do the same.
+Qualification and Key Skills Required:
+ PhD in a relevant experience OR
+ MTech / ME or equivalent with relevant experience OR
+ BTech / BE or equivalent with relevant experience
+ Experience of designing and developing algorithms for path planning / guidance
+strategies, control system, navigation / sensor fusion
+ Implement these developed designs / algorithms with UAVs / Drones
+ Test and validate the developed algorithms in simulation environment, that has
+close resemblance to actual flight environment scenario
+ Familiarity with autopilot firmware, like PX4 and ArduPilot
+ Sensor selection for specific UAV application along with knowledge of sensor
+fusion process for increased accuracy and reliability
+ Knowledge of drones / aerial robots with regards to control and stability aspects
+of them
+ Proficiency in programming languages, simulation and modelling tools (Python,
+C/CPP, MATLAB/Simulink, ROS/ROS2, Gazebo etc.)
+ Software: Mission Planner, QGC, CubeIDE, CubeMX
 
-Your profile
+Job Profile:
+ Design and develop autonomous flight control, navigation and guidance
+systems, including path and mission planning, for diƯerent class of UAVs
+including Multi-rotor/ Fixed-wing/ VTOL for entire mission profile
 
-Superb software engineering skills: clean architecture, testing, code review, and code that runs reliably on real vehicles.
-Proficiency in modern C++ (C++17 or later) and Python.
-Proficiency with end-to-end and foundation models for autonomous driving, for example imitation learning, vision-language-action (VLA) or world models, in PyTorch.
-Experience deploying ML models on embedded or edge compute, for example with CUDA and TensorRT.
-Hands-on experience with real robots or vehicles. Off-road or unstructured environments are a plus.
-Experience building data pipelines for large driving or robotics datasets.
-ROS 2 or Apex.Grace experience is a plus.
-MSc or PhD in robotics, computer science, machine learning or a related field, or equivalent experience.
-Fluent English. German is a plus.
-EU citizenship with the right to work in Germany without visa sponsorship (required for defense programs). An existing security clearance is a plus.
-Driving licence class B for field tests.
+ System identification and developing mathematical models of Multi-rotor/ Fixed-
+wing/ VTOL UAV dynamics
 
-Who You Are
-
-Fearless. You put your system in front of customers, own failures in the field and fix them fast.
-AI-savvy. You already use AI tools heavily in your daily work and can show examples in the interview.
-Fully committed. You own outcomes end to end and put in extra effort when it counts: field campaigns, demos, deadlines.
-Hands-on. You are at home in the codebase and in the mud next to the vehicle.
-Ready to travel to test sites and customers (up to 60% of your time).
-
-Why us?
-
-Build autonomy for a new UGV program that is used in real defense missions, not only in the lab.
-Own the stack from model to field in a small team that moves fast.
-Build on Apex.AI’s proven, safety-certified software platform.
-Combine automotive-grade engineering discipline with startup speed.
-
+ Calibrate and integrate various sensors (like IMUs, GPS, Barometer, LiDAR,
+Radars, Camera and Optical flow sensor)
+ Sensor fusion techniques for state and parameter estimation of UAVs
+ Integration of the developed algorithms into onboard companion computers
+(such as Jetson, STM32 processor based boards)
+ Well-versed with communications protocols (such as MAVLINK)
+ Collaborate with cross-functional teams to enhance the capabilities of UAV
+systems
+ Maintain a Proper documentation of design process, test results, modifications
+in algorithms and provide technical reports
+ Any other work assigned as per requirement.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

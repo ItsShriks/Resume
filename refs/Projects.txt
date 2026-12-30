@@ -191,9 +191,9 @@ STAR:
     stumps only 20--40 cm tall), so the limit is measured instead of hidden.
   Missing: Who was it for (project partner, lab, research group)? Did anyone use the output?
 
-## Padh_Lo -- Offline Document OCR & Field Detection
+## PDFLeser (formerly Padh_Lo) -- Offline Document OCR & Field Detection
 When: Jun 2025 -- Nov 2025
-Link: github.com/ItsShriks/Padh_Lo
+Link: github.com/ItsShriks/PDFLeser
 Tech: Python, C++, Qt, YOLOv11, DocTR, Tesseract, EasyOCR, PaddleOCR, Detectron2, LayoutLM, ONNX
 - Synthetic invoice generator (HTML templates -> PDF / PNG) to build a training dataset.
 - Fine-tuned YOLOv11 to detect invoice fields; ensemble of OCR engines (DocTR, Tesseract,

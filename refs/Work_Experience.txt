@@ -5,7 +5,7 @@ Never change the employer, job title or dates when writing a CV.
 ## Student Assistant
 When: Jul 2025 -- Apr 2026
 Where: Navilan Solutions, Bonn, Germany
-Link: github.com/ItsShriks/Padh_Lo   (my own public prototype of the OCR work, see Projects)
+Link: github.com/ItsShriks/PDFLeser   (my own public prototype of the OCR work, see Projects)
 Tech: C++, Qt, Python, DocTR, Tesseract, EasyOCR, YOLOv11, Docker, CI/CD
 - Built C++ / Qt desktop applications and automated Python services for document validation
   and vision pipelines.

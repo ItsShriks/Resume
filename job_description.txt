@@ -10,60 +10,60 @@
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [JOB DESCRIPTION — PASTE BELOW THIS LINE]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Job Role: Navigation, Guidance and Control Systems Engineer
-Location: Indian Institute of Technology Bombay, Mumbai
-Job Category: Project Research StaƯ
+Robotic Deployment Engineer, Robotics Delivery & Packaging Innovation
+Dusseldorf, DEU
+•
+Berlin, BE, DEU
+•
+Munich, BY, DEU
+Full time
+Posted Dec 29, 2026
+ID: 10638477
 
-About the project:
-The Government-funded project focuses on the development and demonstration of
-drone and allied technologies. With applications spanning various sectors, the initiative
+Description
+Amazon is seeking an experienced business-oriented Robotics Deployment Engineer to deliver large-scale and highly complex logistic process automation and storage initiatives for the continued expansion of our Europe (EU) fulfilment network.
 
-leverages advanced technologies and infrastructure. It aims to foster strong industry-
-academia collaborations to address real-world challenges and drive innovation.
+The Deployment Engineer will oversee all aspects of an Amazon Warehouse (Fulfilment Centre, Inbound Cross-Dock, Sortation Centre or Distribution Centre) while focusing on its automation technologies and storage solutions. As a Deployment Engineer you will be responsible for evaluating and delivering state-of-the-art material handling systems and robotic innovations while coordinating internal teams and external contractors in order to effectively launch new automated buildings and conduct expansions in existing sites.
 
-Comprehensive training programs are an integral component, ensuring awareness and
-proficiency in drone operations.
+Amazon’s culture encourages an entrepreneurial approach and expects engineers and managers alike to take a high level of ownership in solving complex problems in a fast-paced environment.
 
-Institute:
-Indian Institute of Technology (IIT) Bombay, Mumbai
+The role will be based in Luxembourg with 60% of time traveling mainly around the Germany, Poland and Czech Republic and with potential requirements in the EU.
 
-Qualification and Key Skills Required:
- PhD in a relevant experience OR
- MTech / ME or equivalent with relevant experience OR
- BTech / BE or equivalent with relevant experience
- Experience of designing and developing algorithms for path planning / guidance
-strategies, control system, navigation / sensor fusion
- Implement these developed designs / algorithms with UAVs / Drones
- Test and validate the developed algorithms in simulation environment, that has
-close resemblance to actual flight environment scenario
- Familiarity with autopilot firmware, like PX4 and ArduPilot
- Sensor selection for specific UAV application along with knowledge of sensor
-fusion process for increased accuracy and reliability
- Knowledge of drones / aerial robots with regards to control and stability aspects
-of them
- Proficiency in programming languages, simulation and modelling tools (Python,
-C/CPP, MATLAB/Simulink, ROS/ROS2, Gazebo etc.)
- Software: Mission Planner, QGC, CubeIDE, CubeMX
+Key job responsibilities
+- Lead evaluation and delivery of large-scale automation technologies, ensuring they are complete, standardized, and ready for global scale.
 
-Job Profile:
- Design and develop autonomous flight control, navigation and guidance
-systems, including path and mission planning, for diƯerent class of UAVs
-including Multi-rotor/ Fixed-wing/ VTOL for entire mission profile
+- Support evaluation and delivery of large-scale automation technologies including conveyance, sortation and robotics systems, often occurring across multiple sites at a time
 
- System identification and developing mathematical models of Multi-rotor/ Fixed-
-wing/ VTOL UAV dynamics
+- Coordinate cross-functional teams including internal stakeholders and external contractors to ensure successful project delivery
 
- Calibrate and integrate various sensors (like IMUs, GPS, Barometer, LiDAR,
-Radars, Camera and Optical flow sensor)
- Sensor fusion techniques for state and parameter estimation of UAVs
- Integration of the developed algorithms into onboard companion computers
-(such as Jetson, STM32 processor based boards)
- Well-versed with communications protocols (such as MAVLINK)
- Collaborate with cross-functional teams to enhance the capabilities of UAV
-systems
- Maintain a Proper documentation of design process, test results, modifications
-in algorithms and provide technical reports
- Any other work assigned as per requirement.
+- Evaluate and implement state-of-the-art material handling systems and robotic innovations
+
+- Ensure deployment deliverables are delivered on time, within the timeline, and to Amazon's quality standards
+
+- Provide guidance and troubleshooting for complex automation deployments
+
+- Drive continuous improvement initiatives to optimize deployment processes
+
+- Collaborate with product, safety, deployment, quality and vendor teams throughout the project lifecycle
+
+- Travel 60% of the time mainly around the Germany, Poland and Czech Republic and with potential requirements in the EU.
+
+A day in the life
+You will be interacting daily with a wide variety of functional teams and individuals at all levels of the organization and in multiple time zones. You will conduct multiple weekly meetings with internal teams, stakeholders and vendors to execute deliverables. You’ll be liaising with subject matter experts from across the organization, diving deep in the technologies we deploy; you’ll build on these relationships to refine and improve our processes. No two days will be the same in our fast-moving environment yet you’ll discover endless opportunities to grow along the way as part of a tight-knit and supportive team.
+
+About the team
+Robotics Delivery & Packaging Innovation is a diverse and multi-talented team with a proven track record of overcoming challenging technical problems to deliver Amazon’s leading-edge robotics technologies in its fulfillment, transportation, and delivery network across the world. Our high-performing team blends engineering know-how, problem solving, curiosity, innovation, leadership, and effective communication to deliver positive results for our customers.
+Basic qualifications
+Bachelor Degree in Engineering or related discipline or equivalent
+Experience in relevant engineering in manufacturing logistics or similar fields
+Travel up to 50% across projects in Europe
+Preferred qualifications
+Project Management Professional (PMP) certification, or experience in project management
+Amazon is an equal opportunities employer. We believe passionately that employing a diverse workforce is central to our success. We make recruiting decisions based on your experience and skills. We value your passion to discover, invent, simplify and build. Protecting your privacy and the security of your data is a longstanding top priority for Amazon. Please consult our Privacy Notice (https://www.amazon.jobs/en/privacy_page(opens in a new tab)) to know more about how we collect, use and transfer the personal data of our candidates.
+
+m/w/d
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations(opens in a new tab) for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 [END OF JOB DESCRIPTION]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,25 +1,26 @@
-% Tailored: Amazon -- Robotic Deployment Engineer (Robotics Delivery & Packaging Innovation)
+% Tailored: Quantum Systems, Rostock -- Systems & Infrastructure Engineer, Robotics (m/f/d)
 %-----------PROJECTS-----------------
 \section{Projects}
 \resumeSubHeadingListStart
     \resumeProject
-      {Steve: Commissioning a Mobile Manipulator}{\repo{ItsShriks/steve_hardware_bringup}}
-      {Neobotix MMO-700 $\cdot$ UR5e $\cdot$ Robotiq gripper $\cdot$ SICK LiDAR $\cdot$ ROS 2 $\cdot$ CANopen $\cdot$ Fast DDS $\cdot$ Python}{Uni Bonn, Mar 2026 -- Present}
+      {Steve: Mobile Robot Infrastructure \& Networking}{\repo{ItsShriks/steve_hardware_bringup}}
+      {Linux $\cdot$ ROS 2 $\cdot$ Fast DDS $\cdot$ NetworkManager $\cdot$ DHCP $\cdot$ SSH $\cdot$ udev $\cdot$ CANopen $\cdot$ Python $\cdot$ Bash}{Uni Bonn, Mar 2026 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Automated the \textbf{power-on start} of base, arm, gripper, LiDARs and wrist camera, with a watchdog on the drives, so the robot is ready after turning the key switch.}
-        \resumeItemPlain{Traced missing robot data on remote PCs to blocked multicast and dropped UDP packets, then fixed the \textbf{network configuration} and added a wired link that delivers odometry at a steady 100~Hz.}
-        \resumeItemPlain{Standardized setup with a one-time laptop script and a \textbf{diagnostic tool} that checks network, serial devices, cameras and ROS topics and gives a hint for each problem.}
+        \resumeItemPlain{Traced missing robot data on remote PCs to \textbf{blocked multicast and dropped UDP fragments}, fixed both with unicast discovery and smaller datagrams, and added a wired link (DHCP, separate routing) that delivers odometry at a steady 100~Hz.}
+        \resumeItemPlain{Built a \textbf{self-reconnecting SSH tunnel} that opens the robot's web interface on a computer in another network, without exposing the robot's controls to the lab network.}
+        \resumeItemPlain{Automated the start of base, arm, gripper, LiDARs and wrist camera at power-on, and wrote a \textbf{laptop setup script and diagnostic tool} that checks network, serial devices, cameras and ROS topics and gives a hint for each fault.}
       \resumeItemListEnd
     \resumeProject
       {b-it bots @Home: Service Robot (RoboCup@Home)}{Oct 2024 -- Present}
-      {Toyota HSR $\cdot$ ROS 2 $\cdot$ C++17 $\cdot$ Python $\cdot$ OpenCV $\cdot$ Docker $\cdot$ Foxglove Studio}{Official team member, H-BRS}
+      {Toyota HSR $\cdot$ ROS 2 $\cdot$ Docker $\cdot$ SSH $\cdot$ C++17 $\cdot$ Python $\cdot$ rosbag $\cdot$ Foxglove Studio}{Official team member, H-BRS}
       \resumeItemListStart
-        \resumeItemPlain{Calibrated RGB-D, LiDAR and odometry and built person following (75\% tracking success), helping the team complete ``Help Me Carry'' at \textbf{RoboCup German Open 2025}.}
+        \resumeItemPlain{Deployed robot software in \textbf{Docker containers} for reproducible setups, connected to the robot through an \textbf{SSH tunnel}, and debugged faults between hardware and software with rosbag, RViz and Foxglove Studio.}
+        \resumeItemPlain{Built person following on the Toyota HSR (75\% tracking success), helping the team complete ``Help Me Carry'' at \textbf{RoboCup German Open 2025}.}
       \resumeItemListEnd
     \resumeProject
-      {Robot Butler: Mobile Robot Navigation}{\repo{ItsShriks/steve_ros2_ws}}
-      {ROS 2 $\cdot$ Nav2 $\cdot$ SLAM Toolbox $\cdot$ AMCL $\cdot$ Gazebo $\cdot$ RViz}{Student lab, Uni Bonn, Oct 2025 -- Feb 2026}
+      {SystemTaiyaar: Automated Workstation Setup}{\repo{ItsShriks/SystemTaiyaar}}
+      {Bash $\cdot$ Ubuntu $\cdot$ macOS $\cdot$ Docker $\cdot$ Pixi / RoboStack $\cdot$ SSH}{Personal, Aug 2024 -- Nov 2026}
       \resumeItemListStart
-        \resumeItemPlain{Integrated mapping, localization and path planning on an \textbf{omnidirectional industrial base} with two LiDARs, testing in Gazebo before commissioning on the real robot.}
+        \resumeItemPlain{Scripted the setup of Ubuntu and macOS machines, including SSH keys, Docker and ROS environments, in \textbf{steps that can be re-run safely}, to get a new development machine working from one command.}
       \resumeItemListEnd
 \resumeSubHeadingListEnd

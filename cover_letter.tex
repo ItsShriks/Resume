@@ -1,7 +1,7 @@
 %! jobname = Shrikar_Nakhye_Cover_Letter
 %------------------------
 % Cover Letter (English) -- rewritten for every application.
-% Position: Robotic Deployment Engineer -- Amazon, Robotics Delivery & Packaging Innovation (Job ID 10638477).
+% Position: Systems & Infrastructure Engineer, Robotics (m/f/d) -- Quantum Systems, Rostock.
 %------------------------
 \documentclass[a4paper,10pt]{article}
 \input{tex/preamble.tex}
@@ -9,8 +9,8 @@
 \addtolength{\topmargin}{-0.65in}
 \addtolength{\textheight}{1.3in}
 
-\newcommand{\clcompany}{Amazon}
-\newcommand{\clrole}{Robotic Deployment Engineer}
+\newcommand{\clcompany}{Quantum Systems}
+\newcommand{\clrole}{Systems \& Infrastructure Engineer, Robotics (m/f/d)}
 
 \begin{document}
 
@@ -23,31 +23,31 @@
 
 \textbf{To:} \\
 \clcompany{} \\
-Robotics Delivery \& Packaging Innovation
+Rostock, Germany
 
 \vspace{5pt}
-\textbf{Re: Application as \clrole{} (Job ID 10638477)}
+\textbf{Re: Application as \clrole{}}
 
 \vspace{5pt}
-Dear Hiring Team,
+Dear Quantum Systems Team,
 
 \vspace{5pt}
-Your team takes new robots from evaluation to daily work in a warehouse. I like that stage of a project, when the hardware, the network and the people using the robot all have to work together. I have more than four years of experience in robotics, including two years full time at Sakar Robotics in India, and I will finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
+An autonomous system in the field is only useful while its operators can reach it. Your Rostock team looks after the computers and communication links that make this possible, and that is the side of robotics I want to work on. I have more than four years of robotics experience, two of them full time at Sakar Robotics in India, and I will finish my M.Sc.\ in Autonomous Systems at Hochschule Bonn-Rhein-Sieg in February 2027.
 
 \vspace{5pt}
-At Sakar Robotics, several robot platforms were being built in parallel by a 10-member engineering team. As Scrum Master I had to keep the team delivering, and as a robotics engineer I owned hardware commissioning and configuration management. I also integrated the LiDAR, IMU and encoders with the navigation software. I contributed to seven platforms, and two were delivered end-to-end. Our customers included a hospital clinic, universities and training institutes, so I am used to working with people outside the engineering team.
+At the University of Bonn I am the main developer of the ROS~2 software on Steve, a mobile manipulator with two LiDARs and a UR5e arm. Remote PCs on the lab Wi-Fi saw no robot data, or only small messages. I had to find out why and make the connection dependable. The network was blocking multicast discovery and dropping fragmented UDP packets, so I switched the robot to unicast discovery with smaller datagrams. For control runs I added a wired link with its own routing, because gaps in the Wi-Fi used to stop the controller. Odometry now arrives at a steady 100~Hz. I also built an SSH tunnel that opens the robot's web interface on a computer in another network and reconnects after a Wi-Fi drop. The interface stays closed to everyone else on the lab network, because anyone who can open it can start the robot. I have used an SSH tunnel with our RoboCup@Home robot as well.
 
 \vspace{5pt}
-A recent troubleshooting example comes from Steve, a mobile manipulator at the University of Bonn. I am the main developer of its ROS~2 software. Remote PCs on the lab Wi-Fi saw no robot data, or only small messages. I traced this to blocked multicast discovery and dropped UDP packets, and fixed it in the network configuration. Gaps in the Wi-Fi connection also used to stop the robot's controller, so I set up a wired link for control runs, and odometry now arrives at a steady 100~Hz. I then wrote a setup script for new laptops and a diagnostic tool that checks the network, serial devices and cameras, so the next person does not have to repeat my search.
+The robot is now easier for other people to run. It starts its base, arm, LiDARs and wrist camera by itself at power-on. A setup script prepares a new laptop, and a diagnostic tool checks the network, serial devices, cameras and ROS topics and gives a hint for each fault.
 
 \vspace{5pt}
-I started with industrial robots. During an internship at SSIG Manufacturing Advancements I programmed ABB IRB1320 arms for pick-and-place, calibrated tool center points and worked with PLCs and industrial I/O. My bachelor's degree is in mechatronics, which helps me follow a fault across mechanics, electronics and software.
+At Navilan Solutions I packaged C++ and Python software with Docker and set up automated tests and CI/CD in GitLab. The software had to run fully offline on low-end PCs. Before that, at Sakar Robotics, I owned hardware commissioning and configuration management. I contributed to seven robot platforms there, and two were delivered end-to-end. Our customers included a hospital clinic, universities and training institutes.
 
 \vspace{5pt}
-I have not yet deployed conveyor or sortation systems, and I do not have a PMP certificate. My project management experience comes from running Scrum at Sakar. The scale of an Amazon site would be new to me, and I would want to learn your deployment standards from the first project on.
+Some of your stack would be new to me. I have not yet run VPNs, firewalls or satellite links in production, and my networking experience comes from robots in a lab rather than from a fleet in the field. Those are the topics I would work on first.
 
 \vspace{5pt}
-I can start full time once my thesis is finished in February 2027. Traveling 60\% of the time is fine for me, and I am happy to be based in Luxembourg, Düsseldorf, Berlin or Munich. I speak English (C2) and German (B2). Email is the best way to reach me, and I would be glad to talk in a video call.
+I can start full time once my thesis is finished in February 2027, and I am happy to move to Rostock. I have a work permit for Germany and speak English (C2) and German (B2). Email is the best way to reach me, and I would be glad to show you Steve in a video call.
 
 \vspace{10pt}
 
